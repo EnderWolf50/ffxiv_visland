@@ -21,11 +21,21 @@ All uncommitted.
 
 ## Build and package
 
-Build command: Not recorded.
+Build command, run from the repository root:
 
-Last verified build: Not recorded.
+```bash
+dotnet restore ffxiv_visland/visland.csproj --locked-mode "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+dotnet build ffxiv_visland/visland.csproj -c Release --no-restore "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+```
 
-Deployed copy (manifest file dated 2026-08-02):
+Last verified build: 2026-11-27, commit `5fec1ccb0`:
+
+- `DalamudApiLevel`: 13.
+- `AssemblyVersion`: 0.0.0.0.
+- Package: `ffxiv_visland/bin/Release/visland/latest.zip`.
+- `latest.zip` SHA-256: `0459b5b32daa26d5fec457bdf76e88bd5fc0b181ff48003570ca6e076093c758`.
+
+Earlier deployed copy (manifest file dated 2026-08-02; not redeployed on 2026-11-27):
 
 - `DalamudApiLevel`: 13.
 - `AssemblyVersion`: 0.0.0.137, matching the base tag.
