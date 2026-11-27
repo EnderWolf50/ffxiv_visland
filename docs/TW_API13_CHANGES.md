@@ -25,15 +25,15 @@ Build command, run from the repository root:
 
 ```bash
 dotnet restore ffxiv_visland/visland.csproj --locked-mode "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
-dotnet build ffxiv_visland/visland.csproj -c Release --no-restore "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+dotnet build ffxiv_visland/visland.csproj -c Release --no-restore "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo -p:Version=0.0.0.1
 ```
 
-Last verified build: 2026-11-27, commit `5fec1ccb0`:
+Last verified build: 2026-11-27, commit `778aa5786`:
 
 - `DalamudApiLevel`: 13.
-- `AssemblyVersion`: 0.0.0.0.
+- `AssemblyVersion`: 0.0.0.1.
 - Package: `ffxiv_visland/bin/Release/visland/latest.zip`.
-- `latest.zip` SHA-256: `0459b5b32daa26d5fec457bdf76e88bd5fc0b181ff48003570ca6e076093c758`.
+- `latest.zip` SHA-256: `375cc1cf3d62a0824d7f6d22343c60df2fd4252f9993060c4392411d3b0b406d`.
 
 Earlier deployed copy (manifest file dated 2026-08-02; not redeployed on 2026-11-27):
 
