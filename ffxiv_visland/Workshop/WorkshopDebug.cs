@@ -3,8 +3,8 @@ using ECommons.ImGuiMethods;
 using FFXIVClientStructs.FFXIV.Client.Game.MJI;
 using FFXIVClientStructs.FFXIV.Client.UI.Agent;
 using Dalamud.Bindings.ImGui;
-using Lumina.Data;
 using Lumina.Excel.Sheets;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using visland.Helpers;
@@ -36,7 +36,7 @@ public unsafe class WorkshopDebug
         _tree.LeafNode($"Current week: #{curWeek.index}, started at {curWeek.startTime}");
 
         var ad = AgentMJICraftSchedule.Instance()->Data;
-        var sheet = Service.LuminaGameData.GetExcelSheet<MJICraftworksObject>(Language.English)!;
+        var sheet = Service.LuminaGameData.GetExcelSheet<MJICraftworksObject>()!;
         foreach (var na in _tree.Node($"Agent data: {(nint)ad:X}", ad == null))
         {
             _tree.LeafNode($"updatestate={ad->UpdateState}, level={ad->IslandLevel}");
@@ -184,7 +184,7 @@ public unsafe class WorkshopDebug
             for (var j = 0; j < w.NumScheduleEntries; ++j)
             {
                 ref var e = ref w.EntryData[j];
-                _tree.LeafNode($"Item {j}: {e.CraftObjectId} ({Service.LuminaRow<MJICraftworksObject>(e.CraftObjectId)?.Item.Value.Name}), flags={e.Flags} startslot={e.StartingSlot}, dur={e.Duration}, started={e.Started}, efficient={e.Efficient}");
+                _tree.LeafNode($"Item {j}: {e.CraftObjectId} ({Service.LuminaGameData.GetExcelSheet<MJICraftworksObject>()?.GetRowOrDefault(e.CraftObjectId)?.Item.Value.Name}), flags={e.Flags} startslot={e.StartingSlot}, dur={e.Duration}, started={e.Started}, efficient={e.Efficient}");
             }
         }
     }
@@ -194,16 +194,16 @@ public unsafe class WorkshopDebug
         _tree.LeafNode($"index={entry.EntryIndex} unk={entry.uDC}");
         for (var i = 0; i < 109; ++i)
             if (entry.UsedAmounts[i] != 0)
-                _tree.LeafNode($"{Service.LuminaRow<MJIItemPouch>((uint)i)?.Item.Value.Name} = {entry.UsedAmounts[i]}");
+                _tree.LeafNode($"{Service.LuminaGameData.GetExcelSheet<MJIItemPouch>()?.GetRowOrDefault((uint)i)?.Item.Value.Name} = {entry.UsedAmounts[i]}");
     }
 
     private void DrawPopularity(string tag, byte index)
     {
         var sheetCraft = Service.LuminaGameData.GetExcelSheet<MJICraftworksObject>()!;
-        var pop = Service.LuminaRow<MJICraftworksPopularity>(index)!;
+        var pop = Service.LuminaGameData.GetExcelSheet<MJICraftworksPopularity>()?.GetRowOrDefault(index) ?? throw new InvalidOperationException($"MJICraftworksPopularity row {index} is unavailable");
         foreach (var np in _tree.Node($"{tag} popularity={index}"))
         {
-            _tree.LeafNodes(sheetCraft.Where(o => o.RowId > 0), o => $"{o.RowId} '{o.Item.Value.Name}' = {pop.Value.Popularity[o.Value].Value.Ratio}");
+            _tree.LeafNodes(sheetCraft.Where(o => o.RowId > 0), o => $"{o.RowId} '{o.Item.Value.Name}' = {pop.Popularity[o.Value].Value.Ratio}");
         }
     }
 
@@ -215,7 +215,7 @@ public unsafe class WorkshopDebug
             for (var i = 0; i < 3; ++i)
             {
                 var idx = f->CraftObjectIds[i + offset];
-                _tree.LeafNode($"{idx} '{Service.LuminaRow<MJICraftworksObject>(idx)?.Item.Value.Name}': delivered={f->NumDelivered[i + offset]}, scheduled={f->NumScheduled[i + offset]}, bonus={f->Bonus(i + offset)}, shipped={f->Shipped(i + offset)}");
+                _tree.LeafNode($"{idx} '{Service.LuminaGameData.GetExcelSheet<MJICraftworksObject>()?.GetRowOrDefault(idx)?.Item.Value.Name}': delivered={f->NumDelivered[i + offset]}, scheduled={f->NumScheduled[i + offset]}, bonus={f->Bonus(i + offset)}, shipped={f->Shipped(i + offset)}");
             }
         }
     }

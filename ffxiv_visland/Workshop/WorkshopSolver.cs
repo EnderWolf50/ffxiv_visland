@@ -92,7 +92,7 @@ public class WorkshopSolver
 
         public void Set(uint rowId)
         {
-            var popRow = Service.LuminaRow<MJICraftworksPopularity>(rowId);
+            var popRow = Service.LuminaGameData.GetExcelSheet<MJICraftworksPopularity>()?.GetRowOrDefault(rowId);
             _values = popRow != null ? new int[popRow.Value.Popularity.Count] : [];
             for (var i = 0; i < _values.Length; ++i)
                 _values[i] = popRow?.Popularity[i].Value.Ratio ?? 100;

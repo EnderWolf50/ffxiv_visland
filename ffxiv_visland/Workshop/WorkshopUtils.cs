@@ -13,10 +13,10 @@ public static unsafe class WorkshopUtils
 {
     public static (long index, DateTime startTime) CurrentWeek()
     {
-        var cycleData = Service.LuminaRow<CycleTime>(2)!;
+        var cycleData = Service.LuminaGameData.GetExcelSheet<CycleTime>()?.GetRowOrDefault(2) ?? throw new InvalidOperationException("CycleTime row 2 is unavailable");
         var now = DateTimeOffset.Now.ToUnixTimeSeconds();
-        var index = (now - cycleData.Value.FirstCycle) / cycleData.Value.Cycle;
-        var startTime = cycleData.Value.FirstCycle + cycleData.Value.Cycle * index;
+        var index = (now - cycleData.FirstCycle) / cycleData.Cycle;
+        var startTime = cycleData.FirstCycle + cycleData.Cycle * index;
         return (index, DateTime.UnixEpoch.AddSeconds(startTime));
     }
 

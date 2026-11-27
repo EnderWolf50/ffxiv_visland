@@ -1,5 +1,4 @@
-﻿using Dalamud.Game;
-using Dalamud.Interface.Components;
+﻿using Dalamud.Interface.Components;
 using Dalamud.Interface.Textures;
 using Dalamud.Interface.Utility.Raii;
 using Dalamud.Utility;
@@ -8,7 +7,6 @@ using ECommons.ImGuiMethods;
 using FFXIVClientStructs.FFXIV.Client.Game.MJI;
 using FFXIVClientStructs.FFXIV.Client.UI.Agent;
 using Dalamud.Bindings.ImGui;
-using Lumina.Data;
 using Lumina.Excel;
 using Lumina.Excel.Sheets;
 using System;
@@ -25,7 +23,6 @@ public unsafe class WorkshopOCImport
 
     private WorkshopConfig _config;
     private ExcelSheet<MJICraftworksObject> _craftSheet;
-    private List<uint> _craftIds = [];
     private List<string> _botNames;
     private List<Func<bool>> _pendingActions = [];
     private bool IgnoreFourthWorkshop;
@@ -34,7 +31,9 @@ public unsafe class WorkshopOCImport
     {
         _config = Service.Config.Get<WorkshopConfig>();
         _craftSheet = GenericHelpers.GetSheet<MJICraftworksObject>(); // unlocalised sheet can't be fetched in english
-        _botNames = _craftSheet.Select(r => OfficialNameToBotName(GenericHelpers.GetRow<Item>(r.Item.RowId, ClientLanguage.English)!.Value.Name.ExtractText())).ToList();
+        // OC recommendations use English bot names, but TW clients do not ship an English Item sheet.
+        // Resolve those names from language-independent craft object IDs instead.
+        _botNames = WorkshopItemNames.BuildBotNameIndex(_craftSheet.Select(r => r.RowId));
     }
 
     public void Update()
@@ -181,11 +180,13 @@ public unsafe class WorkshopOCImport
                             ImGui.TableNextColumn();
                             var iconSize = ImGui.GetTextLineHeight() * 1.5f;
                             var iconSizeVec = new Vector2(iconSize, iconSize);
-                            var craftworkItemIcon = _craftSheet.GetRow(rec.CraftObjectId)!.Item.Value!.Icon;
+                            var craftworkItem = _craftSheet.GetRow(rec.CraftObjectId)!;
+                            var craftworkItemIcon = craftworkItem.Item.Value!.Icon;
                             ImGui.Image(Service.TextureProvider.GetFromGameIcon(new GameIconLookup(craftworkItemIcon)).GetWrapOrEmpty().Handle, iconSizeVec, Vector2.Zero, Vector2.One);
 
                             ImGui.TableNextColumn();
-                            ImGui.TextUnformatted(_botNames[(int)rec.CraftObjectId]);
+                            var localName = craftworkItem.Item.Value.Name.ToString();
+                            ImGui.TextUnformatted(string.IsNullOrEmpty(localName) ? WorkshopItemNames.BotName(rec.CraftObjectId) : localName);
                         }
                     }
                 }
@@ -202,16 +203,15 @@ public unsafe class WorkshopOCImport
             return "";
         }
 
-        var sheetCraft = Service.LuminaGameData.GetExcelSheet<MJICraftworksObject>(Language.English)!;
         var res = "/favors";
         var offset = nextWeek ? 6 : 3;
         for (var i = 0; i < 3; ++i)
         {
             var id = state->CraftObjectIds[offset + i];
             // the bot doesn't like names with apostrophes because it "breaks their formulas"
-            var name = sheetCraft.GetRow(id).Item.Value.Name;
-            if (!name.IsEmpty)
-                res += $" favor{i + 1}:{_botNames[id].Replace("\'", "")}";
+            var name = WorkshopItemNames.BotName(id);
+            if (!string.IsNullOrEmpty(name))
+                res += $" favor{i + 1}:{name.Replace("\'", "")}";
         }
         return res;
     }
