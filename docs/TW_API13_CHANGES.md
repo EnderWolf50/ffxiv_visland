@@ -25,15 +25,15 @@ Build command, run from the repository root:
 
 ```bash
 dotnet restore ffxiv_visland/visland.csproj --locked-mode "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
-dotnet build ffxiv_visland/visland.csproj -c Release --no-restore "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo -p:Version=0.0.0.1
+dotnet build ffxiv_visland/visland.csproj -c Release --no-restore "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo -p:Version=0.0.0.137 -p:AssemblyVersion=0.0.0.137 -p:FileVersion=0.0.0.137
 ```
 
-Last verified build: 2026-11-27, commit `778aa5786`:
+Last verified build: 2026-11-29, commit `0b59365f5`, through `scripts/build_plugins.py` in the home repo:
 
 - `DalamudApiLevel`: 13.
-- `AssemblyVersion`: 0.0.0.1.
-- Package: `ffxiv_visland/bin/Release/visland/latest.zip`.
-- `latest.zip` SHA-256: `375cc1cf3d62a0824d7f6d22343c60df2fd4252f9993060c4392411d3b0b406d`.
+- `AssemblyVersion`: 0.0.0.137 in the DLL, upstream's release tag `v0.0.0.137`, which points at the base; upstream's CI passes the tag as `AssemblyVersion`. The published manifest says 0.0.0.13701 (Taiwan patch 1; see the home repo's `AGENTS.md`, Registry).
+- Package: `.local/packages/ffxiv_visland/latest.zip` in the home repo, the build's `ffxiv_visland/bin/Release/visland/latest.zip` with that manifest version.
+- `latest.zip` SHA-256: `3a3e26c57182b800587f6af6c28d48292712d687b21e052fa341532854b3c6b1`.
 
 Earlier deployed copy (manifest file dated 2026-08-02; not redeployed on 2026-11-27):
 
