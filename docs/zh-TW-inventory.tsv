@@ -279,8 +279,8 @@ ad33a98fe5	ffxiv_visland/Gathering/GatherWindow.cs	189	preserve	-	{0}###{1}
 0cac2a5c49	ffxiv_visland/Gathering/GatherWindow.cs	228	preserve	-				
 9cf215fe90	ffxiv_visland/Gathering/GatherWindow.cs	240	internal-id	-	Advanced Options	Advanced=高級#Addon:12387:0		popup ID opened by OpenPopup at line 160
 439a066dd4	ffxiv_visland/Gathering/GatherWindow.cs	243	translate	P1	Global Route Editing Options		全域路線編輯選項	
-4f425f7399	ffxiv_visland/Gathering/GatherWindow.cs	244	translate	P1	Default Waypoint Radius	Radius=範圍#Addon:710:0;waypoint=路徑點#glossary	預設路徑點範圍	glossary: waypoint=路徑點
-724aa7593f	ffxiv_visland/Gathering/GatherWindow.cs	246	translate	P1	Default Interaction Radius	Radius=範圍#Addon:710:0	預設互動範圍	
+4f425f7399	ffxiv_visland/Gathering/GatherWindow.cs	244	translate	P1	Default Waypoint Radius	!Radius=範圍#Addon:710:0;waypoint=路徑點#glossary	預設路徑點半徑	glossary: waypoint=路徑點
+724aa7593f	ffxiv_visland/Gathering/GatherWindow.cs	246	translate	P1	Default Interaction Radius	!Radius=範圍#Addon:710:0	預設互動半徑	
 945b60e60e	ffxiv_visland/Gathering/GatherWindow.cs	249	translate	P1	Global Route Operation Options		全域路線運作選項	
 4e736fc334	ffxiv_visland/Gathering/GatherWindow.cs	251	translate	P1	Auto Enable Island Sanctuary Gather Mode	Island Sanctuary=開拓無人島#Addon:15101:0;Gather=收穫模式#MJIHudMode:1:1	自動啟用開拓無人島收穫模式	Gather Mode = MJIHudMode:1 Gather
 9471ffd82d	ffxiv_visland/Gathering/GatherWindow.cs	253	translate	P1	"Enables ""Gather Mode"" when on your Island Sanctuary automatically when commencing a route."	Island Sanctuary=開拓無人島#Addon:15101:0;Gather=收穫模式#MJIHudMode:1:1	在開拓無人島開始執行路線時，自動啟用「收穫模式」。	Gather Mode = MJIHudMode:1 Gather
@@ -332,17 +332,17 @@ cd32fcef61	ffxiv_visland/Gathering/GatherWindow.cs	459	preserve	-	[{0}] {1}
 b197261352	ffxiv_visland/Gathering/GatherWindow.cs	473	translate	P1	Food set here will apply to this route only and overrides the global food setting.	!Food=飽腹度#Addon:15209:0;Meal=食品#ItemUICategory:46:0	此處設定的食品只套用到此路線，並覆寫全域食品設定。	!Food: Addon:15209 is the pasture food level; the combo lists ItemUICategory 46 食品
 79454a8ef5	ffxiv_visland/Gathering/GatherWindow.cs	475	translate	P1	Mass Editing		批次編輯	
 ec65e30ba3	ffxiv_visland/Gathering/GatherWindow.cs	476	translate	P1	Pathfind		尋路	
-a0747ca532	ffxiv_visland/Gathering/GatherWindow.cs	478	translate	P1	Apply All	Apply All=全部應用#Addon:8273:0	全部應用	
+a0747ca532	ffxiv_visland/Gathering/GatherWindow.cs	478	translate	P1	Apply All	!Apply All=全部應用#Addon:8273:0	全部套用	
 9f751fae16	ffxiv_visland/Gathering/GatherWindow.cs	484	translate	P1	Zone	zone=區域#glossary	區域	
-09e958fecb	ffxiv_visland/Gathering/GatherWindow.cs	486	translate	P1	Apply All	Apply All=全部應用#Addon:8273:0	全部應用	
-ee703fd2c6	ffxiv_visland/Gathering/GatherWindow.cs	492	translate	P1	Radius	Radius=範圍#Addon:710:0	範圍	
-c2b942b199	ffxiv_visland/Gathering/GatherWindow.cs	494	translate	P1	Apply All	Apply All=全部應用#Addon:8273:0	全部應用	
+09e958fecb	ffxiv_visland/Gathering/GatherWindow.cs	486	translate	P1	Apply All	!Apply All=全部應用#Addon:8273:0	全部套用	
+ee703fd2c6	ffxiv_visland/Gathering/GatherWindow.cs	492	translate	P1	Radius	!Radius=範圍#Addon:710:0	半徑	
+c2b942b199	ffxiv_visland/Gathering/GatherWindow.cs	494	translate	P1	Apply All	!Apply All=全部應用#Addon:8273:0	全部套用	
 19d19bbc49	ffxiv_visland/Gathering/GatherWindow.cs	500	translate	P1	Interaction type		互動類型	
-7ff35d139c	ffxiv_visland/Gathering/GatherWindow.cs	502	translate	P1	Apply All	Apply All=全部應用#Addon:8273:0	全部應用	
+7ff35d139c	ffxiv_visland/Gathering/GatherWindow.cs	502	translate	P1	Apply All	!Apply All=全部應用#Addon:8273:0	全部套用	
 75ed5a7bcb	ffxiv_visland/Gathering/GatherWindow.cs	517	translate	P1	Set Position to Current		將位置設為目前位置	
 80bc4acc43	ffxiv_visland/Gathering/GatherWindow.cs	519	translate	P1	Position		位置	
 62da131f65	ffxiv_visland/Gathering/GatherWindow.cs	522	translate	P1	Zone ID	ID=編號#Addon:1897:0;zone=區域#glossary	區域編號	
-788ad0aeae	ffxiv_visland/Gathering/GatherWindow.cs	525	translate	P1	Radius (yalms)	Radius=範圍#Addon:710:0;yalm=星碼#glossary	範圍 (星碼)	
+788ad0aeae	ffxiv_visland/Gathering/GatherWindow.cs	525	translate	P1	Radius (yalms)	!Radius=範圍#Addon:710:0;yalm=星碼#glossary	半徑 (星碼)	
 9417e7ffa2	ffxiv_visland/Gathering/GatherWindow.cs	528	translate	P1	Movement mode	Movement=移動方式#Addon:8313:0	移動方式	
 f23cbbb1aa	ffxiv_visland/Gathering/GatherWindow.cs	534	translate	P1	Pathfind?		尋路？	
 092cc4cbb6	ffxiv_visland/Gathering/GatherWindow.cs	538	translate	P1	This features requires {0} to be installed.		此功能需要安裝 {0}。	
@@ -390,9 +390,9 @@ b3d8ede4ab	ffxiv_visland/Gathering/OverrideMovement.cs	131	log	-	Legacy mode is 
 2e32ed07f3	ffxiv_visland/Gathering/OverrideMovement.cs	131	log	-	enabled			
 db61e49291	ffxiv_visland/Gathering/OverrideMovement.cs	131	log	-	disabled			
 978367295b	ffxiv_visland/Granary/GranaryConfig.cs	10	translate	P1	Manual		手動	wrapped at use: ffxiv_visland/Helpers/UICombo.cs:19 Description attribute; translated at UICombo.EnumString
-c4ea3ea61f	ffxiv_visland/Granary/GranaryConfig.cs	13	translate	P1	Max out, keep same destination	Max=最大#Addon:14347:0	延長至最大，保持相同目的地	wrapped at use: ffxiv_visland/Helpers/UICombo.cs:19 Description attribute; translated at UICombo.EnumString
-aed3bddb60	ffxiv_visland/Granary/GranaryConfig.cs	16	translate	P1	Max out and select expedition bringing rare resources with two lowest counts	Rare Resources=稀少開拓素材#Addon:14335:0;Max=最大#Addon:14347:0;Expedition Area=探索目的地#Addon:14333:0	延長至最大，並選擇帶回持有數量最少的兩種稀少開拓素材的探索目的地	wrapped at use: ffxiv_visland/Helpers/UICombo.cs:19 Description attribute; translated at UICombo.EnumString
-062d842984	ffxiv_visland/Granary/GranaryConfig.cs	19	translate	P1	Max out and select expedition bringing rare resource with lowest count in both granaries	Granaries=囤貨倉庫#Addon:14268:0;Max=最大#Addon:14347:0;Expedition Area=探索目的地#Addon:14333:0	延長至最大，並選擇帶回兩座囤貨倉庫中持有數量最少的稀少開拓素材的探索目的地	wrapped at use: ffxiv_visland/Helpers/UICombo.cs:19 Description attribute; translated at UICombo.EnumString
+c4ea3ea61f	ffxiv_visland/Granary/GranaryConfig.cs	13	translate	P1	Max out, keep same destination	!Max=最大#Addon:14347:0	延長至最長天數，保留原目的地	wrapped at use: ffxiv_visland/Helpers/UICombo.cs:19 Description attribute; translated at UICombo.EnumString
+aed3bddb60	ffxiv_visland/Granary/GranaryConfig.cs	16	translate	P1	Max out and select expedition bringing rare resources with two lowest counts	Rare Resources=稀少開拓素材#Addon:14335:0;!Max=最大#Addon:14347:0;Expedition Area=探索目的地#Addon:14333:0	延長至最長天數，並選擇帶回持有數量最少的兩種稀少開拓素材的探索目的地	wrapped at use: ffxiv_visland/Helpers/UICombo.cs:19 Description attribute; translated at UICombo.EnumString
+062d842984	ffxiv_visland/Granary/GranaryConfig.cs	19	translate	P1	Max out and select expedition bringing rare resource with lowest count in both granaries	Granaries=囤貨倉庫#Addon:14268:0;!Max=最大#Addon:14347:0;Expedition Area=探索目的地#Addon:14333:0	延長至最長天數，並為兩座囤貨倉庫選擇能帶回目前持有量最少的稀少開拓素材的探索目的地	wrapped at use: ffxiv_visland/Helpers/UICombo.cs:19 Description attribute; translated at UICombo.EnumString
 53383216a6	ffxiv_visland/Granary/GranaryDebug.cs	16	preserve	-	Granaries state: {0:X}	Granaries=囤貨倉庫#Addon:14268:0		debug tree of game struct fields
 cf90d95061	ffxiv_visland/Granary/GranaryDebug.cs	26	preserve	-	Agent: {0:X}			debug tree of game struct fields
 49ed701863	ffxiv_visland/Granary/GranaryDebug.cs	30	preserve	-	Granaries state: {0:X}	Granaries=囤貨倉庫#Addon:14268:0		debug tree of game struct fields
@@ -431,7 +431,7 @@ ccb5454507	ffxiv_visland/Granary/GranaryWindow.cs	15	preserve	-	MJIGatheringHous
 1ba40db57d	ffxiv_visland/Granary/GranaryWindow.cs	36	translate	P1	Debug		偵錯	
 90c0d4ad4b	ffxiv_visland/Granary/GranaryWindow.cs	58	translate	P1	Auto Collect	Collect=領取#Addon:14337:0	自動領取	
 c4ec661cc3	ffxiv_visland/Granary/GranaryWindow.cs	60	translate	P1	Auto Reassign	!Reassign=重新委託#Addon:2393:0	自動重新指派	!Reassign: Addon:2393 is the retainer venture reassign, not the granary expedition
-d9971f2cfd	ffxiv_visland/Granary/GranaryWindow.cs	62	translate	P1	Apply!	Apply=應用#Addon:14354:0	應用！	
+d9971f2cfd	ffxiv_visland/Granary/GranaryWindow.cs	62	translate	P1	Apply!	!Apply=應用#Addon:14354:0	套用！	
 7f09101635	ffxiv_visland/Granary/GranaryWindow.cs	73	internal-id	-	table			
 40481c3c67	ffxiv_visland/Granary/GranaryWindow.cs	76	translate	P1	Expedition	Expedition Area=探索目的地#Addon:14333:0	探索目的地	
 9013b1eb82	ffxiv_visland/Granary/GranaryWindow.cs	77	translate	P1	Granary 1	Granaries=囤貨倉庫#Addon:14268:0	囤貨倉庫 1	
@@ -872,7 +872,7 @@ dc84336f27	ffxiv_visland/Workshop/WorkshopOCImport.cs	49	translate	P1	Import Rec
 d73bc57b5a	ffxiv_visland/Workshop/WorkshopOCImport.cs	52	translate	P1	"This importer detects the presence of an item's name (not including ""Isleworks"" et al) on each line.\n"		此匯入工具會偵測每一行中是否有道具名稱 (不含「Isleworks」等字樣)。\n	
 6fb47c2651	ffxiv_visland/Workshop/WorkshopOCImport.cs	53	translate	P1	You can copy an entire workshop's schedule from the discord, junk included.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;Workshop=開拓工坊#Addon:15542:0	你可以從 Discord 複製整個開拓工坊的生產計畫，連同無關內容一起。	!You: pronoun
 2e3d5645e2	ffxiv_visland/Workshop/WorkshopOCImport.cs	62	translate	P1	Favours	Felicitous Favors=貓耳小員的請求#Addon:15569:0	貓耳小員的請求	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
-955b8d9d66	ffxiv_visland/Workshop/WorkshopOCImport.cs	63	translate	P1	"Click the ""This Week's Favors"" or ""Next Week's Favors"" button to generate a bot command for the OC discord for your favors.\n"	!This Week=本周#Addon:3502:0;Current Season=本週期#Addon:15579:0;Next Season=下週期#Addon:15580:0;Felicitous Favors=貓耳小員的請求#Addon:15569:0	點擊「本週期貓耳小員的請求」或「下週期貓耳小員的請求」按鈕，為你的貓耳小員的請求產生 OC Discord 的機器人指令。\n	!This Week: island week = season: Current Season 本週期 Addon:15579:0, Next Season 下週期 Addon:15580:0
+955b8d9d66	ffxiv_visland/Workshop/WorkshopOCImport.cs	63	translate	P1	"Click the ""This Week's Favors"" or ""Next Week's Favors"" button to generate a bot command for the OC discord for your favors.\n"	!This Week=本周#Addon:3502:0;Current Season=本週期#Addon:15579:0;Next Season=下週期#Addon:15580:0;Felicitous Favors=貓耳小員的請求#Addon:15569:0	點擊「本週期貓耳小員的請求」或「下週期貓耳小員的請求」按鈕，產生可在 OC Discord 查詢你的貓耳小員的請求的機器人指令。\n	!This Week: island week = season: Current Season 本週期 Addon:15579:0, Next Season 下週期 Addon:15580:0
 a0d67d6eb6	ffxiv_visland/Workshop/WorkshopOCImport.cs	64	translate	P1	Then click the #bot-spam button to open discord to the channel, paste in the command and copy its output.\n		接著點擊 #bot-spam 按鈕在 Discord 開啟該頻道，貼上指令並複製其輸出。\n	
 2bc98b85c7	ffxiv_visland/Workshop/WorkshopOCImport.cs	65	translate	P1	"Finally, click the ""Override 4th workshop"" button to replace the regular recommendations with favor recommendations."	Felicitous Favors=貓耳小員的請求#Addon:15569:0;Workshop=開拓工坊#Addon:15542:0	最後點擊「以剪貼簿中的貓耳小員的請求生產計畫覆寫第 4 座開拓工坊」按鈕，以貓耳小員的請求推薦取代一般推薦。	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
 95d458551d	ffxiv_visland/Workshop/WorkshopOCImport.cs	67	translate	P1	This Week's Favors	!This Week=本周#Addon:3502:0;Current Season=本週期#Addon:15579:0;Felicitous Favors=貓耳小員的請求#Addon:15569:0	本週期貓耳小員的請求	!This Week: island week = season: Current Season 本週期 Addon:15579:0, Next Season 下週期 Addon:15580:0
@@ -882,11 +882,11 @@ a0d67d6eb6	ffxiv_visland/Workshop/WorkshopOCImport.cs	64	translate	P1	Then click
 c5b9d0ba29	ffxiv_visland/Workshop/WorkshopOCImport.cs	76	preserve	-	https://discord.com/channels/1034534280757522442/1034985297391407126			
 d5cb75cb7a	ffxiv_visland/Workshop/WorkshopOCImport.cs	77	translate	P1	: Discord app\n: Discord in browser		：Discord 應用程式\n：瀏覽器中的 Discord	
 f47bf1fa31	ffxiv_visland/Workshop/WorkshopOCImport.cs	79	translate	P1	Override 4th workshop with favor schedules from clipboard	Felicitous Favors=貓耳小員的請求#Addon:15569:0;Workshop=開拓工坊#Addon:15542:0	以剪貼簿中的貓耳小員的請求生產計畫覆寫第 4 座開拓工坊	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
-8c7f4b14a0	ffxiv_visland/Workshop/WorkshopOCImport.cs	81	translate	P1	Override closest workshops with favor schedules from clipboard	Felicitous Favors=貓耳小員的請求#Addon:15569:0;Workshops=開拓工坊#Addon:14267:0	以剪貼簿中的貓耳小員的請求生產計畫覆寫最近的開拓工坊	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
+8c7f4b14a0	ffxiv_visland/Workshop/WorkshopOCImport.cs	81	translate	P1	Override closest workshops with favor schedules from clipboard	Felicitous Favors=貓耳小員的請求#Addon:15569:0;Workshops=開拓工坊#Addon:14267:0	以剪貼簿中的貓耳小員的請求生產計畫覆寫最早的開拓工坊排程	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
 f772ecb299	ffxiv_visland/Workshop/WorkshopOCImport.cs	86	translate	P1	Override 4th workshop with favors:	Felicitous Favors=貓耳小員的請求#Addon:15569:0;Workshop=開拓工坊#Addon:15542:0	以貓耳小員的請求覆寫第 4 座開拓工坊：	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
 06d40b074e	ffxiv_visland/Workshop/WorkshopOCImport.cs	88	translate	P1	This Week	!This Week=本周#Addon:3502:0;Current Season=本週期#Addon:15579:0	本週期	!This Week: island week = season: Current Season 本週期 Addon:15579:0, Next Season 下週期 Addon:15580:0
 0fe5f9f74f	ffxiv_visland/Workshop/WorkshopOCImport.cs	91	translate	P1	Next Week	Next Season=下週期#Addon:15580:0	下週期	island week = season: Current Season 本週期 Addon:15579:0, Next Season 下週期 Addon:15580:0
-808eb4385f	ffxiv_visland/Workshop/WorkshopOCImport.cs	94	translate	P1	Override closest workshops with favors:	Felicitous Favors=貓耳小員的請求#Addon:15569:0;Workshops=開拓工坊#Addon:14267:0	以貓耳小員的請求覆寫最近的開拓工坊：	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
+808eb4385f	ffxiv_visland/Workshop/WorkshopOCImport.cs	94	translate	P1	Override closest workshops with favors:	Felicitous Favors=貓耳小員的請求#Addon:15569:0;Workshops=開拓工坊#Addon:14267:0	以貓耳小員的請求覆寫最早的開拓工坊排程：	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
 9dfc36153b	ffxiv_visland/Workshop/WorkshopOCImport.cs	97	translate	P1	This Week	!This Week=本周#Addon:3502:0;Current Season=本週期#Addon:15579:0	本週期	!This Week: island week = season: Current Season 本週期 Addon:15579:0, Next Season 下週期 Addon:15580:0
 81259fee79	ffxiv_visland/Workshop/WorkshopOCImport.cs	100	translate	P1	Next Week	Next Season=下週期#Addon:15580:0	下週期	island week = season: Current Season 本週期 Addon:15579:0, Next Season 下週期 Addon:15580:0
 cb66122953	ffxiv_visland/Workshop/WorkshopOCImport.cs	106	translate	P1	Set Schedule:	Schedule=制定生產計畫#Addon:15131:0	制定生產計畫：	
@@ -969,6 +969,6 @@ a274cbce57	ffxiv_visland/Workshop/WorkshopWindow.cs	34	translate	P1	OC import		O
 da3fe640aa	ffxiv_visland/Workshop/WorkshopWindow.cs	43	translate	P1	Debug		偵錯	
 1337ecbc90	ffxiv_visland/Workshop/WorkshopWindow.cs	63	translate	P1	Automatically select next cycle on open	Cycle=生產日#Addon:15156:0	開啟時自動選擇下一個生產日	
 83b6444c5a	ffxiv_visland/Workshop/WorkshopWindow.cs	65	translate	P1	Automatically import base recs on open		開啟時自動匯入基礎推薦	
-3e9dea5a9a	ffxiv_visland/Workshop/WorkshopWindow.cs	67	translate	P1	Use experimental favor solver	Felicitous Favors=貓耳小員的請求#Addon:15569:0;solver=求解器#glossary	使用實驗性的貓耳小員的請求求解器	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
+3e9dea5a9a	ffxiv_visland/Workshop/WorkshopWindow.cs	67	translate	P1	Use experimental favor solver	!Felicitous Favors=貓耳小員的請求#Addon:15569:0;solver=求解器#glossary	使用貓耳小員請求的實驗性求解器	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
 8ac134ea4b	ffxiv_visland/visland.json	4	hardcoded	P0	Automate island sanctuary activities	Island Sanctuary=開拓無人島#Addon:15101:0	自動化開拓無人島活動	
 5856b7d306	ffxiv_visland/visland.json	5	hardcoded	P0	Automate gathering, workshop assignments, etc.	Gathering=採集#AchievementCategory:56:0;Workshop=開拓工坊#Addon:15542:0	自動化採集、開拓工坊指派等。	
