@@ -63,7 +63,7 @@ e2cadb680d	ffxiv_visland/Farm/FarmWindow.cs	16	preserve	-	MJIFarmManagement
 0b1de29ef5	ffxiv_visland/Farm/FarmWindow.cs	80	translate	P1	Inventory is full!	Inventory=背包#Addon:12209:0	背包已滿！	
 f54df78269	ffxiv_visland/Farm/FarmWindow.cs	80	translate	P1	Warning: some resources will overcap!		警告：部分素材將超出持有上限！	
 250dc55e2c	ffxiv_visland/Farm/FarmWindow.cs	96	translate	P1	Dismiss all	!Dismiss=收回#Addon:644:0;!Dismiss=かえす#Addon:8350:0;!Dismiss=不採用#Addon:10661:0;Dismiss Gardener=結束託管種植#Addon:15338:0	全部結束託管種植	!Dismiss: generic sense; farm dismiss = Dismiss Gardener
-521609491b	ffxiv_visland/Farm/FarmWindow.cs	100	translate	P1	Entrust all	Entrust to Gardener=開始託管種植#Addon:15337:0;entrust=保管#glossary	全部開始託管種植	
+521609491b	ffxiv_visland/Farm/FarmWindow.cs	100	translate	P1	Entrust all	Entrust to Gardener=開始託管種植#Addon:15337:0;!entrust=保管#glossary	全部開始託管種植	
 294d1bb4cb	ffxiv_visland/Farm/FarmWindow.cs	107	internal-id	-	table			
 86d4375673	ffxiv_visland/Farm/FarmWindow.cs	110	translate	P1	Slot	Plot=地壟#Addon:14312:0	地壟	farm slot = plot
 04c7127446	ffxiv_visland/Farm/FarmWindow.cs	111	translate	P1	Operations		操作	
@@ -71,7 +71,7 @@ f54df78269	ffxiv_visland/Farm/FarmWindow.cs	80	translate	P1	Warning: some resour
 278effdfb5	ffxiv_visland/Farm/FarmWindow.cs	133	translate	P1	Collect	Collect=領取#Addon:14337:0	領取	
 d68102071c	ffxiv_visland/Farm/FarmWindow.cs	136	translate	P1	Collect & dismiss	Collect=領取#Addon:14337:0;Dismiss Gardener=結束託管種植#Addon:15338:0	領取並結束託管種植	
 3bca67d426	ffxiv_visland/Farm/FarmWindow.cs	142	translate	P1	Dismiss	!Dismiss=收回#Addon:644:0;!Dismiss=かえす#Addon:8350:0;!Dismiss=不採用#Addon:10661:0;Dismiss Gardener=結束託管種植#Addon:15338:0	結束託管種植	!Dismiss: generic sense; farm dismiss = Dismiss Gardener
-e97b4ee4af	ffxiv_visland/Farm/FarmWindow.cs	149	translate	P1	Entrust	Entrust to Gardener=開始託管種植#Addon:15337:0;entrust=保管#glossary	開始託管種植	
+e97b4ee4af	ffxiv_visland/Farm/FarmWindow.cs	149	translate	P1	Entrust	Entrust to Gardener=開始託管種植#Addon:15337:0;!entrust=保管#glossary	開始託管種植	
 828269b2ba	ffxiv_visland/Farm/FarmWindow.cs	196	log	-	Collecting slot {0}, dismiss={1}			
 4200c9c8b6	ffxiv_visland/Farm/FarmWindow.cs	209	log	-	Collecting everything from farm			
 07269c850c	ffxiv_visland/Farm/FarmWindow.cs	220	log	-	Dismissing slot {0}			
