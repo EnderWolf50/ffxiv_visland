@@ -46,11 +46,11 @@ public unsafe class WorkshopOCImport
     {
         using var globalDisable = ImRaii.Disabled(_pendingActions.Count > 0); // disallow any manipulations while delayed actions are in progress
 
-        if (ImGui.Button("Import Recommendations From Clipboard"))
+        if (ImGui.Button(Loc.T("Import Recommendations From Clipboard")))
             ImportRecsFromClipboard(false);
-        ImGuiComponents.HelpMarker("This is for importing schedules from the Overseas Casuals' Discord from your clipboard.\n" +
-                        "This importer detects the presence of an item's name (not including \"Isleworks\" et al) on each line.\n" +
-                        "You can copy an entire workshop's schedule from the discord, junk included.");
+        ImGuiComponents.HelpMarker(Loc.T("This is for importing schedules from the Overseas Casuals' Discord from your clipboard.\n") +
+                        Loc.T("This importer detects the presence of an item's name (not including \"Isleworks\" et al) on each line.\n") +
+                        Loc.T("You can copy an entire workshop's schedule from the discord, junk included."));
 
         if (Recommendations.Empty)
             return;
@@ -59,59 +59,59 @@ public unsafe class WorkshopOCImport
 
         if (!_config.UseFavorSolver)
         {
-            ImGui.TextUnformatted("Favours");
-            ImGuiComponents.HelpMarker("Click the \"This Week's Favors\" or \"Next Week's Favors\" button to generate a bot command for the OC discord for your favors.\n" +
-                    "Then click the #bot-spam button to open discord to the channel, paste in the command and copy its output.\n" +
-                    "Finally, click the \"Override 4th workshop\" button to replace the regular recommendations with favor recommendations.");
+            ImGui.TextUnformatted(Loc.T("Favours"));
+            ImGuiComponents.HelpMarker(Loc.T("Click the \"This Week's Favors\" or \"Next Week's Favors\" button to generate a bot command for the OC discord for your favors.\n") +
+                    Loc.T("Then click the #bot-spam button to open discord to the channel, paste in the command and copy its output.\n") +
+                    Loc.T("Finally, click the \"Override 4th workshop\" button to replace the regular recommendations with favor recommendations."));
 
-            if (ImGuiComponents.IconButtonWithText(Dalamud.Interface.FontAwesomeIcon.Clipboard, "This Week's Favors"))
+            if (ImGuiComponents.IconButtonWithText(Dalamud.Interface.FontAwesomeIcon.Clipboard, Loc.T("This Week's Favors")))
                 ImGui.SetClipboardText(CreateFavorRequestCommand(false));
             ImGui.SameLine();
-            if (ImGuiComponents.IconButtonWithText(Dalamud.Interface.FontAwesomeIcon.Clipboard, "Next Week's Favors"))
+            if (ImGuiComponents.IconButtonWithText(Dalamud.Interface.FontAwesomeIcon.Clipboard, Loc.T("Next Week's Favors")))
                 ImGui.SetClipboardText(CreateFavorRequestCommand(true));
 
             if (ImGui.Button("Overseas Casuals > #bot-spam"))
                 Util.OpenLink("discord://discord.com/channels/1034534280757522442/1034985297391407126");
             if (ImGui.IsItemClicked(ImGuiMouseButton.Right))
                 Util.OpenLink("https://discord.com/channels/1034534280757522442/1034985297391407126");
-            ImGuiComponents.HelpMarker("\uE051: Discord app\n\uE052: Discord in browser");
+            ImGuiComponents.HelpMarker(Loc.T("\uE051: Discord app\n\uE052: Discord in browser"));
 
-            if (ImGui.Button("Override 4th workshop with favor schedules from clipboard"))
+            if (ImGui.Button(Loc.T("Override 4th workshop with favor schedules from clipboard")))
                 OverrideSideRecsLastWorkshopClipboard();
-            if (ImGui.Button("Override closest workshops with favor schedules from clipboard"))
+            if (ImGui.Button(Loc.T("Override closest workshops with favor schedules from clipboard")))
                 OverrideSideRecsAsapClipboard();
         }
         else
         {
-            ImGuiEx.TextV("Override 4th workshop with favors:");
+            ImGuiEx.TextV(Loc.T("Override 4th workshop with favors:"));
             ImGui.SameLine();
-            if (ImGui.Button($"This Week##4th"))
+            if (ImGui.Button(Loc.T($"This Week##4th")))
                 OverrideSideRecsLastWorkshopSolver(false);
             ImGui.SameLine();
-            if (ImGui.Button($"Next Week##4th"))
+            if (ImGui.Button(Loc.T($"Next Week##4th")))
                 OverrideSideRecsLastWorkshopSolver(true);
 
-            ImGuiEx.TextV("Override closest workshops with favors:");
+            ImGuiEx.TextV(Loc.T("Override closest workshops with favors:"));
             ImGui.SameLine();
 
-            if (ImGui.Button($"This Week##asap"))
+            if (ImGui.Button(Loc.T($"This Week##asap")))
                 OverrideSideRecsAsapSolver(false);
             ImGui.SameLine();
-            if (ImGui.Button($"Next Week##asap"))
+            if (ImGui.Button(Loc.T($"Next Week##asap")))
                 OverrideSideRecsAsapSolver(true);
         }
 
         ImGui.Separator();
 
-        ImGuiEx.TextV("Set Schedule:");
+        ImGuiEx.TextV(Loc.T("Set Schedule:"));
         ImGui.SameLine();
-        if (ImGui.Button("This Week"))
+        if (ImGui.Button(Loc.T("This Week")))
             ApplyRecommendations(false);
         ImGui.SameLine();
-        if (ImGui.Button("Next Week"))
+        if (ImGui.Button(Loc.T("Next Week")))
             ApplyRecommendations(true);
         ImGui.SameLine();
-        ImGui.Checkbox("Ignore 4th Workshop", ref IgnoreFourthWorkshop);
+        ImGui.Checkbox(Loc.T("Ignore 4th Workshop"), ref IgnoreFourthWorkshop);
         ImGui.Separator();
 
         DrawCycleRecommendations();
@@ -125,7 +125,7 @@ public unsafe class WorkshopOCImport
         }
         catch (Exception ex)
         {
-            ReportError($"Error: {ex.Message}", silent);
+            ReportError(Loc.F("Error: {0}", ex.Message), silent);
         }
     }
 
@@ -137,9 +137,9 @@ public unsafe class WorkshopOCImport
         using var scrollSection = ImRaii.Child("ScrollableSection");
         foreach (var (c, r) in Recommendations.Enumerate())
         {
-            ImGuiEx.TextV($"Cycle {c}:");
+            ImGuiEx.TextV(Loc.F("Cycle {0}:", c));
             ImGui.SameLine();
-            if (ImGui.Button($"Set on Active Cycle##{c}"))
+            if (ImGui.Button(Loc.T($"Set on Active Cycle##{c}")))
                 ApplyRecommendationToCurrentCycle(r);
 
             using var outerTable = ImRaii.Table($"table_{c}", r.Workshops.Count, tableFlags);
@@ -148,20 +148,20 @@ public unsafe class WorkshopOCImport
                 var workshopLimit = r.Workshops.Count - (IgnoreFourthWorkshop && r.Workshops.Count > 1 ? 1 : 0);
                 if (r.Workshops.Count <= 1)
                 {
-                    ImGui.TableSetupColumn(IgnoreFourthWorkshop ? $"Workshops 1-{maxWorkshops - 1}" : "All Workshops");
+                    ImGui.TableSetupColumn(IgnoreFourthWorkshop ? Loc.F("Workshops 1-{0}", maxWorkshops - 1) : Loc.T("All Workshops"));
                 }
                 else if (r.Workshops.Count < maxWorkshops)
                 {
                     var numDuplicates = 1 + maxWorkshops - r.Workshops.Count;
-                    ImGui.TableSetupColumn($"Workshops 1-{numDuplicates}");
+                    ImGui.TableSetupColumn(Loc.F("Workshops 1-{0}", numDuplicates));
                     for (var i = 1; i < workshopLimit; ++i)
-                        ImGui.TableSetupColumn($"Workshop {i + numDuplicates}");
+                        ImGui.TableSetupColumn(Loc.F("Workshop {0}", i + numDuplicates));
                 }
                 else
                 {
                     // favors
                     for (var i = 0; i < workshopLimit; ++i)
-                        ImGui.TableSetupColumn($"Workshop {i + 1}");
+                        ImGui.TableSetupColumn(Loc.F("Workshop {0}", i + 1));
                 }
                 ImGui.TableHeadersRow();
 
@@ -199,7 +199,7 @@ public unsafe class WorkshopOCImport
         var state = MJIManager.Instance()->FavorState;
         if (state == null || state->UpdateState != 2)
         {
-            ReportError($"Favor data not available: {state->UpdateState}");
+            ReportError(Loc.F("Favor data not available: {0}", state->UpdateState));
             return "";
         }
 
@@ -227,7 +227,7 @@ public unsafe class WorkshopOCImport
         }
         catch (Exception ex)
         {
-            ReportError($"Error: {ex.Message}");
+            ReportError(Loc.F("Error: {0}", ex.Message));
         }
     }
 
@@ -252,7 +252,7 @@ public unsafe class WorkshopOCImport
             r.Workshops.Add(o);
         }
         if (overrides.Count > Recommendations.Schedules.Count)
-            Service.ChatGui.Print("Warning: couldn't fit all overrides into base schedule", "visland");
+            Service.ChatGui.Print(Loc.T("Warning: couldn't fit all overrides into base schedule"), "visland");
     }
 
     private void OverrideSideRecsAsapClipboard()
@@ -266,7 +266,7 @@ public unsafe class WorkshopOCImport
         }
         catch (Exception ex)
         {
-            ReportError($"Error: {ex.Message}");
+            ReportError(Loc.F("Error: {0}", ex.Message));
         }
     }
 
@@ -299,7 +299,7 @@ public unsafe class WorkshopOCImport
             nextOverride += batchSize;
         }
         if (nextOverride < overrides.Count)
-            Service.ChatGui.Print("Warning: couldn't fit all overrides into base schedule", "visland");
+            Service.ChatGui.Print(Loc.T("Warning: couldn't fit all overrides into base schedule"), "visland");
     }
 
     private WorkshopSolver.Recs ParseRecs(string str)
@@ -532,7 +532,7 @@ public unsafe class WorkshopOCImport
         }
         catch (Exception ex)
         {
-            ReportError($"Error: {ex.Message}");
+            ReportError(Loc.F("Error: {0}", ex.Message));
         }
     }
 

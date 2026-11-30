@@ -348,7 +348,7 @@ public class GatherRouteDB : Configuration.Node
             if (import != null)
             {
                 if (import.Waypoints.Any(x => (x.Pathfind || x.Interaction == InteractionType.NodeScan) && !NavmeshIPC.IsEnabled))
-                    Svc.Chat.Print($"[{Plugin.Name}] Imported route uses pathfinding, but vnavmesh is not installed. It's located on the same repo as {Plugin.Name} ({Plugin.Repo}).");
+                    Svc.Chat.Print(Loc.F("[{0}] Imported route uses pathfinding, but vnavmesh is not installed. It's located on the same repo as {1} ({2}).", Plugin.Name, Plugin.Name, Plugin.Repo));
 
                 RouteDB.Routes.Add(new() { Name = import!.Name, Group = import.Group, Food = import.Food, Manual = import.Manual, TargetGatherItem = import.TargetGatherItem, Waypoints = import.Waypoints });
                 RouteDB.NotifyModified();
@@ -356,7 +356,7 @@ public class GatherRouteDB : Configuration.Node
         }
         catch (JsonReaderException ex)
         {
-            Service.ChatGui.PrintError($"Failed to import route: {ex.Message}");
+            Service.ChatGui.PrintError(Loc.F("Failed to import route: {0}", ex.Message));
             Service.Log.Error(ex, "Failed to import route");
         }
     }

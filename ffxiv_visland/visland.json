@@ -1,8 +1,8 @@
 {
   "Author": "veyn, croizat",
   "Name": "Visland",
-  "Punchline": "Automate island sanctuary activities",
-  "Description": "Automate gathering, workshop assignments, etc.",
+  "Punchline": "自動化開拓無人島活動",
+  "Description": "自動化採集、開拓工坊指派等。",
   "InternalName": "visland",
   "ApplicableVersion": "any",
   "DalamudApiLevel": 13,

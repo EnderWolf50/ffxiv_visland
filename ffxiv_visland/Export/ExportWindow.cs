@@ -16,7 +16,7 @@ unsafe class ExportWindow : UIAttachedWindow
     private ExportDebug _debug = new();
     private Throttle _exportThrottle = new(); // export seems to close & reopen window?..
 
-    public ExportWindow() : base("Exports Automation", "MJIDisposeShop", new(400, 600))
+    public ExportWindow() : base(Loc.T("Exports Automation"), "MJIDisposeShop", new(400, 600))
     {
         _config = Service.Config.Get<ExportConfig>();
     }
@@ -41,10 +41,10 @@ unsafe class ExportWindow : UIAttachedWindow
         using var tabs = ImRaii.TabBar("Tabs");
         if (tabs)
         {
-            using (var tab = ImRaii.TabItem("Main"))
+            using (var tab = ImRaii.TabItem(Loc.T("Main")))
                 if (tab)
                     DrawMain();
-            using (var tab = ImRaii.TabItem("Debug"))
+            using (var tab = ImRaii.TabItem(Loc.T("Debug")))
                 if (tab)
                     _debug.Draw();
         }
@@ -52,20 +52,20 @@ unsafe class ExportWindow : UIAttachedWindow
 
     private void DrawMain()
     {
-        if (ImGui.Checkbox("Auto Export", ref _config.AutoSell))
+        if (ImGui.Checkbox(Loc.T("Auto Export"), ref _config.AutoSell))
             _config.NotifyModified();
         ImGui.PushItemWidth(150);
-        if (ImGui.SliderInt("Sell normal above", ref _config.NormalLimit, 0, 999))
+        if (ImGui.SliderInt(Loc.T("Sell normal above"), ref _config.NormalLimit, 0, 999))
             _config.NotifyModified();
-        if (ImGui.SliderInt("Sell granary above", ref _config.GranaryLimit, 0, 999))
+        if (ImGui.SliderInt(Loc.T("Sell granary above"), ref _config.GranaryLimit, 0, 999))
             _config.NotifyModified();
-        if (ImGui.SliderInt("Sell farm above", ref _config.FarmLimit, 0, 999))
+        if (ImGui.SliderInt(Loc.T("Sell farm above"), ref _config.FarmLimit, 0, 999))
             _config.NotifyModified();
-        if (ImGui.SliderInt("Sell pasture above", ref _config.PastureLimit, 0, 999))
+        if (ImGui.SliderInt(Loc.T("Sell pasture above"), ref _config.PastureLimit, 0, 999))
             _config.NotifyModified();
         ImGui.PopItemWidth();
 
-        if (ImGui.Button("Sell everything above configured limits"))
+        if (ImGui.Button(Loc.T("Sell everything above configured limits")))
             AutoExport();
     }
 
@@ -83,7 +83,7 @@ unsafe class ExportWindow : UIAttachedWindow
         catch (Exception ex)
         {
             Service.Log.Error($"Error: {ex}");
-            Service.ChatGui.PrintError($"Auto export error: {ex.Message}");
+            Service.ChatGui.PrintError(Loc.F("Auto export error: {0}", ex.Message));
         }
     }
 

@@ -31,16 +31,16 @@ public sealed class Plugin : IDalamudPlugin
 {
     public static string Name => "visland";
     public static string Repo => "https://puni.sh/api/repository/veyn";
-    internal static string HelpMessage => "Opens the Gathering Menu\n" +
-        $"/{Name} moveto <X> <Y> <Z> → move to raw coordinates\n" +
-        $"/{Name} movedir <X> <Y> <Z> → move this many units over (relative to player facing)\n" +
-        $"/{Name} stop → stop current route\n" +
-        $"/{Name} pause → pause current route\n" +
-        $"/{Name} resume → resume current route\n" +
-        $"/{Name} exec <name> → run route by name continuously\n" +
-        $"/{Name} execonce <name> → run route by name once\n" +
-        $"/{Name} exectemp <base64 route> → run unsaved route continuously\n" +
-        $"/{Name} exectemponce <base64 route> → run unsaved route once";
+    internal static string HelpMessage => Loc.T("Opens the Gathering Menu\n") +
+        Loc.F("/{0} moveto <X> <Y> <Z> → move to raw coordinates\n", Name) +
+        Loc.F("/{0} movedir <X> <Y> <Z> → move this many units over (relative to player facing)\n", Name) +
+        Loc.F("/{0} stop → stop current route\n", Name) +
+        Loc.F("/{0} pause → pause current route\n", Name) +
+        Loc.F("/{0} resume → resume current route\n", Name) +
+        Loc.F("/{0} exec <name> → run route by name continuously\n", Name) +
+        Loc.F("/{0} execonce <name> → run route by name once\n", Name) +
+        Loc.F("/{0} exectemp <base64 route> → run unsaved route continuously\n", Name) +
+        Loc.F("/{0} exectemponce <base64 route> → run unsaved route once", Name);
 
     internal static Plugin P = null!;
     internal Automation Automation;
@@ -66,6 +66,7 @@ public sealed class Plugin : IDalamudPlugin
         ECommonsMain.Init(dalamud, this, ECommons.Module.DalamudReflector);
         DalamudReflector.RegisterOnInstalledPluginsChangedEvents(CheckIPC);
         Service.Init(dalamud);
+        Loc.Init(dalamud);
 
         dalamud.Create<Service>();
 
@@ -114,6 +115,7 @@ public sealed class Plugin : IDalamudPlugin
         _wndFarm.Dispose();
         _wndExports.Dispose();
         ECommonsMain.Dispose();
+        Loc.Dispose();
     }
 
     private void OnCommand(string command, string arguments)

@@ -26,10 +26,10 @@ public unsafe class WorkshopDebug
 
     public void Draw()
     {
-        if (ImGui.Button("Clear current cycle"))
+        if (ImGui.Button(Loc.T("Clear current cycle")))
             WorkshopUtils.ClearCurrentCycleSchedule();
         ImGui.SameLine();
-        if (ImGui.Button("Refresh favors/demand"))
+        if (ImGui.Button(Loc.T("Refresh favors/demand")))
             WorkshopUtils.RequestDemandFavors();
 
         var curWeek = WorkshopUtils.CurrentWeek();
@@ -130,24 +130,24 @@ public unsafe class WorkshopDebug
             DrawFavorSetup(0, 4, 8);
             DrawFavorSetup(1, 6, 6);
             DrawFavorSetup(2, 8, 8);
-            ImGuiEx.TextV("Init from game week:");
+            ImGuiEx.TextV(Loc.T("Init from game week:"));
             ImGui.SameLine();
-            if (ImGui.Button("Fetch demand"))
+            if (ImGui.Button(Loc.T("Fetch demand")))
                 WorkshopUtils.RequestDemandFavors();
             ImGui.SameLine();
-            if (ImGui.Button("Prev"))
+            if (ImGui.Button(Loc.T("Prev")))
                 InitFavorsFromGame(0, -1);
             using (ImRaii.Disabled(mji->DemandDirty))
             {
                 ImGui.SameLine();
-                if (ImGui.Button("This"))
+                if (ImGui.Button(Loc.T("This")))
                     InitFavorsFromGame(3, mji->CurrentPopularity);
                 ImGui.SameLine();
-                if (ImGui.Button("Next"))
+                if (ImGui.Button(Loc.T("Next")))
                     InitFavorsFromGame(6, mji->NextPopularity);
             }
 
-            if (ImGui.Button("Solve!"))
+            if (ImGui.Button(Loc.T("Solve!")))
                 _favorSolution = new(_favorState);
 
             if (_favorSolution != null)

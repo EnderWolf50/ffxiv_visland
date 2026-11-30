@@ -1,0 +1,974 @@
+id	file	line	state	priority	en	terms	zh	note
+978f1883e1	ffxiv_visland/CollectStrategy.cs	7	translate	P1	Manual		手動	Description attribute; translated at UICombo.EnumString
+69bb0317ed	ffxiv_visland/CollectStrategy.cs	10	translate	P1	Automatic, if not overcapping		自動，不超出上限時	Description attribute; translated at UICombo.EnumString
+7a7678bfe2	ffxiv_visland/CollectStrategy.cs	13	translate	P1	Automatic, allow overcap		自動，允許超出上限	Description attribute; translated at UICombo.EnumString
+7d7064cc8d	ffxiv_visland/Export/ExportDebug.cs	15	preserve	-	Agent: {0:X}			debug tree of game struct fields
+b480d8de99	ffxiv_visland/Export/ExportDebug.cs	18	preserve	-	OpHandler: {0:X}, vtable=+{1:X}, obj={2:X}			debug tree of game struct fields
+eb0062f360	ffxiv_visland/Export/ExportDebug.cs	19	preserve	-	Unk2C: {0}			debug tree of game struct fields
+6cee31ede0	ffxiv_visland/Export/ExportDebug.cs	20	preserve	-	Init: stage={0}, data-init={1}, dirty={2}			debug tree of game struct fields
+ce0eec40e1	ffxiv_visland/Export/ExportDebug.cs	21	preserve	-	Currency 0: {0} '{1}': {2}/{3}	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0		debug tree of game struct fields
+0a66777c68	ffxiv_visland/Export/ExportDebug.cs	22	preserve	-	Currency 1: {0} '{1}': {2}/{3}	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0		debug tree of game struct fields
+e1ae1defbd	ffxiv_visland/Export/ExportDebug.cs	23	preserve	-	Cur category: {0} '{1}'			debug tree of game struct fields
+b0ac64ad5a	ffxiv_visland/Export/ExportDebug.cs	24	preserve	-	Cur ship item: {0} qty={1}			debug tree of game struct fields
+3a37cf3381	ffxiv_visland/Export/ExportDebug.cs	25	preserve	-	Cur ship bulk: limit={0} stage={1}			debug tree of game struct fields
+d7c28eafd8	ffxiv_visland/Export/ExportDebug.cs	27	preserve	-	All items ({0})			debug tree of game struct fields
+792e260a77	ffxiv_visland/Export/ExportDebug.cs	31	preserve	-	{0}: {1} '{2}', shop-row={3}, count={4}			debug tree of game struct fields
+f06960ea25	ffxiv_visland/Export/ExportDebug.cs	37	preserve	-	Category {0}: {1} items	Category=種類#Addon:612:0;Category=索引#Addon:5490:0;Category=全部條目#Addon:5495:0;Category=範圍#Addon:6624:0;Category=分類#Addon:9075:0;Category=主分類#Addon:13502:0;Category=類別#Addon:14644:0;Category=海島產品分類#Addon:15167:0		debug tree of game struct fields
+3bbc9c20f1	ffxiv_visland/Export/ExportDebug.cs	41	preserve	-	{0}: {1} '{2}' count={3}			debug tree of game struct fields
+74cd9488c9	ffxiv_visland/Export/ExportWindow.cs	19	translate	P0	Exports Automation	Exports=出口#Addon:15263:0	出口自動化	
+a587ca59dd	ffxiv_visland/Export/ExportWindow.cs	19	preserve	-	MJIDisposeShop			
+c51114c87d	ffxiv_visland/Export/ExportWindow.cs	41	internal-id	-	Tabs			
+bdb47626b5	ffxiv_visland/Export/ExportWindow.cs	44	translate	P1	Main		主要	
+37981dda6b	ffxiv_visland/Export/ExportWindow.cs	47	translate	P1	Debug		偵錯	
+016f1105df	ffxiv_visland/Export/ExportWindow.cs	55	translate	P1	Auto Export	Exports=出口#Addon:15263:0	自動出口	
+2624f8a6df	ffxiv_visland/Export/ExportWindow.cs	58	translate	P1	Sell normal above	Exports=出口#Addon:15263:0	出口超出此數量的一般物品	
+760c921cd2	ffxiv_visland/Export/ExportWindow.cs	60	translate	P1	Sell granary above	Exports=出口#Addon:15263:0;Granaries=囤貨倉庫#Addon:14268:0	出口超出此數量的囤貨倉庫物品	
+2d857cd277	ffxiv_visland/Export/ExportWindow.cs	62	translate	P1	Sell farm above	Exports=出口#Addon:15263:0;Cropland=耕地#MJIText:62:0	出口超出此數量的耕地物品	farm = cropland
+4b7124ce18	ffxiv_visland/Export/ExportWindow.cs	64	translate	P1	Sell pasture above	Exports=出口#Addon:15263:0;Pasture=牧場#MJIText:63:0	出口超出此數量的牧場物品	
+71c9811831	ffxiv_visland/Export/ExportWindow.cs	68	translate	P1	Sell everything above configured limits	Exports=出口#Addon:15263:0	出口所有超出設定數量的物品	
+77206defcf	ffxiv_visland/Export/ExportWindow.cs	85	log	-	Error: {0}			
+aed6e5213b	ffxiv_visland/Export/ExportWindow.cs	86	translate	P0	Auto export error: {0}	Exports=出口#Addon:15263:0	自動出口錯誤：{0}	
+f76f6a8bb4	ffxiv_visland/Export/ExportWindow.cs	114	log	-	Islander cowries would overcap			
+ff799a9bb0	ffxiv_visland/Export/ExportWindow.cs	120	log	-	Seafarer cowries would overcap			
+bad2d379f4	ffxiv_visland/Export/ExportWindow.cs	126	log	-	Too many items to export, please report this as a bug!			
+baf456076d	ffxiv_visland/Export/ExportWindow.cs	131	log	-	Exporting {0} items above {1} limit...			
+efc578f437	ffxiv_visland/Farm/FarmDebug.cs	17	preserve	-	State: level={0}, htc={1}, uc={2}, efc={3}			debug tree of game struct fields
+feea496a94	ffxiv_visland/Farm/FarmDebug.cs	19	preserve	-	Expected total yield: {0}			debug tree of game struct fields
+25a003f6ae	ffxiv_visland/Farm/FarmDebug.cs	20	preserve	-	Layout state: {0} {1}	Layout=選擇佈局#Addon:5798:0;Layout=佈局#Addon:5807:0;Layout=規劃#Addon:6237:0		debug tree of game struct fields
+d747663327	ffxiv_visland/Farm/FarmDebug.cs	21	preserve	-	Slot update: {0} {1}			debug tree of game struct fields
+0d16522c69	ffxiv_visland/Farm/FarmDebug.cs	23	preserve	-	Slots			debug tree of game struct fields
+98804abdc8	ffxiv_visland/Farm/FarmDebug.cs	27	preserve	-	{0}: seed={1} '{2}', growth={3}, water={4}, yield={5}, flags={6}, pi={7}, lay={8:X}			debug tree of game struct fields
+63a7e0aa04	ffxiv_visland/Farm/FarmDebug.cs	30	preserve	-	Seeds			debug tree of game struct fields
+18a87be3bd	ffxiv_visland/Farm/FarmDebug.cs	35	preserve	-	{0} = {1} '{2}'			
+50d14135f0	ffxiv_visland/Farm/FarmDebug.cs	41	preserve	-	Agent: {0:X}			debug tree of game struct fields
+0c31e3acb2	ffxiv_visland/Farm/FarmDebug.cs	43	preserve	-	Delay show: {0}	Delay=攻擊間隔#Addon:268:0		debug tree of game struct fields
+2a562d33cf	ffxiv_visland/Farm/FarmDebug.cs	44	preserve	-	OpHandler: {0:X}, vtable=+{1:X}			debug tree of game struct fields
+bcac29e4f4	ffxiv_visland/Farm/FarmDebug.cs	45	preserve	-	Cur ctx menu: row={0}, op={1}			debug tree of game struct fields
+aedabae3d6	ffxiv_visland/Farm/FarmDebug.cs	46	preserve	-	Total yield: avail={0}, expected={1}			debug tree of game struct fields
+311c787250	ffxiv_visland/Farm/FarmDebug.cs	47	preserve	-	Slots: {0}			debug tree of game struct fields
+66927c834a	ffxiv_visland/Farm/FarmDebug.cs	52	preserve	-	{0}: {1}			
+4544c65012	ffxiv_visland/Farm/FarmDebug.cs	54	preserve	-	Seed: {0} '{1}' have={2}	Seed=種子#Addon:6412:0		debug tree of game struct fields
+af3d7a6c2f	ffxiv_visland/Farm/FarmDebug.cs	55	preserve	-	Yield: {0} '{1}' avail={2}	Yield=收穫數#Addon:14319:0		debug tree of game struct fields
+209bd3d9a0	ffxiv_visland/Farm/FarmDebug.cs	56	preserve	-	State: water={0}, growth={1}, care={2}, halt={3}, was-cared={4}, flag8={5}			debug tree of game struct fields
+116473a9cd	ffxiv_visland/Farm/FarmDebug.cs	60	preserve	-	Seeds			debug tree of game struct fields
+69cca353f7	ffxiv_visland/Farm/FarmDebug.cs	64	preserve	-	{0} '{1}', count={2}, u={3}			debug tree of game struct fields
+9e4dc72fd5	ffxiv_visland/Farm/FarmWindow.cs	16	translate	P0	Farm Automation	Cropland=耕地#MJIText:62:0	耕地自動化	farm = cropland
+e2cadb680d	ffxiv_visland/Farm/FarmWindow.cs	16	preserve	-	MJIFarmManagement			
+123480c3bf	ffxiv_visland/Farm/FarmWindow.cs	35	internal-id	-	Tabs			
+29e7c23c37	ffxiv_visland/Farm/FarmWindow.cs	38	translate	P1	Main		主要	
+4db71ae2ab	ffxiv_visland/Farm/FarmWindow.cs	41	translate	P1	Debug		偵錯	
+376fabc562	ffxiv_visland/Farm/FarmWindow.cs	49	translate	P1	Auto Collect	Collect=領取#Addon:14337:0	自動領取	
+873b9c0fee	ffxiv_visland/Farm/FarmWindow.cs	57	translate	P1	Mammets not available!	!Not Available=現在無法領取任務。#Addon:3681:0	魔法人偶無法使用！	!Not Available: quest message; glossary: mammet=魔法人偶 (Addon:14326:0 託管魔法人偶)
+8d62df0568	ffxiv_visland/Farm/FarmWindow.cs	74	translate	P1	Collect all	Collect All=全部領取#Addon:15500:0	全部領取	
+0b1de29ef5	ffxiv_visland/Farm/FarmWindow.cs	80	translate	P1	Inventory is full!	Inventory=背包#Addon:12209:0	背包已滿！	
+f54df78269	ffxiv_visland/Farm/FarmWindow.cs	80	translate	P1	Warning: some resources will overcap!		警告：部分素材將超出持有上限！	
+250dc55e2c	ffxiv_visland/Farm/FarmWindow.cs	96	translate	P1	Dismiss all	!Dismiss=收回#Addon:644:0;!Dismiss=かえす#Addon:8350:0;!Dismiss=不採用#Addon:10661:0;Dismiss Gardener=結束託管種植#Addon:15338:0	全部結束託管種植	!Dismiss: generic sense; farm dismiss = Dismiss Gardener
+521609491b	ffxiv_visland/Farm/FarmWindow.cs	100	translate	P1	Entrust all	Entrust to Gardener=開始託管種植#Addon:15337:0	全部開始託管種植	
+294d1bb4cb	ffxiv_visland/Farm/FarmWindow.cs	107	internal-id	-	table			
+86d4375673	ffxiv_visland/Farm/FarmWindow.cs	110	translate	P1	Slot	Plot=地壟#Addon:14312:0	地壟	farm slot = plot
+04c7127446	ffxiv_visland/Farm/FarmWindow.cs	111	translate	P1	Operations		操作	
+992c04bfa9	ffxiv_visland/Farm/FarmWindow.cs	126	preserve	-	{0}: {1} + {2} / 999			
+278effdfb5	ffxiv_visland/Farm/FarmWindow.cs	133	translate	P1	Collect	Collect=領取#Addon:14337:0	領取	
+d68102071c	ffxiv_visland/Farm/FarmWindow.cs	136	translate	P1	Collect & dismiss	Collect=領取#Addon:14337:0;Dismiss Gardener=結束託管種植#Addon:15338:0	領取並結束託管種植	
+3bca67d426	ffxiv_visland/Farm/FarmWindow.cs	142	translate	P1	Dismiss	!Dismiss=收回#Addon:644:0;!Dismiss=かえす#Addon:8350:0;!Dismiss=不採用#Addon:10661:0;Dismiss Gardener=結束託管種植#Addon:15338:0	結束託管種植	!Dismiss: generic sense; farm dismiss = Dismiss Gardener
+e97b4ee4af	ffxiv_visland/Farm/FarmWindow.cs	149	translate	P1	Entrust	Entrust to Gardener=開始託管種植#Addon:15337:0	開始託管種植	
+828269b2ba	ffxiv_visland/Farm/FarmWindow.cs	196	log	-	Collecting slot {0}, dismiss={1}			
+4200c9c8b6	ffxiv_visland/Farm/FarmWindow.cs	209	log	-	Collecting everything from farm			
+07269c850c	ffxiv_visland/Farm/FarmWindow.cs	220	log	-	Dismissing slot {0}			
+ed4a2cd630	ffxiv_visland/Farm/FarmWindow.cs	230	log	-	Dismissing all			
+854f358af5	ffxiv_visland/Farm/FarmWindow.cs	244	log	-	Entrusting slot {0}, planting {1}			
+f40cc12cf5	ffxiv_visland/Farm/FarmWindow.cs	254	log	-	Entrusting all			
+bcc26e4a13	ffxiv_visland/Gathering/CompatModule.cs	24	preserve	-	MJIHud			addon name
+e5388bab57	ffxiv_visland/Gathering/CompatModule.cs	25	preserve	-	ContextIconMenu			
+af5a2c8dc4	ffxiv_visland/Gathering/CompatModule.cs	29	preserve	-	ContextIconMenu			
+db3bed8026	ffxiv_visland/Gathering/CompatModule.cs	30	preserve	-	ContextIconMenu			
+911d999683	ffxiv_visland/Gathering/CompatModule.cs	47	preserve	-	MoveMode			
+bcd89b9770	ffxiv_visland/Gathering/CompatModule.cs	48	log	-	Legacy mode is now {0}			
+b4bd722709	ffxiv_visland/Gathering/CompatModule.cs	48	log	-	enabled			
+76c9c16040	ffxiv_visland/Gathering/CompatModule.cs	48	log	-	disabled			
+a04cd66741	ffxiv_visland/Gathering/GatherDebug.cs	20	internal-id	-	child			
+a7373291c1	ffxiv_visland/Gathering/GatherDebug.cs	26	translate	P2	AutoRetainer Integration		AutoRetainer 整合	
+087c65ad6d	ffxiv_visland/Gathering/GatherDebug.cs	27	translate	P2	Conditions to Begin	Conditions=條件#Addon:6692:0	開始條件	
+fdc297b8b0	ffxiv_visland/Gathering/GatherDebug.cs	28	translate	P2	One of:		以下任一：	
+33458850fa	ffxiv_visland/Gathering/GatherDebug.cs	31	translate	P2	Subs Ready: {0}	Submersible=潛水艇#Addon:6888:0	潛水艇已就緒：{0}	
+dfe11d3ee2	ffxiv_visland/Gathering/GatherDebug.cs	34	translate	P2	Retainers Ready: {0}	Retainers=僱員#ContentsNoteCategory:9:1	僱員已就緒：{0}	
+37215dfbee	ffxiv_visland/Gathering/GatherDebug.cs	35	translate	P2	Preferred Character == Current Character: {0}	Character=角色#Addon:230:0	Preferred Character == 目前角色：{0}	Preferred Character: AutoRetainer setting name kept
+44ab1b8637	ffxiv_visland/Gathering/GatherDebug.cs	36	translate	P2	Conditions to End	Conditions=條件#Addon:6692:0	結束條件	
+9a0d177321	ffxiv_visland/Gathering/GatherDebug.cs	37	translate	P2	Route paused: {0}		路線已暫停：{0}	
+1ccb4ccf72	ffxiv_visland/Gathering/GatherDebug.cs	38	translate	P2	Retainers finished: {0}	Retainers=僱員#ContentsNoteCategory:9:1	僱員已完成：{0}	
+b40d5c2001	ffxiv_visland/Gathering/GatherDebug.cs	39	translate	P2	All of the below:		以下全部：	
+26c7e2b2c8	ffxiv_visland/Gathering/GatherDebug.cs	42	translate	P2	MultiMode Enabled: {0}		MultiMode 已啟用：{0}	MultiMode: AutoRetainer mode name kept
+e50bf414e5	ffxiv_visland/Gathering/GatherDebug.cs	45	translate	P2	Not Busy: {0}	!Busy=忙碌中#OnlineStatus:12:6	不忙碌：{0}	!Busy: online status, here AutoRetainer IPC busy
+3eb467215f	ffxiv_visland/Gathering/GatherDebug.cs	48	translate	P2	Current Character == Starting Character: {0}	Character=角色#Addon:230:0	目前角色 == 起始角色：{0}	
+af597b93e9	ffxiv_visland/Gathering/GatherDebug.cs	51	translate	P2	No Retainers Ready: {0}	Retainers=僱員#ContentsNoteCategory:9:1	沒有已就緒的僱員：{0}	
+898f726a2f	ffxiv_visland/Gathering/GatherDebug.cs	54	translate	P2	No Subs Ready: {0}	Submersible=潛水艇#Addon:6888:0	沒有已就緒的潛水艇：{0}	
+fbf510584c	ffxiv_visland/Gathering/GatherDebug.cs	55	translate	P2	Preferred Character == Current Character: {0}	Character=角色#Addon:230:0	Preferred Character == 目前角色：{0}	Preferred Character: AutoRetainer setting name kept
+9eb36faa67	ffxiv_visland/Gathering/GatherDebug.cs	60	translate	P2	Target		目標	
+13b1b22826	ffxiv_visland/Gathering/GatherDebug.cs	62	preserve	-	IsNode: {0}			debug field names and values
+a70afe9c1d	ffxiv_visland/Gathering/GatherDebug.cs	63	preserve	-	GatheringType: {0}			debug field names and values
+2a1be28c93	ffxiv_visland/Gathering/GatherDebug.cs	67	translate	P2	Target Item	Item=道具#Addon:355:0	目標道具	
+4c1a799b92	ffxiv_visland/Gathering/GatherDebug.cs	70	preserve	-	[{0}] {1}			
+89ddae0a0f	ffxiv_visland/Gathering/GatherDebug.cs	71	preserve	-	Waypoint: IsNode: {0} Type: {1} NodeJob: {2}			debug field names and values
+f4e818f91a	ffxiv_visland/Gathering/GatherDebug.cs	75	translate	P2	Gathering Addon	Gathering=採集#AchievementCategory:56:0	採集 Addon	
+630c303c8e	ffxiv_visland/Gathering/GatherDebug.cs	76	translate	P2	Integrity: {0}/{1}	Integrity=耐久#Addon:14150:0	耐久：{0}/{1}	
+b576be6ef5	ffxiv_visland/Gathering/GatherDebug.cs	79	preserve	-	[{0}] Lv{1} {2}% {3} {4}			debug field names and values
+35b29f415b	ffxiv_visland/Gathering/GatherDebug.cs	81	internal-id	-				
+3960f83239	ffxiv_visland/Gathering/GatherDebug.cs	87	translate	P2	Gathered Item	Item=道具#Addon:355:0	已採集道具	
+a296c90d52	ffxiv_visland/Gathering/GatherDebug.cs	88	preserve	-	[{0}] {1} {2}			
+438875ba1a	ffxiv_visland/Gathering/GatherDebug.cs	92	translate	P2	Gathering Collectable Addon	Gathering=採集#AchievementCategory:56:0;Collectable=收藏品#Addon:1055:0	採集收藏品 Addon	
+39506bdc8d	ffxiv_visland/Gathering/GatherDebug.cs	93	translate	P2	Item: [{0}] {1}	Item=道具#Addon:355:0	道具：[{0}] {1}	
+5c77ea50e5	ffxiv_visland/Gathering/GatherDebug.cs	94	translate	P2	Integrity: {0}/{1}	Integrity=耐久#Addon:14150:0	耐久：{0}/{1}	
+8d9ffbca4e	ffxiv_visland/Gathering/GatherDebug.cs	95	translate	P2	Collectability: {0}/{1}	Collectability=收藏價值#Addon:1056:0	收藏價值：{0}/{1}	
+b65856b210	ffxiv_visland/Gathering/GatherDebug.cs	96	translate	P2	Scour: {0} Brazen: {1}/{2} Meticulous: {3}	Scour=提煉#Action:22182:0;Brazen=大膽提煉#Action:22183:0;Meticulous=慎重提煉#Action:22184:0	提煉：{0} 大膽提煉：{1}/{2} 慎重提煉：{3}	Brazen/Meticulous: Action:22183 Brazen Prospector, Action:22184 Meticulous Prospector
+bb3b3ac517	ffxiv_visland/Gathering/GatherRouteDB.cs	76	preserve	-				
+69c64da654	ffxiv_visland/Gathering/GatherRouteDB.cs	89	preserve	-				
+61c137cc03	ffxiv_visland/Gathering/GatherRouteDB.cs	90	preserve	-				
+b1eb57e9cf	ffxiv_visland/Gathering/GatherRouteDB.cs	120	preserve	-				
+d7ccbba00a	ffxiv_visland/Gathering/GatherRouteDB.cs	121	preserve	-				
+52a7a579d1	ffxiv_visland/Gathering/GatherRouteDB.cs	153	preserve	-	Routes			JSON key of the route or config file
+551ef369f1	ffxiv_visland/Gathering/GatherRouteDB.cs	157	preserve	-	Name			JSON key of the route or config file
+13ff757476	ffxiv_visland/Gathering/GatherRouteDB.cs	158	preserve	-	Group			JSON key of the route or config file
+b6bfa8d3b8	ffxiv_visland/Gathering/GatherRouteDB.cs	159	preserve	-	Food	Food=飽腹度#Addon:15209:0		JSON key of the route or config file
+4e3c8bae11	ffxiv_visland/Gathering/GatherRouteDB.cs	160	preserve	-	Manual			JSON key of the route or config file
+15795145b7	ffxiv_visland/Gathering/GatherRouteDB.cs	161	preserve	-	TargetGatherItem			
+866cc03281	ffxiv_visland/Gathering/GatherRouteDB.cs	162	preserve	-	Waypoints			JSON key of the route or config file
+a83293ffd6	ffxiv_visland/Gathering/GatherRouteDB.cs	171	preserve	-	DisableOnErrors			
+59f75efc70	ffxiv_visland/Gathering/GatherRouteDB.cs	172	preserve	-	GatherModeOnStart			
+e40114f325	ffxiv_visland/Gathering/GatherRouteDB.cs	173	preserve	-	DefaultWaypointRadius			
+19cc4e5fc6	ffxiv_visland/Gathering/GatherRouteDB.cs	174	preserve	-	DefaultInteractionRadius			
+c5724c9cd7	ffxiv_visland/Gathering/GatherRouteDB.cs	176	preserve	-	TeleportBetweenZones			
+8a427e5af9	ffxiv_visland/Gathering/GatherRouteDB.cs	177	preserve	-	AutoRetainerIntegration			
+8f5f1341f4	ffxiv_visland/Gathering/GatherRouteDB.cs	179	preserve	-	AutoGather			
+d41885744f	ffxiv_visland/Gathering/GatherRouteDB.cs	180	preserve	-	LandDistance			
+3888422ccd	ffxiv_visland/Gathering/GatherRouteDB.cs	181	preserve	-	PathFindCancellationTime			
+2f82efde74	ffxiv_visland/Gathering/GatherRouteDB.cs	183	preserve	-	ExtractMateria			
+0d2ebd9728	ffxiv_visland/Gathering/GatherRouteDB.cs	184	preserve	-	RepairGear			
+555f7bde0c	ffxiv_visland/Gathering/GatherRouteDB.cs	185	preserve	-	RepairPercent			
+0da21242e0	ffxiv_visland/Gathering/GatherRouteDB.cs	186	preserve	-	Desynth			JSON key of the route or config file
+fce33c9319	ffxiv_visland/Gathering/GatherRouteDB.cs	188	preserve	-	GlobalFood			
+6a39782ca6	ffxiv_visland/Gathering/GatherRouteDB.cs	189	preserve	-	GlobalManual			
+b05eb5aa49	ffxiv_visland/Gathering/GatherRouteDB.cs	199	preserve	-	Name			JSON key of the route or config file
+fc95991dc6	ffxiv_visland/Gathering/GatherRouteDB.cs	200	preserve	-	Group			JSON key of the route or config file
+73404de3a1	ffxiv_visland/Gathering/GatherRouteDB.cs	201	preserve	-	Food	Food=飽腹度#Addon:15209:0		JSON key of the route or config file
+5a224aa15b	ffxiv_visland/Gathering/GatherRouteDB.cs	202	preserve	-	Manual			JSON key of the route or config file
+6cbcc6f366	ffxiv_visland/Gathering/GatherRouteDB.cs	203	preserve	-	TargetGatherItem			
+e5c0e371bb	ffxiv_visland/Gathering/GatherRouteDB.cs	204	preserve	-	Waypoints			JSON key of the route or config file
+09cfd2de3b	ffxiv_visland/Gathering/GatherRouteDB.cs	208	preserve	-	Routes			JSON key of the route or config file
+c61a217e55	ffxiv_visland/Gathering/GatherRouteDB.cs	209	preserve	-	DisableOnErrors			
+d0b430780a	ffxiv_visland/Gathering/GatherRouteDB.cs	210	preserve	-	GatherModeOnStart			
+81166423ed	ffxiv_visland/Gathering/GatherRouteDB.cs	211	preserve	-	DefaultWaypointRadius			
+cea373258b	ffxiv_visland/Gathering/GatherRouteDB.cs	212	preserve	-	DefaultInteractionRadius			
+5656cb116f	ffxiv_visland/Gathering/GatherRouteDB.cs	213	preserve	-	TeleportBetweenZones			
+a9de40da11	ffxiv_visland/Gathering/GatherRouteDB.cs	214	preserve	-	ExtractMateria			
+8829618213	ffxiv_visland/Gathering/GatherRouteDB.cs	215	preserve	-	RepairGear			
+d9a4f51977	ffxiv_visland/Gathering/GatherRouteDB.cs	216	preserve	-	RepairPercent			
+c709860bc5	ffxiv_visland/Gathering/GatherRouteDB.cs	217	preserve	-	Desynth			JSON key of the route or config file
+f0ccfa24bb	ffxiv_visland/Gathering/GatherRouteDB.cs	218	preserve	-	GlobalFood			
+8ba13c95b7	ffxiv_visland/Gathering/GatherRouteDB.cs	219	preserve	-	GlobalManual			
+c364b4fa80	ffxiv_visland/Gathering/GatherRouteDB.cs	220	preserve	-	AutoRetainerIntegration			
+26bd61333a	ffxiv_visland/Gathering/GatherRouteDB.cs	221	preserve	-	AutoGather			
+ce95f30616	ffxiv_visland/Gathering/GatherRouteDB.cs	222	preserve	-	LandDistance			
+eaae1d63e0	ffxiv_visland/Gathering/GatherRouteDB.cs	223	preserve	-	PathFindCancellationTime			
+a7dd435e83	ffxiv_visland/Gathering/GatherRouteDB.cs	236	preserve	-	X			
+c76023b805	ffxiv_visland/Gathering/GatherRouteDB.cs	237	preserve	-	Y			
+1b80a0fdf4	ffxiv_visland/Gathering/GatherRouteDB.cs	238	preserve	-	Z			
+c4fbc8c076	ffxiv_visland/Gathering/GatherRouteDB.cs	239	preserve	-	ZoneID			
+e3bfbec8f1	ffxiv_visland/Gathering/GatherRouteDB.cs	240	preserve	-	Radius	Radius=範圍#Addon:710:0		JSON key of the route or config file
+6f9e0c3c78	ffxiv_visland/Gathering/GatherRouteDB.cs	241	preserve	-	InteractWithName			
+c75757a5a6	ffxiv_visland/Gathering/GatherRouteDB.cs	242	preserve	-	Movement	Movement=移動#Addon:1302:0;Movement=移動動作#Addon:5990:0;Movement=移動方式#Addon:8313:0;Movement=行動方式#Addon:15323:0		JSON key of the route or config file
+b14824c065	ffxiv_visland/Gathering/GatherRouteDB.cs	243	preserve	-	InteractWithOID			
+894d7f441b	ffxiv_visland/Gathering/GatherRouteDB.cs	244	preserve	-	iX			
+088c55a32a	ffxiv_visland/Gathering/GatherRouteDB.cs	245	preserve	-	iY			
+1ac46ad38d	ffxiv_visland/Gathering/GatherRouteDB.cs	246	preserve	-	iZ			
+e8adb68e49	ffxiv_visland/Gathering/GatherRouteDB.cs	247	preserve	-	showInteractions			
+9f1b4cc4f3	ffxiv_visland/Gathering/GatherRouteDB.cs	248	preserve	-	Interaction			JSON key of the route or config file
+2e76242ff0	ffxiv_visland/Gathering/GatherRouteDB.cs	252	preserve	-	showWaits			
+45d991df08	ffxiv_visland/Gathering/GatherRouteDB.cs	253	preserve	-	WaitTimeMs			
+51a4ac2fa3	ffxiv_visland/Gathering/GatherRouteDB.cs	254	preserve	-	WaitForCondition			
+68df59394c	ffxiv_visland/Gathering/GatherRouteDB.cs	255	preserve	-	Pathfind			JSON key of the route or config file
+f4eb376b80	ffxiv_visland/Gathering/GatherRouteDB.cs	258	preserve	-	RouteName			
+c78384d291	ffxiv_visland/Gathering/GatherRouteDB.cs	282	preserve	-	X			
+82e15f0221	ffxiv_visland/Gathering/GatherRouteDB.cs	283	preserve	-	Y			
+f7aac31082	ffxiv_visland/Gathering/GatherRouteDB.cs	284	preserve	-	Z			
+189db7ab11	ffxiv_visland/Gathering/GatherRouteDB.cs	286	preserve	-	ZoneID			
+ada80bde5b	ffxiv_visland/Gathering/GatherRouteDB.cs	287	preserve	-	Radius	Radius=範圍#Addon:710:0		JSON key of the route or config file
+6013f4db9c	ffxiv_visland/Gathering/GatherRouteDB.cs	288	preserve	-	InteractWithName			
+83e5a6b6ab	ffxiv_visland/Gathering/GatherRouteDB.cs	288	preserve	-				
+d71a068174	ffxiv_visland/Gathering/GatherRouteDB.cs	289	preserve	-	Movement	Movement=移動#Addon:1302:0;Movement=移動動作#Addon:5990:0;Movement=移動方式#Addon:8313:0;Movement=行動方式#Addon:15323:0		JSON key of the route or config file
+192d5659d9	ffxiv_visland/Gathering/GatherRouteDB.cs	290	preserve	-	InteractWithOID			
+89b7786c8e	ffxiv_visland/Gathering/GatherRouteDB.cs	292	preserve	-	iX			
+ffa0debb30	ffxiv_visland/Gathering/GatherRouteDB.cs	293	preserve	-	iY			
+96b0aa289c	ffxiv_visland/Gathering/GatherRouteDB.cs	294	preserve	-	iZ			
+322477952d	ffxiv_visland/Gathering/GatherRouteDB.cs	296	preserve	-	showInteractions			
+e260e286a6	ffxiv_visland/Gathering/GatherRouteDB.cs	297	preserve	-	Interaction			JSON key of the route or config file
+4f56240e53	ffxiv_visland/Gathering/GatherRouteDB.cs	298	preserve	-	EmoteID			
+26a5103d61	ffxiv_visland/Gathering/GatherRouteDB.cs	299	preserve	-	ActionID			
+eafbeffe0b	ffxiv_visland/Gathering/GatherRouteDB.cs	300	preserve	-	ItemID			
+22c4a35ace	ffxiv_visland/Gathering/GatherRouteDB.cs	301	preserve	-	showWaits			
+95a8739a02	ffxiv_visland/Gathering/GatherRouteDB.cs	302	preserve	-	WaitTimeMs			
+f48ea6d14e	ffxiv_visland/Gathering/GatherRouteDB.cs	303	preserve	-	WaitForCondition			
+b1f5712f8f	ffxiv_visland/Gathering/GatherRouteDB.cs	304	preserve	-	Pathfind			JSON key of the route or config file
+269ab34bc1	ffxiv_visland/Gathering/GatherRouteDB.cs	305	preserve	-	MobID			
+b989df5caa	ffxiv_visland/Gathering/GatherRouteDB.cs	306	preserve	-	QuestID			
+9ea25a2739	ffxiv_visland/Gathering/GatherRouteDB.cs	307	preserve	-	RouteName			
+86d489c7e7	ffxiv_visland/Gathering/GatherRouteDB.cs	307	preserve	-				
+ff70fe6ffb	ffxiv_visland/Gathering/GatherRouteDB.cs	308	preserve	-	ChatCommand			
+72f26db5b4	ffxiv_visland/Gathering/GatherRouteDB.cs	308	preserve	-				
+46611ed4e3	ffxiv_visland/Gathering/GatherRouteDB.cs	314	log	-	Failed to load waypoints from JSON.			
+cc7d2cd77b	ffxiv_visland/Gathering/GatherRouteDB.cs	322	preserve	-	Ungrouped			JSON key of the route or config file
+ec5d0bf255	ffxiv_visland/Gathering/GatherRouteDB.cs	327	preserve	-	Ungrouped			JSON key of the route or config file
+91157cad2a	ffxiv_visland/Gathering/GatherRouteDB.cs	332	parser	-	Ungrouped			
+1d8cb74a14	ffxiv_visland/Gathering/GatherRouteDB.cs	351	translate	P0	[{0}] Imported route uses pathfinding, but vnavmesh is not installed. It's located on the same repo as {1} ({2}).		[{0}] 匯入的路線使用尋路，但未安裝 vnavmesh。它與 {1} 位於同一個儲存庫 ({2})。	
+b97478c506	ffxiv_visland/Gathering/GatherRouteDB.cs	359	translate	P0	Failed to import route: {0}		匯入路線失敗：{0}	
+60d2c2de22	ffxiv_visland/Gathering/GatherRouteDB.cs	360	log	-	Failed to import route			
+183e7daf82	ffxiv_visland/Gathering/GatherRouteExec.cs	173	log	-	Eating {0}			
+54351033e4	ffxiv_visland/Gathering/GatherRouteExec.cs	190	log	-	Teleporting from [{0}] to [{1}] {2}			
+f3d248a824	ffxiv_visland/Gathering/GatherRouteExec.cs	201	log	-	Changing job to {0}			
+1379e9f88a	ffxiv_visland/Gathering/GatherRouteExec.cs	211	log	-	Current waypoint target is not targetable, moving to next waypoint			
+813518bec0	ffxiv_visland/Gathering/GatherRouteExec.cs	267	log	-	Waypoint is MountNoFly, currently flying. Setting desired position lower.			
+1396e5d097	ffxiv_visland/Gathering/GatherRouteExec.cs	281	log	-	Interacting...			
+3406f2965a	ffxiv_visland/Gathering/GatherRouteExec.cs	300	log	-	Found {0} GatheringPoints			
+8bc8e71945	ffxiv_visland/Gathering/GatherRouteExec.cs	322	log	-	Extract materia task queued.			
+2ef0536ab1	ffxiv_visland/Gathering/GatherRouteExec.cs	323	preserve	-	ExtractMateria			
+f5f471bbdc	ffxiv_visland/Gathering/GatherRouteExec.cs	330	log	-	Repair gear task queued.			
+419e1b1e8b	ffxiv_visland/Gathering/GatherRouteExec.cs	331	preserve	-	RepairGear			
+81bd4811c4	ffxiv_visland/Gathering/GatherRouteExec.cs	338	log	-	Purify collectables task queued.			
+21a1642426	ffxiv_visland/Gathering/GatherRouteExec.cs	339	preserve	-	PurifyCollectables			
+1d44f0aee9	ffxiv_visland/Gathering/GatherRouteExec.cs	378	log	-	Found {0} GatheringPoints			
+e6ad6b55fe	ffxiv_visland/Gathering/GatherRouteExec.cs	420	log	-	State: {0}			
+19b35df345	ffxiv_visland/Gathering/GatherRouteExec.cs	464	preserve	-				
+3662364897	ffxiv_visland/Gathering/GatherRouteExec.cs	483	log	-	Found {0} @ {1} {2}			
+636b8369ee	ffxiv_visland/Gathering/GatherRouteExec.cs	483	log	-	and matching object [{0}] {1} @ {2}			
+a472d1f112	ffxiv_visland/Gathering/GatherRouteExec.cs	492	log	-	ErrorToast fired with string: {0}			
+dcfb5b03a3	ffxiv_visland/Gathering/GatherRouteExec.cs	496	log	-	Toast error threshold reached. Stopping route.			
+8cec0f92c5	ffxiv_visland/Gathering/GatherRouteExec.cs	506	log	-	ErrorMessage fired with string: {0}			
+f66d39beaf	ffxiv_visland/Gathering/GatherRouteExec.cs	512	log	-	Chat error threshold reached. Stopping route.			
+8e48f2a6d3	ffxiv_visland/Gathering/GatherRouteTask.cs	33	preserve	-	WaitingForNotBusy			
+3f2f287138	ffxiv_visland/Gathering/GatherWindow.cs	50	translate	P1	Start Route		開始路線	
+2844ac7b42	ffxiv_visland/Gathering/GatherWindow.cs	50	translate	P1	Resume Route	Resume=繼續#Addon:13355:0	繼續路線	
+a96d9b7c9d	ffxiv_visland/Gathering/GatherWindow.cs	50	translate	P1	Pause Route		暫停路線	
+10ad158b73	ffxiv_visland/Gathering/GatherWindow.cs	52	translate	P0	Gathering Automation	Gathering=採集#AchievementCategory:56:0	採集自動化	
+2acec7183d	ffxiv_visland/Gathering/GatherWindow.cs	78	internal-id	-	Tabs			
+7b9dda4f0a	ffxiv_visland/Gathering/GatherWindow.cs	81	translate	P1	Routes		路線	
+b9f8fc2180	ffxiv_visland/Gathering/GatherWindow.cs	100	translate	P1	Log		記錄	
+9d8bab77c2	ffxiv_visland/Gathering/GatherWindow.cs	103	translate	P1	Debug		偵錯	
+a0ce6800a6	ffxiv_visland/Gathering/GatherWindow.cs	111	translate	P1	Status: 		狀態：	
+e7f2dc0c2b	ffxiv_visland/Gathering/GatherWindow.cs	115	preserve	-	{0}			
+ef775689f2	ffxiv_visland/Gathering/GatherWindow.cs	115	translate	P1	PAUSED		已暫停	
+4adbee97bc	ffxiv_visland/Gathering/GatherWindow.cs	115	translate	P1	WAITING		等待中	
+4736716ac2	ffxiv_visland/Gathering/GatherWindow.cs	115	translate	P1	RUNNING		執行中	
+cce8b844a2	ffxiv_visland/Gathering/GatherWindow.cs	120	translate	P1	Route not running		路線未執行	
+1e1cd1a154	ffxiv_visland/Gathering/GatherWindow.cs	127	translate	P1	{0}: Step #{1} {2}		{0}：步驟 #{1} {2}	
+8d35d1316b	ffxiv_visland/Gathering/GatherWindow.cs	132	translate	P1	waiting {0}ms		等待 {0} 毫秒	
+26bb8f8214	ffxiv_visland/Gathering/GatherWindow.cs	137	translate	P1	State: {0}		狀態：{0}	
+5f36c88cdb	ffxiv_visland/Gathering/GatherWindow.cs	142	internal-id	-	Sidebar			
+93a64ecb07	ffxiv_visland/Gathering/GatherWindow.cs	146	preserve	-	Unnamed Route			default route name stored in configuration
+6f83b4d17c	ffxiv_visland/Gathering/GatherWindow.cs	150	translate	P1	Create a New Route		建立新路線	
+e576b73d73	ffxiv_visland/Gathering/GatherWindow.cs	156	translate	P1	Import Route from Clipboard		從剪貼簿匯入路線	
+b93a255f2f	ffxiv_visland/Gathering/GatherWindow.cs	160	internal-id	-	Advanced Options			
+ba3774ec68	ffxiv_visland/Gathering/GatherWindow.cs	166	translate	P1	Search: 		搜尋：	
+ea6bdb2a03	ffxiv_visland/Gathering/GatherWindow.cs	169	internal-id	-				
+d7851b6186	ffxiv_visland/Gathering/GatherWindow.cs	184	internal-id	-	routes			
+ad33a98fe5	ffxiv_visland/Gathering/GatherWindow.cs	189	preserve	-	{0}###{1}			
+8069422de0	ffxiv_visland/Gathering/GatherWindow.cs	195	preserve	-	None			group comparison key
+5d9160377e	ffxiv_visland/Gathering/GatherWindow.cs	198	translate	P1	{0} ({1} steps)		{0} ({1} 個步驟)	
+61956fa33a	ffxiv_visland/Gathering/GatherWindow.cs	216	translate	P1	Enable Rapid Import		啟用快速匯入	
+7a3ac6302b	ffxiv_visland/Gathering/GatherWindow.cs	217	preserve	-				
+689ca12821	ffxiv_visland/Gathering/GatherWindow.cs	219	translate	P1	Import multiple presets with ease by simply copying them. Visland will read your clipboard and attempt to import whatever you copy. Your clipboard will be cleared upon enabling.		只要複製即可輕鬆匯入多個預設。Visland 會讀取你的剪貼簿，並嘗試匯入你複製的任何內容。啟用時會清空你的剪貼簿。	
+6a2d762443	ffxiv_visland/Gathering/GatherWindow.cs	225	parser	-				
+0cac2a5c49	ffxiv_visland/Gathering/GatherWindow.cs	228	preserve	-				
+9cf215fe90	ffxiv_visland/Gathering/GatherWindow.cs	240	internal-id	-	Advanced Options	Advanced=高級#Addon:12387:0		popup ID opened by OpenPopup at line 160
+439a066dd4	ffxiv_visland/Gathering/GatherWindow.cs	243	translate	P1	Global Route Editing Options		全域路線編輯選項	
+4f425f7399	ffxiv_visland/Gathering/GatherWindow.cs	244	translate	P1	Default Waypoint Radius	Radius=範圍#Addon:710:0	預設路徑點範圍	glossary: waypoint=路徑點
+724aa7593f	ffxiv_visland/Gathering/GatherWindow.cs	246	translate	P1	Default Interaction Radius	Radius=範圍#Addon:710:0	預設互動範圍	
+945b60e60e	ffxiv_visland/Gathering/GatherWindow.cs	249	translate	P1	Global Route Operation Options		全域路線運作選項	
+4e736fc334	ffxiv_visland/Gathering/GatherWindow.cs	251	translate	P1	Auto Enable Island Sanctuary Gather Mode	Island Sanctuary=開拓無人島#Addon:15101:0;Gather=收穫模式#MJIHudMode:1:1	自動啟用開拓無人島收穫模式	Gather Mode = MJIHudMode:1 Gather
+9471ffd82d	ffxiv_visland/Gathering/GatherWindow.cs	253	translate	P1	"Enables ""Gather Mode"" when on your Island Sanctuary automatically when commencing a route."	Island Sanctuary=開拓無人島#Addon:15101:0;Gather=收穫模式#MJIHudMode:1:1	在開拓無人島開始執行路線時，自動啟用「收穫模式」。	Gather Mode = MJIHudMode:1 Gather
+b319a383ff	ffxiv_visland/Gathering/GatherWindow.cs	257	translate	P1	Stop Route on Error		發生錯誤時停止路線	
+c9045113b4	ffxiv_visland/Gathering/GatherWindow.cs	260	translate	P1	Stops executing a route when you encounter a node you can't gather from due to full inventory.	!encounter=戰鬥#glossary;Inventory=背包#Addon:12209:0	遇到因背包已滿而無法採集的採集點時，停止執行路線。	!encounter: means come across, not a fight
+c0ad1db09e	ffxiv_visland/Gathering/GatherWindow.cs	262	translate	P1	Teleport between zones	Teleport=傳送#Addon:186:0	在區域之間傳送	
+3de96525fd	ffxiv_visland/Gathering/GatherWindow.cs	267	translate	P1	Auto Gather		自動採集	
+09fcf2a597	ffxiv_visland/Gathering/GatherWindow.cs	269	translate	P1	"Applies to non-island routes only. Will auto gather the item in the ""Item Target"" field and use the best actions available."	Item=道具#Addon:355:0	僅適用於非無人島路線。會自動採集「目標道具」欄位中的道具，並使用可用的最佳技能。	
+bcc06d48e4	ffxiv_visland/Gathering/GatherWindow.cs	275	translate	P1	Global Route Extras	!Extras=其他#Addon:1405:0;!Extras=特別指令#Addon:8572:0	全域路線額外選項	!Extras: means extra options here
+5d64ee0bce	ffxiv_visland/Gathering/GatherWindow.cs	277	translate	P1	Extract materia during routes	Extract Materia=精製魔晶石#Addon:4435:0	路線中精製魔晶石	
+d445a0a147	ffxiv_visland/Gathering/GatherWindow.cs	279	translate	P1	Repair gear during routes	Repair Gear=修理#CustomTalk:720915:64	路線中修理裝備	
+67d9f663e8	ffxiv_visland/Gathering/GatherWindow.cs	281	translate	P1	Repair percentage threshold	Repair=修理#Addon:902:0	修理百分比門檻	
+14e56e2914	ffxiv_visland/Gathering/GatherWindow.cs	283	translate	P1	Purify collectables during routes	!Purify=淨化#Action:1584:0;Collectables=收藏品#Addon:1456:0;Aetherial Reduction=精選#Addon:2160:0	路線中精選收藏品	!Purify: purify is the old name of aetherial reduction; the help marker shows Addon:2160 精選
+c0f9cfb06c	ffxiv_visland/Gathering/GatherWindow.cs	285	translate	P1	Also known as {0}		也稱為{0}	
+f166e4b418	ffxiv_visland/Gathering/GatherWindow.cs	286	translate	P1	Check AutoRetainer during routes		路線中檢查 AutoRetainer	
+490fc13c42	ffxiv_visland/Gathering/GatherWindow.cs	288	translate	P1	Will enable multi mode when you have any retainers or submarines returned across any enabled characters. Requires the current character to be set as the Preferred Character and the Teleport to FC config enabled in AutoRetainer.	Character=角色#Addon:230:0;!Teleport=傳送#Addon:186:0;Retainers=僱員#ContentsNoteCategory:9:1;Submersible=潛水艇#Addon:6888:0	任何已啟用的角色有僱員或潛水艇歸來時，會啟用 multi mode。需要將目前角色設為 Preferred Character，並在 AutoRetainer 中啟用 Teleport to FC 設定。	!Teleport: part of the AutoRetainer option name Teleport to FC, kept with multi mode and Preferred Character
+1f8c0cb0e9	ffxiv_visland/Gathering/GatherWindow.cs	289	internal-id	-				
+f7c9a34f6d	ffxiv_visland/Gathering/GatherWindow.cs	289	preserve	-	[{0}] {1}			
+4e8e22341a	ffxiv_visland/Gathering/GatherWindow.cs	289	preserve	-	[{0}] {1}			
+47ccb1fead	ffxiv_visland/Gathering/GatherWindow.cs	297	preserve	-	ClearGlobalFood			
+b5dc997b82	ffxiv_visland/Gathering/GatherWindow.cs	303	translate	P1	Food set here will apply to all routes unless overwritten in the route itself.	!Food=飽腹度#Addon:15209:0;Meal=食品#ItemUICategory:46:0	此處設定的食品會套用到所有路線，除非路線本身另有設定。	!Food: Addon:15209 is the pasture food level; the combo lists ItemUICategory 46 食品
+948f911d93	ffxiv_visland/Gathering/GatherWindow.cs	315	internal-id	-	Editor			
+68006cc3e7	ffxiv_visland/Gathering/GatherWindow.cs	332	translate	P1	Loop Route		循環路線	
+0839e336f9	ffxiv_visland/Gathering/GatherWindow.cs	339	translate	P1	Stop Route		停止路線	
+bfda32c004	ffxiv_visland/Gathering/GatherWindow.cs	354	translate	P1	Delete Route (Hold CTRL)	Hold=按住#Addon:7793:0	刪除路線 (按住 CTRL)	
+86c6c2ae13	ffxiv_visland/Gathering/GatherWindow.cs	363	translate	P1	Export Route ( Base64)		匯出路線 ( Base64)	
+853d69ef32	ffxiv_visland/Gathering/GatherWindow.cs	370	internal-id	-				
+088059a8f5	ffxiv_visland/Gathering/GatherWindow.cs	376	translate	P1	Name: 		名稱：	
+5520ebb934	ffxiv_visland/Gathering/GatherWindow.cs	378	internal-id	-				
+bc4dd5982c	ffxiv_visland/Gathering/GatherWindow.cs	394	translate	P1	Add Waypoint: Current Position	Current Position=目前位置#Addon:15326:0	新增路徑點：目前位置	glossary: waypoint=路徑點
+cffad67d37	ffxiv_visland/Gathering/GatherWindow.cs	406	translate	P1	Add Waypoint: Interact with Target		新增路徑點：與目標互動	glossary: waypoint=路徑點
+b3b941e177	ffxiv_visland/Gathering/GatherWindow.cs	408	translate	P1	Group: 		群組：	
+7677375fdb	ffxiv_visland/Gathering/GatherWindow.cs	410	internal-id	-				
+cb5c5309cb	ffxiv_visland/Gathering/GatherWindow.cs	418	translate	P1	Item Target: 	Item=道具#Addon:355:0	目標道具：	
+ef1f7bc10d	ffxiv_visland/Gathering/GatherWindow.cs	420	internal-id	-				
+b122a0e2ee	ffxiv_visland/Gathering/GatherWindow.cs	420	preserve	-	[{0}] {1}			
+772434ad14	ffxiv_visland/Gathering/GatherWindow.cs	420	preserve	-	[{0}] {1}			
+f9ce8bba9d	ffxiv_visland/Gathering/GatherWindow.cs	428	preserve	-	ClearItemTarget			
+aa5aa1df8f	ffxiv_visland/Gathering/GatherWindow.cs	436	internal-id	-	waypoints			
+9ac89b74cc	ffxiv_visland/Gathering/GatherWindow.cs	441	preserve	-	#{0}: [x: {1:f0}, y: {2:f0}, z: {3:f0}] ({4}) {5}###{6}			waypoint coordinates
+54969e648a	ffxiv_visland/Gathering/GatherWindow.cs	441	preserve	-	 @ {0} ({1:X})			
+936536ed7e	ffxiv_visland/Gathering/GatherWindow.cs	441	preserve	-				
+3385c26a39	ffxiv_visland/Gathering/GatherWindow.cs	455	internal-id	-				
+4de71a193f	ffxiv_visland/Gathering/GatherWindow.cs	458	translate	P1	Route Settings		路線設定	
+765873d56c	ffxiv_visland/Gathering/GatherWindow.cs	459	internal-id	-				
+f2a6f74137	ffxiv_visland/Gathering/GatherWindow.cs	459	preserve	-	[{0}] {1}			
+cd32fcef61	ffxiv_visland/Gathering/GatherWindow.cs	459	preserve	-	[{0}] {1}			
+40714db1ba	ffxiv_visland/Gathering/GatherWindow.cs	467	preserve	-	ClearLocalFood			
+b197261352	ffxiv_visland/Gathering/GatherWindow.cs	473	translate	P1	Food set here will apply to this route only and overrides the global food setting.	!Food=飽腹度#Addon:15209:0;Meal=食品#ItemUICategory:46:0	此處設定的食品只套用到此路線，並覆寫全域食品設定。	!Food: Addon:15209 is the pasture food level; the combo lists ItemUICategory 46 食品
+79454a8ef5	ffxiv_visland/Gathering/GatherWindow.cs	475	translate	P1	Mass Editing		批次編輯	
+ec65e30ba3	ffxiv_visland/Gathering/GatherWindow.cs	476	translate	P1	Pathfind		尋路	
+a0747ca532	ffxiv_visland/Gathering/GatherWindow.cs	478	translate	P1	Apply All	Apply All=全部應用#Addon:8273:0	全部應用	
+9f751fae16	ffxiv_visland/Gathering/GatherWindow.cs	484	translate	P1	Zone		區域	
+09e958fecb	ffxiv_visland/Gathering/GatherWindow.cs	486	translate	P1	Apply All	Apply All=全部應用#Addon:8273:0	全部應用	
+ee703fd2c6	ffxiv_visland/Gathering/GatherWindow.cs	492	translate	P1	Radius	Radius=範圍#Addon:710:0	範圍	
+c2b942b199	ffxiv_visland/Gathering/GatherWindow.cs	494	translate	P1	Apply All	Apply All=全部應用#Addon:8273:0	全部應用	
+19d19bbc49	ffxiv_visland/Gathering/GatherWindow.cs	500	translate	P1	Interaction type		互動類型	
+7ff35d139c	ffxiv_visland/Gathering/GatherWindow.cs	502	translate	P1	Apply All	Apply All=全部應用#Addon:8273:0	全部應用	
+75ed5a7bcb	ffxiv_visland/Gathering/GatherWindow.cs	517	translate	P1	Set Position to Current		將位置設為目前位置	
+80bc4acc43	ffxiv_visland/Gathering/GatherWindow.cs	519	translate	P1	Position		位置	
+62da131f65	ffxiv_visland/Gathering/GatherWindow.cs	522	translate	P1	Zone ID	ID=編號#Addon:1897:0	區域編號	
+788ad0aeae	ffxiv_visland/Gathering/GatherWindow.cs	525	translate	P1	Radius (yalms)	Radius=範圍#Addon:710:0;yalm=星碼#glossary	範圍 (星碼)	
+9417e7ffa2	ffxiv_visland/Gathering/GatherWindow.cs	528	translate	P1	Movement mode	Movement=移動方式#Addon:8313:0	移動方式	
+f23cbbb1aa	ffxiv_visland/Gathering/GatherWindow.cs	534	translate	P1	Pathfind?		尋路？	
+092cc4cbb6	ffxiv_visland/Gathering/GatherWindow.cs	538	translate	P1	This features requires {0} to be installed.		此功能需要安裝 {0}。	
+d0217ddcb8	ffxiv_visland/Gathering/GatherWindow.cs	557	translate	P1	Add/Remove target from waypoint		為路徑點新增/移除目標	glossary: waypoint=路徑點
+b951556a9c	ffxiv_visland/Gathering/GatherWindow.cs	564	translate	P1	Toggle Interactions		切換互動	
+03b30de114	ffxiv_visland/Gathering/GatherWindow.cs	571	translate	P1	Toggle Waits		切換等待	
+e85b7cb1a5	ffxiv_visland/Gathering/GatherWindow.cs	575	translate	P1	Interaction Type		互動類型	
+3ba1da9727	ffxiv_visland/Gathering/GatherWindow.cs	582	translate	P1	Route Name		路線名稱	
+e447fc7c36	ffxiv_visland/Gathering/GatherWindow.cs	588	translate	P1	Node scanning will check the object table for nearby targetable gathering points, failing that will use your gatherer's reveal node ability and navigate to that. It will create a new phantom waypoint with the aforementioned information and navigate to it. Every phantom waypoint will also node scan. These special waypoints do not get saved to the route.		採集點掃描會檢查物件表中附近可選取的採集點，若找不到，則使用採集職業的採集點探查技能並前往該處。它會以上述資訊建立新的幻影路徑點並前往。每個幻影路徑點也會進行採集點掃描。這些特殊路徑點不會儲存到路線中。	glossary: waypoint=路徑點
+e1799249d6	ffxiv_visland/Gathering/GatherWindow.cs	589	translate	P1	This feature will have trouble with land nodes at the moment.		此功能目前在陸地採集點上會有問題。	
+8fc8058980	ffxiv_visland/Gathering/GatherWindow.cs	596	translate	P1	Eorzean Time Wait	Eorzea Time=艾奧傑亞時間#Addon:1129:0	艾奧傑亞時間等待	
+5df467c492	ffxiv_visland/Gathering/GatherWindow.cs	598	translate	P1	Wait (ms)		等待 (毫秒)	
+9c4dde78c9	ffxiv_visland/Gathering/GatherWindow.cs	600	translate	P1	Wait for Condition	Condition=條件#Addon:3625:0	等待條件	
+7263d69e79	ffxiv_visland/Gathering/GatherWindow.cs	608	translate	P1	Name: 		名稱：	
+f52001d029	ffxiv_visland/Gathering/GatherWindow.cs	610	internal-id	-				
+a9c794153c	ffxiv_visland/Gathering/GatherWindow.cs	620	translate	P1	Group: 		群組：	
+3210f01145	ffxiv_visland/Gathering/GatherWindow.cs	622	internal-id	-				
+b441796958	ffxiv_visland/Gathering/GatherWindow.cs	627	translate	P1	Add Route to Existing Group		將路線加入現有群組	
+830f45258c	ffxiv_visland/Gathering/GatherWindow.cs	642	translate	P1	Execute this step only	Execute=執行#Addon:103:0	只執行此步驟	
+381d46a88c	ffxiv_visland/Gathering/GatherWindow.cs	645	translate	P1	Execute route once starting from this step	Execute=執行#Addon:103:0	從此步驟開始執行路線一次	
+09946704b8	ffxiv_visland/Gathering/GatherWindow.cs	648	translate	P1	Execute route starting from this step and then loop	Execute=執行#Addon:103:0	從此步驟開始執行路線，然後循環	
+ec22bac4fd	ffxiv_visland/Gathering/GatherWindow.cs	654	translate	P1	Swap to {0}		切換為{0}	
+c1c6e11dd4	ffxiv_visland/Gathering/GatherWindow.cs	654	translate	P1	normal waypoint		一般路徑點	glossary: waypoint=路徑點
+170f590f1b	ffxiv_visland/Gathering/GatherWindow.cs	654	translate	P1	interact waypoint		互動路徑點	glossary: waypoint=路徑點
+6920920eb3	ffxiv_visland/Gathering/GatherWindow.cs	663	translate	P1	Insert step above		在上方插入步驟	
+af0a0e228e	ffxiv_visland/Gathering/GatherWindow.cs	696	translate	P1	Insert step below		在下方插入步驟	
+47bd82571e	ffxiv_visland/Gathering/GatherWindow.cs	729	translate	P1	Move up	Move Up=上移#Addon:1778:0	上移	
+ba66a0b321	ffxiv_visland/Gathering/GatherWindow.cs	745	translate	P1	Move down	Move Down=下移#Addon:1779:0	下移	
+67947ff3d2	ffxiv_visland/Gathering/GatherWindow.cs	761	translate	P1	Delete		刪除	
+9f99f5bb10	ffxiv_visland/Gathering/GatheringActions.cs	126	log	-	Gathering {0}			
+03e60009c2	ffxiv_visland/Gathering/GatheringActions.cs	131	log	-	Using {0}			
+136624799f	ffxiv_visland/Gathering/GatheringActions.cs	191	log	-	Using {0}			
+40bae56afd	ffxiv_visland/Gathering/OverrideCamera.cs	44	preserve	-	48 8B C4 53 48 81 EC ?? ?? ?? ?? 44 0F 29 50 ??			signature
+f804ce35a1	ffxiv_visland/Gathering/OverrideCamera.cs	51	log	-	RMICamera address: 0x{0:X}			
+304db2a3e5	ffxiv_visland/Gathering/OverrideMovement.cs	53	preserve	-	E8 ?? ?? ?? ?? 80 7B 3E 00 48 8D 3D			signature
+d1c06e9193	ffxiv_visland/Gathering/OverrideMovement.cs	57	preserve	-	E8 ?? ?? ?? ?? 0F B6 0D ?? ?? ?? ?? B8			signature
+fa78d28851	ffxiv_visland/Gathering/OverrideMovement.cs	63	log	-	RMIWalk address: 0x{0:X}			
+713969213f	ffxiv_visland/Gathering/OverrideMovement.cs	64	log	-	RMIFly address: 0x{0:X}			
+285611b640	ffxiv_visland/Gathering/OverrideMovement.cs	66	preserve	-	E8 ?? ?? ?? ?? 84 C0 75 10 38 43 3C			
+ff4fa9527d	ffxiv_visland/Gathering/OverrideMovement.cs	67	preserve	-	E8 ?? ?? ?? ?? 84 C0 75 03 88 47 3F			
+4ea1894e8a	ffxiv_visland/Gathering/OverrideMovement.cs	68	log	-	RMIWalkIsInputEnabled1 address: 0x{0:X}			
+50553d3ba6	ffxiv_visland/Gathering/OverrideMovement.cs	69	log	-	RMIWalkIsInputEnabled2 address: 0x{0:X}			
+120c944443	ffxiv_visland/Gathering/OverrideMovement.cs	130	preserve	-	MoveMode			
+b3d8ede4ab	ffxiv_visland/Gathering/OverrideMovement.cs	131	log	-	Legacy mode is now {0}			
+2e32ed07f3	ffxiv_visland/Gathering/OverrideMovement.cs	131	log	-	enabled			
+db61e49291	ffxiv_visland/Gathering/OverrideMovement.cs	131	log	-	disabled			
+978367295b	ffxiv_visland/Granary/GranaryConfig.cs	10	translate	P1	Manual		手動	Description attribute; translated at UICombo.EnumString
+c4ea3ea61f	ffxiv_visland/Granary/GranaryConfig.cs	13	translate	P1	Max out, keep same destination	Max=最大#Addon:14347:0	延長至最大，保持相同目的地	Description attribute; translated at UICombo.EnumString
+aed3bddb60	ffxiv_visland/Granary/GranaryConfig.cs	16	translate	P1	Max out and select expedition bringing rare resources with two lowest counts	Rare Resources=稀少開拓素材#Addon:14335:0;Max=最大#Addon:14347:0;Expedition Area=探索目的地#Addon:14333:0	延長至最大，並選擇帶回持有數量最少的兩種稀少開拓素材的探索目的地	Description attribute; translated at UICombo.EnumString
+062d842984	ffxiv_visland/Granary/GranaryConfig.cs	19	translate	P1	Max out and select expedition bringing rare resource with lowest count in both granaries	Granaries=囤貨倉庫#Addon:14268:0;Max=最大#Addon:14347:0;Expedition Area=探索目的地#Addon:14333:0	延長至最大，並選擇帶回兩座囤貨倉庫中持有數量最少的稀少開拓素材的探索目的地	Description attribute; translated at UICombo.EnumString
+53383216a6	ffxiv_visland/Granary/GranaryDebug.cs	16	preserve	-	Granaries state: {0:X}	Granaries=囤貨倉庫#Addon:14268:0		debug tree of game struct fields
+cf90d95061	ffxiv_visland/Granary/GranaryDebug.cs	26	preserve	-	Agent: {0:X}			debug tree of game struct fields
+49ed701863	ffxiv_visland/Granary/GranaryDebug.cs	30	preserve	-	Granaries state: {0:X}	Granaries=囤貨倉庫#Addon:14268:0		debug tree of game struct fields
+1dbe5981cc	ffxiv_visland/Granary/GranaryDebug.cs	31	preserve	-	Confirm: addon={0} #{1} '{2}'			debug tree of game struct fields
+522001a8ec	ffxiv_visland/Granary/GranaryDebug.cs	32	preserve	-	Select: addon={0}, return='{1}'/'{2}'			debug tree of game struct fields
+53978853bb	ffxiv_visland/Granary/GranaryDebug.cs	33	preserve	-	Selected granary={0}			debug tree of game struct fields
+eed92fa76b	ffxiv_visland/Granary/GranaryDebug.cs	34	preserve	-	Selected expedition={0} {1}, hover={2}, proposed={3}			debug tree of game struct fields
+54b7f2e16f	ffxiv_visland/Granary/GranaryDebug.cs	35	preserve	-	Selected days={0} -> {1}			debug tree of game struct fields
+bb43fad9cc	ffxiv_visland/Granary/GranaryDebug.cs	38	preserve	-	Agent data inited: {0}			debug tree of game struct fields
+cd30e10642	ffxiv_visland/Granary/GranaryDebug.cs	39	preserve	-	Expeditions			debug tree of game struct fields
+44d9fc3084	ffxiv_visland/Granary/GranaryDebug.cs	44	preserve	-	[{0}] {1} '{2}'			
+678c1b743c	ffxiv_visland/Granary/GranaryDebug.cs	46	preserve	-	[rare] {0} '{1}' {2}			debug tree of game struct fields
+066f920df9	ffxiv_visland/Granary/GranaryDebug.cs	48	preserve	-	[{0}] {1} '{2}' {3}			
+bcc27b1ab0	ffxiv_visland/Granary/GranaryDebug.cs	52	preserve	-	Expedition Descs			debug tree of game struct fields
+9c59ba6702	ffxiv_visland/Granary/GranaryDebug.cs	57	preserve	-	[{0}] {1} {2} {3}			
+e59bd8a9b9	ffxiv_visland/Granary/GranaryDebug.cs	60	preserve	-	Expedition Items	Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0		debug tree of game struct fields
+494cac3ed2	ffxiv_visland/Granary/GranaryDebug.cs	65	preserve	-	[{0}] {1} {2} {3}			
+d4c3b9f764	ffxiv_visland/Granary/GranaryDebug.cs	68	preserve	-	Resources	Resources=開拓素材#Addon:14334:0		debug tree of game struct fields
+422fdbecf0	ffxiv_visland/Granary/GranaryDebug.cs	73	preserve	-	[{0}] {1} {2} {3}			
+e3e9abc64b	ffxiv_visland/Granary/GranaryDebug.cs	76	preserve	-	Pending icon updates			debug tree of game struct fields
+1ae358f016	ffxiv_visland/Granary/GranaryDebug.cs	81	preserve	-	[{0}] {1}			
+8d8501ce05	ffxiv_visland/Granary/GranaryDebug.cs	88	preserve	-	Cowries: {0} (enough for {1} days)			debug tree of game struct fields
+c57f641ad1	ffxiv_visland/Granary/GranaryDebug.cs	93	preserve	-	{0} ({1}) {2}days			debug tree of game struct fields
+65f577ffa1	ffxiv_visland/Granary/GranaryDebug.cs	93	preserve	-	none			debug tree of game struct fields
+ca97237dba	ffxiv_visland/Granary/GranaryDebug.cs	94	preserve	-	G{0}: {1}, finish-at={2}			debug tree of game struct fields
+9bf639221b	ffxiv_visland/Granary/GranaryDebug.cs	96	preserve	-	rare			debug tree of game struct fields
+72dd4f5c0d	ffxiv_visland/Granary/GranaryDebug.cs	108	preserve	-	[{0}] {1} {2}: {3}+{4}			
+82d3c6aa0a	ffxiv_visland/Granary/GranaryUtils.cs	28	log	-	Gathering from granary {0}			
+aec5d8d548	ffxiv_visland/Granary/GranaryUtils.cs	39	log	-	Selecting expedition {0} for {1} days at granary {2}			
+1d1bdd5d54	ffxiv_visland/Granary/GranaryUtils.cs	44	log	-	=> nothing to do, this is already active			
+b8cd0b1906	ffxiv_visland/Granary/GranaryUtils.cs	48	log	-	=> not enough cowries			
+644b2b9a60	ffxiv_visland/Granary/GranaryWindow.cs	15	translate	P0	Granary Automation	Granaries=囤貨倉庫#Addon:14268:0	囤貨倉庫自動化	
+ccb5454507	ffxiv_visland/Granary/GranaryWindow.cs	15	preserve	-	MJIGatheringHouse			
+29b9eb1bbd	ffxiv_visland/Granary/GranaryWindow.cs	30	internal-id	-	Tabs			
+5abf4c16f4	ffxiv_visland/Granary/GranaryWindow.cs	33	translate	P1	Main		主要	
+1ba40db57d	ffxiv_visland/Granary/GranaryWindow.cs	36	translate	P1	Debug		偵錯	
+90c0d4ad4b	ffxiv_visland/Granary/GranaryWindow.cs	58	translate	P1	Auto Collect	Collect=領取#Addon:14337:0	自動領取	
+c4ec661cc3	ffxiv_visland/Granary/GranaryWindow.cs	60	translate	P1	Auto Reassign	!Reassign=重新委託#Addon:2393:0	自動重新指派	!Reassign: Addon:2393 is the retainer venture reassign, not the granary expedition
+d9971f2cfd	ffxiv_visland/Granary/GranaryWindow.cs	62	translate	P1	Apply!	Apply=應用#Addon:14354:0	應用！	
+7f09101635	ffxiv_visland/Granary/GranaryWindow.cs	73	internal-id	-	table			
+40481c3c67	ffxiv_visland/Granary/GranaryWindow.cs	76	translate	P1	Expedition	Expedition Area=探索目的地#Addon:14333:0	探索目的地	
+9013b1eb82	ffxiv_visland/Granary/GranaryWindow.cs	77	translate	P1	Granary 1	Granaries=囤貨倉庫#Addon:14268:0	囤貨倉庫 1	
+28f1703271	ffxiv_visland/Granary/GranaryWindow.cs	78	translate	P1	Granary 2	Granaries=囤貨倉庫#Addon:14268:0	囤貨倉庫 2	
+c848d01a99	ffxiv_visland/Granary/GranaryWindow.cs	87	translate	P1	Collect	Collect=領取#Addon:14337:0	領取	
+143d67d102	ffxiv_visland/Granary/GranaryWindow.cs	100	preserve	-	{0} ({1}/999)			
+9aa73b8885	ffxiv_visland/Granary/GranaryWindow.cs	109	preserve	-	{0}			
+545e909d2a	ffxiv_visland/Granary/GranaryWindow.cs	109	translate	P1	Max	Max=最大#Addon:14347:0	最大	
+a15497686e	ffxiv_visland/Granary/GranaryWindow.cs	109	translate	P1	Reassign	!Reassign=重新委託#Addon:2393:0	重新指派	!Reassign: Addon:2393 is the retainer venture reassign, not the granary expedition
+1df920bc3a	ffxiv_visland/Helpers/Angle.cs	53	preserve	-	f0			
+4577581046	ffxiv_visland/Helpers/Configuration.cs	65	log	-	[Config] Failed to create an instance of {0}			
+d39272d884	ffxiv_visland/Helpers/Configuration.cs	82	preserve	-	Version			JSON key of the route or config file
+81a06dd3fb	ffxiv_visland/Helpers/Configuration.cs	83	preserve	-	Payload			JSON key of the route or config file
+40a36a6aab	ffxiv_visland/Helpers/Configuration.cs	100	log	-	[Config] Failed to load config from {0}: {1}			
+48b4ca4e2e	ffxiv_visland/Helpers/Configuration.cs	120	preserve	-	Version			JSON key of the route or config file
+74fe0dfd1d	ffxiv_visland/Helpers/Configuration.cs	121	preserve	-	Payload			JSON key of the route or config file
+50dcc6e59e	ffxiv_visland/Helpers/Configuration.cs	127	log	-	[Config] Failed to save config to {0}: {1}			
+ad3e637fcf	ffxiv_visland/Helpers/Configuration.cs	143	preserve	-	RouteDB			
+7cce79fe70	ffxiv_visland/Helpers/Configuration.cs	144	preserve	-	visland.Gathering.GatherRouteDB			
+48a06a2b1c	ffxiv_visland/Helpers/Configuration.cs	144	preserve	-	Routes			JSON key of the route or config file
+3372728ba2	ffxiv_visland/Helpers/Configuration.cs	150	preserve	-	visland.Gathering.GatherRouteDB			
+66bed1d9b6	ffxiv_visland/Helpers/Configuration.cs	152	preserve	-	Routes			JSON key of the route or config file
+8955cf52f8	ffxiv_visland/Helpers/Configuration.cs	157	preserve	-	Waypoints			JSON key of the route or config file
+aa358ed8e0	ffxiv_visland/Helpers/Configuration.cs	166	preserve	-	X			
+9505361dd6	ffxiv_visland/Helpers/Configuration.cs	167	preserve	-	Y			
+09a1302d4d	ffxiv_visland/Helpers/Configuration.cs	168	preserve	-	Z			
+2fdc140e0e	ffxiv_visland/Helpers/Configuration.cs	169	preserve	-	Radius	Radius=範圍#Addon:710:0		JSON key of the route or config file
+5ea062f479	ffxiv_visland/Helpers/Configuration.cs	170	preserve	-	InteractWithName			
+fef7c7e206	ffxiv_visland/Helpers/Configuration.cs	170	preserve	-				
+a9639aacd2	ffxiv_visland/Helpers/Configuration.cs	171	preserve	-	Movement	Movement=移動#Addon:1302:0;Movement=移動動作#Addon:5990:0;Movement=移動方式#Addon:8313:0;Movement=行動方式#Addon:15323:0		JSON key of the route or config file
+d3603410c2	ffxiv_visland/Helpers/Configuration.cs	171	preserve	-				
+cba93529a5	ffxiv_visland/Helpers/Configuration.cs	172	preserve	-	InteractWithOID			
+a0953c8056	ffxiv_visland/Helpers/Configuration.cs	173	preserve	-	showInteractions			
+92c7e0b1cb	ffxiv_visland/Helpers/Configuration.cs	174	preserve	-	Interaction			JSON key of the route or config file
+c0a95bb3d2	ffxiv_visland/Helpers/Configuration.cs	174	preserve	-				
+d1bdee50e9	ffxiv_visland/Helpers/Configuration.cs	175	preserve	-	EmoteID			
+f51b4746fe	ffxiv_visland/Helpers/Configuration.cs	176	preserve	-	ActionID			
+a868f0079b	ffxiv_visland/Helpers/Configuration.cs	177	preserve	-	ItemID			
+7472c3fd3b	ffxiv_visland/Helpers/Configuration.cs	178	preserve	-	showWaits			
+2e2f1965db	ffxiv_visland/Helpers/Configuration.cs	179	preserve	-	WaitTimeMs			
+c8bbd6ed36	ffxiv_visland/Helpers/Configuration.cs	180	preserve	-	WaitForCondition			
+45b9959af6	ffxiv_visland/Helpers/Configuration.cs	180	preserve	-				
+dc2080f565	ffxiv_visland/Helpers/Configuration.cs	181	preserve	-	Pathfind			JSON key of the route or config file
+23c73867d3	ffxiv_visland/Helpers/Configuration.cs	182	preserve	-	MobID			
+912c728270	ffxiv_visland/Helpers/Configuration.cs	183	preserve	-	QuestID			
+b02db2b8c8	ffxiv_visland/Helpers/Configuration.cs	184	preserve	-	RouteName			
+2264a84058	ffxiv_visland/Helpers/Configuration.cs	184	preserve	-				
+e060b52982	ffxiv_visland/Helpers/Configuration.cs	185	preserve	-	ChatCommand			
+2964e4e0a8	ffxiv_visland/Helpers/Configuration.cs	185	preserve	-				
+ab9b536cf0	ffxiv_visland/Helpers/Configuration.cs	190	preserve	-	Waypoints			JSON key of the route or config file
+02c97b5d6e	ffxiv_visland/Helpers/Configuration.cs	194	preserve	-	Routes			JSON key of the route or config file
+762e10022f	ffxiv_visland/Helpers/Coordinates.cs	40	log	-	Cannot find aetherytes position for {0}#{1}			
+708af81fb5	ffxiv_visland/Helpers/Game.cs	75	preserve	-	Talk			addon name
+6891d7b6e6	ffxiv_visland/Helpers/Game.cs	86	preserve	-	SelectYesno			
+01a7f6f76f	ffxiv_visland/Helpers/PlayerEx.cs	49	preserve	-	FlyingControlType			
+d986301942	ffxiv_visland/Helpers/PlayerEx.cs	118	log	-	Switching from {0} to {1} (gs: {2}/{3})			
+7737975396	ffxiv_visland/Helpers/PurificationManager.cs	51	log	-	AgentPurify is null			
+6b9e5e73f7	ffxiv_visland/Helpers/PurificationManager.cs	54	log	-	Reducing [{0}] {1}/{2}			
+7ef8753682	ffxiv_visland/Helpers/PurificationManager.cs	57	preserve	-	PurifyResult			
+9fe9641cef	ffxiv_visland/Helpers/PurificationManager.cs	64	log	-	Enabling PurifyResult listeners			
+e462da2d9d	ffxiv_visland/Helpers/PurificationManager.cs	65	preserve	-	PurifyResult			
+d0c47b427a	ffxiv_visland/Helpers/PurificationManager.cs	74	log	-	Disabling PurifyResult listeners			
+d48e4b5319	ffxiv_visland/Helpers/RepairManager.cs	22	preserve	-	Repair	Repair=裝備修理#Addon:107:0;Repair=修理#Addon:902:0;Repair=同意修理#Addon:14939:0		addon name
+1774bd6f30	ffxiv_visland/Helpers/RepairManager.cs	28	preserve	-	Repair	Repair=裝備修理#Addon:107:0;Repair=修理#Addon:902:0;Repair=同意修理#Addon:14939:0		addon name
+66f0566232	ffxiv_visland/Helpers/RepairManager.cs	34	preserve	-	Repair	Repair=裝備修理#Addon:107:0;Repair=修理#Addon:902:0;Repair=同意修理#Addon:14939:0		addon name
+c80babf122	ffxiv_visland/Helpers/RepairManager.cs	38	parser	-	Repair as many of the displayed items as possible using the following materials?	Repair=裝備修理#Addon:107:0;Repair=修理#Addon:902:0;Repair=同意修理#Addon:14939:0		game dialog text matcher
+5528d62c6f	ffxiv_visland/Helpers/RepairManager.cs	38	parser	-	修理可能なアイテムをまとめて修理しますか？			game dialog text matcher
+c5edc50def	ffxiv_visland/Helpers/RepairManager.cs	38	parser	-	Folgendes Material verbrauchen, um möglichst viele Gegenstände der Liste zu reparieren?	Material=必要素材#Addon:10372:0		game dialog text matcher
+d8ed07e262	ffxiv_visland/Helpers/RepairManager.cs	38	parser	-	Réparer tous les objets affichés pouvant l'être			game dialog text matcher
+e1d6f5bd99	ffxiv_visland/Helpers/RepairManager.cs	44	preserve	-	SelectYesno			
+8823d1b0c9	ffxiv_visland/Helpers/RepairManager.cs	124	preserve	-	Repair	Repair=裝備修理#Addon:107:0;Repair=修理#Addon:902:0;Repair=同意修理#Addon:14939:0		addon name
+d3188d2b86	ffxiv_visland/Helpers/SpiritbondManager.cs	45	preserve	-	Materialize			addon name
+f6e45d8fea	ffxiv_visland/Helpers/SpiritbondManager.cs	47	preserve	-	MaterializeDialog			
+5f50b7a067	ffxiv_visland/Helpers/SpiritbondManager.cs	50	preserve	-	Materialize			addon name
+1589e33f37	ffxiv_visland/Helpers/SpiritbondManager.cs	56	preserve	-	Materialize			addon name
+9b0e766c67	ffxiv_visland/Helpers/SpiritbondManager.cs	64	preserve	-	MaterializeDialog			
+8944df7186	ffxiv_visland/Helpers/SpiritbondManager.cs	121	preserve	-	Materialize			addon name
+1125c887ab	ffxiv_visland/Helpers/UICombo.cs	171	internal-id	-				
+319b9abe94	ffxiv_visland/Helpers/UICombo.cs	171	preserve	-				
+e062fa6e3b	ffxiv_visland/Helpers/UICombo.cs	194	internal-id	-				
+0e796cb40d	ffxiv_visland/Helpers/UITree.cs	86	internal-id	-	ctx_{0}			
+64eb69fc48	ffxiv_visland/Helpers/Utils.cs	59	translate	P1	Hold shift	Hold=按住#Addon:7793:0	按住 Shift	
+079252d37f	ffxiv_visland/Helpers/Utils.cs	75	translate	P1	Work in progress	!Work in Progress=澤梅爾家的木匠#Quest:67120:0	開發中	!Work in Progress: quest name
+ef4153ca91	ffxiv_visland/Helpers/Utils.cs	213	preserve	-				
+7c5a76a0bf	ffxiv_visland/Helpers/Utils.cs	213	preserve	-				
+743dfc8c06	ffxiv_visland/Helpers/Utils.cs	220	internal-id	-				
+c73dcd4f41	ffxiv_visland/IPC/AutoRetainerIPC.cs	11	preserve	-	AutoRetainer			
+57dd59d7d4	ffxiv_visland/IPC/AutoRetainerIPC.cs	13	preserve	-	PluginState.%m			
+b801ef4cbe	ffxiv_visland/IPC/AutoRetainerIPC.cs	14	preserve	-	PluginState.%m			
+3d3eb37a50	ffxiv_visland/IPC/AutoRetainerIPC.cs	20	preserve	-	AutoRetainer			
+6a26a2eb6e	ffxiv_visland/IPC/AutoRetainerIPC.cs	30	preserve	-	AutoRetainer			
+9ab3ba2afe	ffxiv_visland/IPC/ItemVendorLocation.cs	12	preserve	-	ItemVendorLocation			
+7d30aa564d	ffxiv_visland/IPC/ItemVendorLocation.cs	14	preserve	-	_itemLookup			
+4e32bd9ef8	ffxiv_visland/IPC/ItemVendorLocation.cs	15	preserve	-	GetItemInfo			
+b68b66b306	ffxiv_visland/IPC/ItemVendorLocation.cs	18	preserve	-	NpcInfos			
+418c90dbc7	ffxiv_visland/IPC/ItemVendorLocation.cs	23	preserve	-	Id			IPC payload field
+962cf4f466	ffxiv_visland/IPC/ItemVendorLocation.cs	24	preserve	-	Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0		IPC payload field
+83b55fef5c	ffxiv_visland/IPC/ItemVendorLocation.cs	25	preserve	-	X			
+46f05789ce	ffxiv_visland/IPC/ItemVendorLocation.cs	25	preserve	-	Y			
+c7c4dd80b7	ffxiv_visland/IPC/ItemVendorLocation.cs	25	preserve	-	TerritoryType			
+41aa954fa6	ffxiv_visland/IPC/vnavmeshIPC.cs	12	preserve	-	vnavmesh			plugin InternalName
+b5dba6b39f	ffxiv_visland/IPC/vnavmeshIPC.cs	50	preserve	-	{0}.Nav.IsReady			
+c4b2092b7c	ffxiv_visland/IPC/vnavmeshIPC.cs	51	preserve	-	{0}.Nav.BuildProgress			
+97953b512c	ffxiv_visland/IPC/vnavmeshIPC.cs	52	preserve	-	{0}.Nav.Reload			
+adf2af0251	ffxiv_visland/IPC/vnavmeshIPC.cs	53	preserve	-	{0}.Nav.Rebuild			
+2067c8d6bd	ffxiv_visland/IPC/vnavmeshIPC.cs	54	preserve	-	{0}.Nav.Pathfind			
+1a482dc194	ffxiv_visland/IPC/vnavmeshIPC.cs	55	preserve	-	{0}.Nav.IsAutoLoad			
+f7aab70fd9	ffxiv_visland/IPC/vnavmeshIPC.cs	56	preserve	-	{0}.Nav.SetAutoLoad			
+4afa13b5b9	ffxiv_visland/IPC/vnavmeshIPC.cs	58	preserve	-	{0}.Query.Mesh.NearestPoint			
+9159751355	ffxiv_visland/IPC/vnavmeshIPC.cs	59	preserve	-	{0}.Query.Mesh.PointOnFloor			
+7915c55765	ffxiv_visland/IPC/vnavmeshIPC.cs	60	preserve	-	{0}.Query.Mesh.FurthestPoint			
+e77db27c22	ffxiv_visland/IPC/vnavmeshIPC.cs	62	preserve	-	{0}.Path.MoveTo			
+ffd339eb4e	ffxiv_visland/IPC/vnavmeshIPC.cs	63	preserve	-	{0}.Path.Stop			
+2e4c5b8b81	ffxiv_visland/IPC/vnavmeshIPC.cs	64	preserve	-	{0}.Path.IsRunning			
+ae1f003a0b	ffxiv_visland/IPC/vnavmeshIPC.cs	65	preserve	-	{0}.Path.NumWaypoints			
+43fe37b9d8	ffxiv_visland/IPC/vnavmeshIPC.cs	66	preserve	-	{0}.Path.GetMovementAllowed			
+e5642ef09b	ffxiv_visland/IPC/vnavmeshIPC.cs	67	preserve	-	{0}.Path.SetMovementAllowed			
+29a985223c	ffxiv_visland/IPC/vnavmeshIPC.cs	68	preserve	-	{0}.Path.GetAlignCamera			
+20a28367a2	ffxiv_visland/IPC/vnavmeshIPC.cs	69	preserve	-	{0}.Path.SetAlignCamera			
+2b73e9de0e	ffxiv_visland/IPC/vnavmeshIPC.cs	70	preserve	-	{0}.Path.GetTolerance			
+a81fae6277	ffxiv_visland/IPC/vnavmeshIPC.cs	71	preserve	-	{0}.Path.SetTolerance			
+44afce152d	ffxiv_visland/IPC/vnavmeshIPC.cs	73	preserve	-	{0}.SimpleMove.PathfindAndMoveTo			
+2118c0bf67	ffxiv_visland/IPC/vnavmeshIPC.cs	74	preserve	-	{0}.SimpleMove.PathfindInProgress			
+bfe299e137	ffxiv_visland/Pasture/PastureDebug.cs	18	preserve	-	State: level={0}, htc={1}, uc={2}, efc={3}			debug tree of game struct fields
+a020fbb5d0	ffxiv_visland/Pasture/PastureDebug.cs	20	preserve	-	PastureH = {0:X}			debug tree of game struct fields
+a473d38d62	ffxiv_visland/Pasture/PastureDebug.cs	21	preserve	-	Animal -> leavings			debug tree of game struct fields
+a48a621779	ffxiv_visland/Pasture/PastureDebug.cs	25	preserve	-	{0} = {1} '{2}' / {3} '{4}'			
+3e79171378	ffxiv_visland/Pasture/PastureDebug.cs	28	preserve	-	Available Leavings	Leavings=收穫#Addon:15210:0;Leavings=收穫數#Addon:15215:0		debug tree of game struct fields
+f715d48752	ffxiv_visland/Pasture/PastureDebug.cs	32	preserve	-	{0} '{1}' = {2}			
+137537dbcf	ffxiv_visland/Pasture/PastureDebug.cs	35	preserve	-	Animals			debug tree of game struct fields
+83a328372a	ffxiv_visland/Pasture/PastureDebug.cs	43	preserve	-	{0} '{1}'			
+5047d05adc	ffxiv_visland/Pasture/PastureDebug.cs	46	preserve	-	Nickname: '{0}'	Nickname=暱稱#Addon:15207:0		debug tree of game struct fields
+422bebfdcb	ffxiv_visland/Pasture/PastureDebug.cs	47	preserve	-	ObjectID: {0:X}			debug tree of game struct fields
+265e17415c	ffxiv_visland/Pasture/PastureDebug.cs	48	preserve	-	MJIAnimal row id: {0}			debug tree of game struct fields
+9fed01dbbf	ffxiv_visland/Pasture/PastureDebug.cs	49	preserve	-	Mood={0}, food={1} hours	Mood=心情#Addon:15208:0		debug tree of game struct fields
+d5b1815221	ffxiv_visland/Pasture/PastureDebug.cs	50	preserve	-	Have leavings: {0}			debug tree of game struct fields
+6b826d364e	ffxiv_visland/Pasture/PastureDebug.cs	51	preserve	-	Care: cared={0}, paid={1}, halted={2}			debug tree of game struct fields
+fff4d38522	ffxiv_visland/Pasture/PastureDebug.cs	52	preserve	-	Mammet Food: {0} '{1}	Food=飽腹度#Addon:15209:0		debug tree of game struct fields
+652a868982	ffxiv_visland/Pasture/PastureDebug.cs	53	preserve	-	Mammet Collect: {0} / {1}	Collect=收藏品採集#Addon:1459:0;Collect=領取#Addon:14337:0		debug tree of game struct fields
+2c89178ed0	ffxiv_visland/Pasture/PastureDebug.cs	60	preserve	-	Agent: {0:X}			debug tree of game struct fields
+f05823a3db	ffxiv_visland/Pasture/PastureDebug.cs	62	preserve	-	OpHandler: {0:X}, vtable=+{1:X}, f10={2:X}			debug tree of game struct fields
+1a89b9a589	ffxiv_visland/Pasture/PastureDebug.cs	63	preserve	-	Dirtyness: data-ready={0}, need-update={1}			debug tree of game struct fields
+592938d985	ffxiv_visland/Pasture/PastureDebug.cs	64	preserve	-	Num pasture slots: {0}			debug tree of game struct fields
+71e4d4f739	ffxiv_visland/Pasture/PastureDebug.cs	65	preserve	-	Cur ctx menu row: {0}			debug tree of game struct fields
+b1f0d18304	ffxiv_visland/Pasture/PastureDebug.cs	66	preserve	-	Pending release: {0:X}			debug tree of game struct fields
+5d69526713	ffxiv_visland/Pasture/PastureDebug.cs	67	preserve	-	Proposed nickname: {0}			debug tree of game struct fields
+15b0056073	ffxiv_visland/Pasture/PastureDebug.cs	68	preserve	-	During capture: {0}			debug tree of game struct fields
+989a68dc01	ffxiv_visland/Pasture/PastureDebug.cs	69	preserve	-	Expected collect leavings: {0}			debug tree of game struct fields
+7a8d2ef671	ffxiv_visland/Pasture/PastureDebug.cs	70	preserve	-	Slots			debug tree of game struct fields
+25c876c64f	ffxiv_visland/Pasture/PastureDebug.cs	74	preserve	-	{0} '{1}'			
+7843855594	ffxiv_visland/Pasture/PastureDebug.cs	76	preserve	-	ObjectID: {0:X}			debug tree of game struct fields
+23b0b0bdff	ffxiv_visland/Pasture/PastureDebug.cs	77	preserve	-	Rarity: {0}	Rarity=稀有度#Addon:1458:0		debug tree of game struct fields
+5a2c521973	ffxiv_visland/Pasture/PastureDebug.cs	78	preserve	-	Sort: {0}			debug tree of game struct fields
+802f31e2bd	ffxiv_visland/Pasture/PastureDebug.cs	79	preserve	-	Rewards: {0} '{1}' / {2} '{3}'	Rewards=報酬#Addon:11429:0;Rewards=獎勵#Addon:15887:0		debug tree of game struct fields
+6c09f44e35	ffxiv_visland/Pasture/PastureDebug.cs	80	preserve	-	Food: {0} '{1}' ({2}) {3} {4}	Food=飽腹度#Addon:15209:0		debug tree of game struct fields
+de5081d8b9	ffxiv_visland/Pasture/PastureDebug.cs	81	preserve	-	Tail: leavings={0} cared={1}, paid={2}, halted={3}			debug tree of game struct fields
+79d35ec2b7	ffxiv_visland/Pasture/PastureDebug.cs	85	preserve	-	Animals			debug tree of game struct fields
+492700bd21	ffxiv_visland/Pasture/PastureDebug.cs	90	preserve	-	{0} '{1}'/{2}			
+fd0430c567	ffxiv_visland/Pasture/PastureDebug.cs	92	preserve	-	Rarity: {0}	Rarity=稀有度#Addon:1458:0		debug tree of game struct fields
+bf310a310c	ffxiv_visland/Pasture/PastureDebug.cs	93	preserve	-	Sort: {0}			debug tree of game struct fields
+04ba3b16ae	ffxiv_visland/Pasture/PastureDebug.cs	94	preserve	-	Rewards: {0} '{1}' / {2} '{3}'	Rewards=報酬#Addon:11429:0;Rewards=獎勵#Addon:15887:0		debug tree of game struct fields
+7a4bf8e093	ffxiv_visland/Pasture/PastureDebug.cs	98	preserve	-	Items	Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0		debug tree of game struct fields
+aacfa6e67a	ffxiv_visland/Pasture/PastureDebug.cs	102	preserve	-	{0} '{1}' cat={2} #{3}			debug tree of game struct fields
+53d68e8708	ffxiv_visland/Pasture/PastureDebug.cs	104	preserve	-	u={0}			
+7cd9065c45	ffxiv_visland/Pasture/PastureDebug.cs	108	preserve	-	Available food: {0} items			debug tree of game struct fields
+eb21286006	ffxiv_visland/Pasture/PastureDebug.cs	112	preserve	-	{0} '{1}' cat={2} #{3}			debug tree of game struct fields
+8300d1dcdf	ffxiv_visland/Pasture/PastureWindow.cs	15	translate	P0	Pasture Automation	Pasture=牧場#MJIText:63:0	牧場自動化	
+7442bac31c	ffxiv_visland/Pasture/PastureWindow.cs	15	preserve	-	MJIAnimalManagement			
+bec6691c91	ffxiv_visland/Pasture/PastureWindow.cs	41	internal-id	-	Tabs			
+0dc64f1718	ffxiv_visland/Pasture/PastureWindow.cs	44	translate	P1	Main		主要	
+de71d27c27	ffxiv_visland/Pasture/PastureWindow.cs	47	translate	P1	Debug		偵錯	
+304c3c78d1	ffxiv_visland/Pasture/PastureWindow.cs	55	translate	P1	Auto Collect	Collect=領取#Addon:14337:0	自動領取	
+217d9adbe2	ffxiv_visland/Pasture/PastureWindow.cs	63	translate	P1	Mammets not available!	!Not Available=現在無法領取任務。#Addon:3681:0	魔法人偶無法使用！	!Not Available: quest message; glossary: mammet=魔法人偶 (Addon:14326:0 託管魔法人偶)
+18c051fc16	ffxiv_visland/Pasture/PastureWindow.cs	78	translate	P1	Collect all	Collect All=全部領取#Addon:15500:0	全部領取	
+3fa5364780	ffxiv_visland/Pasture/PastureWindow.cs	84	translate	P1	Inventory is full!	Inventory=背包#Addon:12209:0	背包已滿！	
+cd75f64e5f	ffxiv_visland/Pasture/PastureWindow.cs	84	translate	P1	Warning: some resources will overcap!		警告：部分素材將超出持有上限！	
+52aef3fc49	ffxiv_visland/Pasture/PastureWindow.cs	91	translate	P1	Nothing to collect!	!Nothing=無#Addon:622:0;!Nothing=取消#Addon:102441:0	沒有可領取的物品！	!Nothing: button labels
+bfe4921ce0	ffxiv_visland/Pasture/PastureWindow.cs	122	log	-	Collecting everything from pasture			
+4222e3b44a	ffxiv_visland/Plugin.cs	32	preserve	-	visland			
+c7c306396c	ffxiv_visland/Plugin.cs	33	preserve	-	https://puni.sh/api/repository/veyn			
+988785cea0	ffxiv_visland/Plugin.cs	34	translate	P0	Opens the Gathering Menu\n	!The Gathering=群狼大廳#PlaceName:1357:0;Gathering=採集#AchievementCategory:56:0	開啟採集選單\n	!The Gathering: place name, false match
+449ed515aa	ffxiv_visland/Plugin.cs	35	translate	P0	/{0} moveto <X> <Y> <Z> → move to raw coordinates\n		/{0} moveto <X> <Y> <Z> → 移動到原始座標\n	command help; command and argument tokens kept
+520dc83d93	ffxiv_visland/Plugin.cs	36	translate	P0	/{0} movedir <X> <Y> <Z> → move this many units over (relative to player facing)\n		/{0} movedir <X> <Y> <Z> → 移動指定的單位數 (相對於角色面向)\n	command help; command and argument tokens kept
+2b41bc25d0	ffxiv_visland/Plugin.cs	37	translate	P0	/{0} stop → stop current route\n		/{0} stop → 停止目前路線\n	command help; command and argument tokens kept
+c531c6c206	ffxiv_visland/Plugin.cs	38	translate	P0	/{0} pause → pause current route\n		/{0} pause → 暫停目前路線\n	command help; command and argument tokens kept
+a609c63407	ffxiv_visland/Plugin.cs	39	translate	P0	/{0} resume → resume current route\n		/{0} resume → 繼續目前路線\n	command help; command and argument tokens kept
+fbb0d9fa7e	ffxiv_visland/Plugin.cs	40	translate	P0	/{0} exec <name> → run route by name continuously\n	!By Name=按名字排列#Addon:1173:0	/{0} exec <name> → 依名稱持續執行路線\n	command help; command and argument tokens kept; !By Name: sort-order label
+6b051fca01	ffxiv_visland/Plugin.cs	41	translate	P0	/{0} execonce <name> → run route by name once\n	!By Name=按名字排列#Addon:1173:0	/{0} execonce <name> → 依名稱執行路線一次\n	command help; command and argument tokens kept; !By Name: sort-order label
+e43014feda	ffxiv_visland/Plugin.cs	42	translate	P0	/{0} exectemp <base64 route> → run unsaved route continuously\n		/{0} exectemp <base64 route> → 持續執行未儲存的路線\n	command help; command and argument tokens kept
+29206e61f0	ffxiv_visland/Plugin.cs	43	translate	P0	/{0} exectemponce <base64 route> → run unsaved route once		/{0} exectemponce <base64 route> → 執行未儲存的路線一次	command help; command and argument tokens kept
+d09cdbb911	ffxiv_visland/Plugin.cs	52	preserve	-	visland			
+52b6b015f2	ffxiv_visland/Plugin.cs	99	preserve	-	/visland			
+4bbad342fb	ffxiv_visland/Plugin.cs	102	preserve	-	Gathering	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0		addon name
+6c34e005e4	ffxiv_visland/Plugin.cs	102	preserve	-	GatheringMasterpiece			
+f50ca3d2f9	ffxiv_visland/Plugin.cs	103	preserve	-	Gathering	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0		addon name
+0f32eaa226	ffxiv_visland/Plugin.cs	103	preserve	-	GatheringMasterpiece			
+d56c5fb1c9	ffxiv_visland/Plugin.cs	123	log	-	cmd: '{0}', args: '{1}'			
+fc42fd54dc	ffxiv_visland/Plugin.cs	131	preserve	-	moveto			
+f7331c2036	ffxiv_visland/Plugin.cs	135	preserve	-	movedir			
+b5f958b3ea	ffxiv_visland/Plugin.cs	139	preserve	-	stop			
+5ce7d622dd	ffxiv_visland/Plugin.cs	142	preserve	-	pause			
+ed1a40a141	ffxiv_visland/Plugin.cs	145	preserve	-	resume			
+976011b49d	ffxiv_visland/Plugin.cs	148	preserve	-	exec			
+01add41034	ffxiv_visland/Plugin.cs	149	preserve	-	 			
+af1aca6c3f	ffxiv_visland/Plugin.cs	151	preserve	-	execonce			
+eefa56f6e1	ffxiv_visland/Plugin.cs	152	preserve	-	 			
+cdcae3bef4	ffxiv_visland/Plugin.cs	154	preserve	-	exectemp			
+b1f244cb33	ffxiv_visland/Plugin.cs	157	preserve	-	exectemponce			
+fd7e0aa2a8	ffxiv_visland/Plugin.cs	160	preserve	-	gather			
+0829215f03	ffxiv_visland/Plugin.cs	180	log	-	Failed to deserialize route from clipboard: {0}			
+2a16941f83	ffxiv_visland/Plugin.cs	188	preserve	-	Temporary			internal route name
+a86e5ed328	ffxiv_visland/Plugin.cs	189	preserve	-				
+8dea3b7625	ffxiv_visland/Plugin.cs	212	parser	-	Gathering			
+0f5fef0620	ffxiv_visland/Plugin.cs	220	parser	-	GatheringMasterpiece			
+2913083e50	ffxiv_visland/Plugin.cs	230	parser	-	Gathering			
+f2548935b8	ffxiv_visland/Plugin.cs	234	parser	-	GatheringMasterpiece			
+743942aac2	ffxiv_visland/Service.cs	43	log	-	Services already initialized, skipping			
+d2b7f32621	ffxiv_visland/Service.cs	52	log	-	Error initalising {0}			
+a40c557766	ffxiv_visland/Tasks/AutoCommon.cs	17	preserve	-	MoveTo			
+003798cb9b	ffxiv_visland/Tasks/AutoCommon.cs	24	log	-	Waiting on mesh			AutoTask.Status; no UI reads it
+ec1f9b93e8	ffxiv_visland/Tasks/AutoCommon.cs	26	preserve	-	BuildMesh			
+bc7dbe512a	ffxiv_visland/Tasks/AutoCommon.cs	27	log	-	Failed to build navmesh for the zone			exception text
+404f5042f3	ffxiv_visland/Tasks/AutoCommon.cs	28	log	-	Failed to start pathfinding to destination			exception text
+392577fd23	ffxiv_visland/Tasks/AutoCommon.cs	29	log	-	Moving to {0}			AutoTask.Status; no UI reads it
+3fcd91c17b	ffxiv_visland/Tasks/AutoCommon.cs	31	preserve	-	Navigate			debug scope name
+a331027227	ffxiv_visland/Tasks/AutoCommon.cs	36	preserve	-	MoveToDirectly			
+a5f20b1962	ffxiv_visland/Tasks/AutoCommon.cs	43	log	-	Moving to {0}			AutoTask.Status; no UI reads it
+88abecf3a3	ffxiv_visland/Tasks/AutoCommon.cs	47	preserve	-	DirectNavigate			
+6845aae46d	ffxiv_visland/Tasks/AutoCommon.cs	52	preserve	-	Teleport	Teleport=傳送#Addon:186:0		debug scope name
+09ea62dd65	ffxiv_visland/Tasks/AutoCommon.cs	58	log	-	Failed to find aetheryte in {0}			exception text
+4fc2b43e85	ffxiv_visland/Tasks/AutoCommon.cs	61	log	-	Failed to teleport to {0}			exception text
+8a1a5e4fff	ffxiv_visland/Tasks/AutoCommon.cs	62	preserve	-	TeleportStart			
+9060a38c87	ffxiv_visland/Tasks/AutoCommon.cs	63	preserve	-	TeleportFinish			
+d892776906	ffxiv_visland/Tasks/AutoCommon.cs	70	log	-	Failed to interact with aetheryte			exception text
+b102164103	ffxiv_visland/Tasks/AutoCommon.cs	71	preserve	-	SelectString			
+e713998e2e	ffxiv_visland/Tasks/AutoCommon.cs	71	preserve	-	WaitSelectAethernet			
+f848ca490e	ffxiv_visland/Tasks/AutoCommon.cs	73	preserve	-	TeleportAethernetStart			
+53bf40a3fd	ffxiv_visland/Tasks/AutoCommon.cs	74	preserve	-	TeleportAethernetFinish			
+3a1139555f	ffxiv_visland/Tasks/AutoCommon.cs	82	log	-	Failed to interact with aetheryte			exception text
+56b1fff927	ffxiv_visland/Tasks/AutoCommon.cs	83	preserve	-	SelectString			
+2cbc602038	ffxiv_visland/Tasks/AutoCommon.cs	83	preserve	-	WaitSelectFirmament			
+6ab10c1fb5	ffxiv_visland/Tasks/AutoCommon.cs	85	preserve	-	TeleportFirmamentStart			
+40d269e1cc	ffxiv_visland/Tasks/AutoCommon.cs	86	preserve	-	TeleportFirmamentFinish			
+00b883e9ba	ffxiv_visland/Tasks/AutoCommon.cs	89	log	-	Failed to teleport to expected zone			exception text
+e7075d82ed	ffxiv_visland/Tasks/AutoCommon.cs	94	preserve	-	Mount	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0		debug scope name
+b4220f7968	ffxiv_visland/Tasks/AutoCommon.cs	96	log	-	Mounting			AutoTask.Status; no UI reads it
+1ca2631d6f	ffxiv_visland/Tasks/AutoCommon.cs	98	preserve	-	Mounting			debug scope name
+ea1fe09aff	ffxiv_visland/Tasks/AutoCommon.cs	99	log	-	Failed to mount			exception text
+e4993fd40a	ffxiv_visland/Tasks/AutoCommon.cs	107	preserve	-	Talk			addon name
+86c47c2a48	ffxiv_visland/Tasks/AutoCommon.cs	109	log	-	progressing talk...			
+dcbb8d9178	ffxiv_visland/Tasks/AutoCommon.cs	112	log	-	waiting...			
+7e6c3e0829	ffxiv_visland/Tasks/AutoCommon.cs	122	preserve	-	SelectYesno			
+ed24ed89ae	ffxiv_visland/Tasks/AutoCommon.cs	124	log	-	progressing yes/no...			
+9e68306b58	ffxiv_visland/Tasks/AutoCommon.cs	127	log	-	waiting...			
+23f2634fca	ffxiv_visland/Tasks/AutoCommon.cs	134	preserve	-	InteractWith			
+2da4f55b35	ffxiv_visland/Tasks/AutoCommon.cs	135	log	-	Interacting with {0}			AutoTask.Status; no UI reads it
+d2f28b6ca9	ffxiv_visland/Tasks/AutoCommon.cs	143	log	-	Failed to interact with object after {0} tries			exception text
+54b85941f7	ffxiv_visland/Tasks/Automation.cs	27	log	-	Scope enter			
+f7f9928189	ffxiv_visland/Tasks/Automation.cs	32	log	-	Scope exit (depth={0}, cur={1})			
+ac9429f0d2	ffxiv_visland/Tasks/Automation.cs	39	log	-	Transition to {0} @ {1}			
+8d93a34103	ffxiv_visland/Tasks/Automation.cs	45	preserve	-				
+565245cd4e	ffxiv_visland/Tasks/Automation.cs	83	log	-	Creating linked token (Cancelled: {0})			
+dd5d835e29	ffxiv_visland/Tasks/Automation.cs	100	log	-	Task ended with error: {0}			
+df5f7292cb	ffxiv_visland/Tasks/Automation.cs	128	log	-	waiting...			
+01b2b4cbd1	ffxiv_visland/Tasks/Automation.cs	149	log	-	[{0}] [{1}] {2}			
+0ce8205b8c	ffxiv_visland/Tasks/Automation.cs	149	preserve	-	 > 			
+c4c748be46	ffxiv_visland/Tasks/Automation.cs	157	log	-	Error: {0}			
+e10c48136b	ffxiv_visland/Tasks/Automation.cs	158	log	-	[{0}] [{1}] {2}			
+fe8c483144	ffxiv_visland/Tasks/Automation.cs	158	preserve	-	 > 			
+0acb3baf6f	ffxiv_visland/Tasks/Automation.cs	176	preserve	-	Paused			Automation.StatusString; no UI reads it
+3c6c457988	ffxiv_visland/Tasks/Automation.cs	176	preserve	-	Idle			Automation.StatusString; no UI reads it
+898dd78c83	ffxiv_visland/Workshop/WorkshopDebug.cs	29	translate	P2	Clear current cycle	Current Cycle=目前生產日#Addon:15156:0	清除目前生產日	
+9a593dcec3	ffxiv_visland/Workshop/WorkshopDebug.cs	32	translate	P2	Refresh favors/demand	Felicitous Favors=貓耳小員的請求#Addon:15569:0	重新整理貓耳小員的請求/需求	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
+2b86299864	ffxiv_visland/Workshop/WorkshopDebug.cs	36	preserve	-	Current week: #{0}, started at {1}			debug tree of game struct fields
+2ab255e994	ffxiv_visland/Workshop/WorkshopDebug.cs	40	preserve	-	Agent data: {0:X}			debug tree of game struct fields
+8430696c89	ffxiv_visland/Workshop/WorkshopDebug.cs	42	preserve	-	updatestate={0}, level={1}			debug tree of game struct fields
+8497151466	ffxiv_visland/Workshop/WorkshopDebug.cs	43	preserve	-	addons: modal={0} ({1}, review={2}, confirm={3}			debug tree of game struct fields
+8a7d7758de	ffxiv_visland/Workshop/WorkshopDebug.cs	44	preserve	-	setting: ws={0}, slot={1}, item=#{2}, numMats={3}, init={4:X2}			debug tree of game struct fields
+057896bb20	ffxiv_visland/Workshop/WorkshopDebug.cs	45	preserve	-	s/d: sort={0:X}, time={1:X}, cat={2:X}, cpop={3:X}, npop={4:X}, s={5:X}, d={6:X}, f={7:X}			debug tree of game struct fields
+3e76700c72	ffxiv_visland/Workshop/WorkshopDebug.cs	46	preserve	-	ctx: sched={0}/{1}, sd={2}, preset={3}			debug tree of game struct fields
+b764d52c83	ffxiv_visland/Workshop/WorkshopDebug.cs	47	preserve	-	groove={0}, cur-cycle={1}, cur-hour={2}, in-progress={3}			debug tree of game struct fields
+201e16423e	ffxiv_visland/Workshop/WorkshopDebug.cs	48	preserve	-	rest mask={0:X}, proposed={1:X}, prompt={2}			debug tree of game struct fields
+5926626ef4	ffxiv_visland/Workshop/WorkshopDebug.cs	49	preserve	-	flags1={0}			debug tree of game struct fields
+34d7e1b158	ffxiv_visland/Workshop/WorkshopDebug.cs	50	preserve	-	flags2={0}			debug tree of game struct fields
+9098d10e96	ffxiv_visland/Workshop/WorkshopDebug.cs	54	preserve	-	Workshop {0}	Workshop=開拓工坊#Addon:15542:0		debug tree of game struct fields
+bce7473136	ffxiv_visland/Workshop/WorkshopDebug.cs	55	preserve	-	Workshop in clipboard	Workshop=開拓工坊#Addon:15542:0		debug tree of game struct fields
+b1da0e4f51	ffxiv_visland/Workshop/WorkshopDebug.cs	57	preserve	-	Raw crafts			debug tree of game struct fields
+0df553182a	ffxiv_visland/Workshop/WorkshopDebug.cs	62	preserve	-	Item {0}: id={1} ({2})	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		debug tree of game struct fields
+28457159dc	ffxiv_visland/Workshop/WorkshopDebug.cs	64	preserve	-	Sheet data: itemid={0}, level={1}, time={2}, value={3}			debug tree of game struct fields
+a7553b1b49	ffxiv_visland/Workshop/WorkshopDebug.cs	65	preserve	-	Indices: main={0}, sorted={1}			debug tree of game struct fields
+bd7e4dc986	ffxiv_visland/Workshop/WorkshopDebug.cs	66	preserve	-	Themes: num={0} [{1}, {2}, {3}]			debug tree of game struct fields
+832a329f59	ffxiv_visland/Workshop/WorkshopDebug.cs	67	preserve	-	Props: fav={0}, pop-cur={1}, pop-next={2}, supply={3}, demand-shift={4}			debug tree of game struct fields
+972a0002e7	ffxiv_visland/Workshop/WorkshopDebug.cs	71	preserve	-	Crafts per theme			debug tree of game struct fields
+0f26123141	ffxiv_visland/Workshop/WorkshopDebug.cs	79	preserve	-	id={0} ({1})			debug tree of game struct fields
+56619c9af2	ffxiv_visland/Workshop/WorkshopDebug.cs	84	preserve	-	Crafts sorted by name	By Name=按名字排列#Addon:1173:0		debug tree of game struct fields
+87b081210e	ffxiv_visland/Workshop/WorkshopDebug.cs	88	preserve	-	id={0} ({1})			debug tree of game struct fields
+edf1d46c8c	ffxiv_visland/Workshop/WorkshopDebug.cs	92	preserve	-	Material allocation for cycle {0}###matalloc	Material Allocation=預定消耗的材料#Addon:15154:0;Material Allocation=開拓工坊預定消耗的材料#Addon:15306:0		debug tree of game struct fields
+16580f87c7	ffxiv_visland/Workshop/WorkshopDebug.cs	94	preserve	-	Cycle			debug tree of game struct fields
+98829ae430	ffxiv_visland/Workshop/WorkshopDebug.cs	96	preserve	-	Week			debug tree of game struct fields
+8a3065dee4	ffxiv_visland/Workshop/WorkshopDebug.cs	98	preserve	-	Week + next			debug tree of game struct fields
+530368fabd	ffxiv_visland/Workshop/WorkshopDebug.cs	100	preserve	-	Workshop 1	Workshop=開拓工坊#Addon:15542:0		debug tree of game struct fields
+e7171cb559	ffxiv_visland/Workshop/WorkshopDebug.cs	102	preserve	-	{0} == {1} '{2}'			
+f5bc671308	ffxiv_visland/Workshop/WorkshopDebug.cs	103	preserve	-	Workshop 2	Workshop=開拓工坊#Addon:15542:0		debug tree of game struct fields
+a0b403ab31	ffxiv_visland/Workshop/WorkshopDebug.cs	105	preserve	-	{0} == {1} '{2}'			
+c76b45ba16	ffxiv_visland/Workshop/WorkshopDebug.cs	106	preserve	-	Workshop 3	Workshop=開拓工坊#Addon:15542:0		debug tree of game struct fields
+539566cfe6	ffxiv_visland/Workshop/WorkshopDebug.cs	108	preserve	-	{0} == {1} '{2}'			
+532da99a1c	ffxiv_visland/Workshop/WorkshopDebug.cs	109	preserve	-	Workshop 4	Workshop=開拓工坊#Addon:15542:0		debug tree of game struct fields
+d3ef8f6799	ffxiv_visland/Workshop/WorkshopDebug.cs	111	preserve	-	{0} == {1} '{2}'			
+5383f926a0	ffxiv_visland/Workshop/WorkshopDebug.cs	116	preserve	-	Popularity: dirty={0}, req={1} obj={2}	Popularity=受歡迎度#Addon:15168:0		debug tree of game struct fields
+5557dd19b4	ffxiv_visland/Workshop/WorkshopDebug.cs	119	preserve	-	Curr			debug tree of game struct fields
+746b8fd25b	ffxiv_visland/Workshop/WorkshopDebug.cs	120	preserve	-	Next			debug tree of game struct fields
+15d7136e4a	ffxiv_visland/Workshop/WorkshopDebug.cs	125	preserve	-	Favors: avail={0}			debug tree of game struct fields
+b8f0fa8178	ffxiv_visland/Workshop/WorkshopDebug.cs	127	preserve	-	Prev			debug tree of game struct fields
+b84c06ea96	ffxiv_visland/Workshop/WorkshopDebug.cs	128	preserve	-	This			debug tree of game struct fields
+46fea59bfc	ffxiv_visland/Workshop/WorkshopDebug.cs	129	preserve	-	Next			debug tree of game struct fields
+7e239591ef	ffxiv_visland/Workshop/WorkshopDebug.cs	133	translate	P2	Init from game week:		從遊戲週期初始化：	island week = season: Current Season 本週期 Addon:15579:0, Next Season 下週期 Addon:15580:0
+18bae5d950	ffxiv_visland/Workshop/WorkshopDebug.cs	135	translate	P2	Fetch demand	!Fetch=領出#Addon:6515:0	取得需求	!Fetch: retainer item withdraw
+7da333a690	ffxiv_visland/Workshop/WorkshopDebug.cs	138	translate	P2	Prev		上週期	island week; Previous Season 上週期 Addon:15195:0
+5ab46a017d	ffxiv_visland/Workshop/WorkshopDebug.cs	143	translate	P2	This		本週期	island week = season: Current Season 本週期 Addon:15579:0, Next Season 下週期 Addon:15580:0
+41b1c88e4e	ffxiv_visland/Workshop/WorkshopDebug.cs	146	translate	P2	Next		下週期	island week = season: Current Season 本週期 Addon:15579:0, Next Season 下週期 Addon:15580:0
+64b76fa630	ffxiv_visland/Workshop/WorkshopDebug.cs	150	translate	P2	Solve!		求解！	
+0dcfde1174	ffxiv_visland/Workshop/WorkshopDebug.cs	155	preserve	-	Plan: {0}			debug tree of game struct fields
+ef5c044a9a	ffxiv_visland/Workshop/WorkshopDebug.cs	156	preserve	-	Links			debug tree of game struct fields
+3a1c51f467	ffxiv_visland/Workshop/WorkshopDebug.cs	168	preserve	-	Solution ({0} cycles)			debug tree of game struct fields
+23f927093e	ffxiv_visland/Workshop/WorkshopDebug.cs	171	preserve	-	Schedule {0}	Schedule=制定生產計畫#Addon:15131:0		debug tree of game struct fields
+31313c63ab	ffxiv_visland/Workshop/WorkshopDebug.cs	173	preserve	-	{0}: {1} '{2}'			
+b4179e209e	ffxiv_visland/Workshop/WorkshopDebug.cs	182	preserve	-	{0}: {1} entries, {2} eff, {3:X} used			debug tree of game struct fields
+0f1e62120a	ffxiv_visland/Workshop/WorkshopDebug.cs	187	preserve	-	Item {0}: {1} ({2}), flags={3} startslot={4}, dur={5}, started={6}, efficient={7}	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		debug tree of game struct fields
+ee1cfcd475	ffxiv_visland/Workshop/WorkshopDebug.cs	194	preserve	-	index={0} unk={1}			debug tree of game struct fields
+78b7aadeae	ffxiv_visland/Workshop/WorkshopDebug.cs	197	preserve	-	{0} = {1}			
+f4ca194174	ffxiv_visland/Workshop/WorkshopDebug.cs	203	log	-	MJICraftworksPopularity row {0} is unavailable			
+6020281234	ffxiv_visland/Workshop/WorkshopDebug.cs	204	preserve	-	{0} popularity={1}			debug tree of game struct fields
+e9ea8a4ced	ffxiv_visland/Workshop/WorkshopDebug.cs	206	preserve	-	{0} '{1}' = {2}			
+3aacb42a64	ffxiv_visland/Workshop/WorkshopDebug.cs	213	preserve	-	{0} favor state			debug tree of game struct fields
+26e7da7a56	ffxiv_visland/Workshop/WorkshopDebug.cs	218	preserve	-	{0} '{1}': delivered={2}, scheduled={3}, bonus={4}, shipped={5}			debug tree of game struct fields
+1f77fc3b82	ffxiv_visland/Workshop/WorkshopDebug.cs	226	preserve	-	{0}h:			
+20063dbe27	ffxiv_visland/Workshop/WorkshopDebug.cs	228	internal-id	-	###c{0}			
+8f0017f0bc	ffxiv_visland/Workshop/WorkshopDebug.cs	230	internal-id	-				
+485a67343c	ffxiv_visland/Workshop/WorkshopDebug.cs	249	preserve	-	{0}h linked to {1}h favor ({2}/{3})			debug tree of game struct fields
+56363eebcb	ffxiv_visland/Workshop/WorkshopDebug.cs	250	preserve	-	{0} '{1}' {2}/{3} == {4:f1}			
+ec179ca11e	ffxiv_visland/Workshop/WorkshopItemNames.cs	15	parser	-	Potion			Overseas Casuals bot item name matcher
+d9a5882fde	ffxiv_visland/Workshop/WorkshopItemNames.cs	16	parser	-	Firesand			Overseas Casuals bot item name matcher
+d8abc62a07	ffxiv_visland/Workshop/WorkshopItemNames.cs	17	parser	-	Wooden Chair			Overseas Casuals bot item name matcher
+67d21356ae	ffxiv_visland/Workshop/WorkshopItemNames.cs	18	parser	-	Grilled Clam			Overseas Casuals bot item name matcher
+7aad203cdf	ffxiv_visland/Workshop/WorkshopItemNames.cs	19	parser	-	Necklace	Necklace=項鍊#Addon:14638:0		Overseas Casuals bot item name matcher
+be2008563b	ffxiv_visland/Workshop/WorkshopItemNames.cs	20	parser	-	Coral Ring	coral ring=白珊瑚戒指#Item:4433:0		Overseas Casuals bot item name matcher
+8a05f76588	ffxiv_visland/Workshop/WorkshopItemNames.cs	21	parser	-	Barbut			Overseas Casuals bot item name matcher
+69dc06435d	ffxiv_visland/Workshop/WorkshopItemNames.cs	22	parser	-	Macuahuitl			Overseas Casuals bot item name matcher
+cd2b1ec4ae	ffxiv_visland/Workshop/WorkshopItemNames.cs	23	parser	-	Sauerkraut			Overseas Casuals bot item name matcher
+6b5d3a50b1	ffxiv_visland/Workshop/WorkshopItemNames.cs	24	parser	-	Baked Pumpkin			Overseas Casuals bot item name matcher
+dba74dc2bb	ffxiv_visland/Workshop/WorkshopItemNames.cs	25	parser	-	Tunic			Overseas Casuals bot item name matcher
+17b758d8fc	ffxiv_visland/Workshop/WorkshopItemNames.cs	26	parser	-	Culinary Knife			Overseas Casuals bot item name matcher
+8ce08c15b6	ffxiv_visland/Workshop/WorkshopItemNames.cs	27	parser	-	Brush			Overseas Casuals bot item name matcher
+c30a8fc6da	ffxiv_visland/Workshop/WorkshopItemNames.cs	28	parser	-	Boiled Egg	boiled egg=水煮蛋#Item:4650:0		Overseas Casuals bot item name matcher
+bc1b9e2bb4	ffxiv_visland/Workshop/WorkshopItemNames.cs	29	parser	-	Hora			Overseas Casuals bot item name matcher
+a0b1d964a4	ffxiv_visland/Workshop/WorkshopItemNames.cs	30	parser	-	Earrings	Earrings=耳飾#Addon:14639:0		Overseas Casuals bot item name matcher
+d65a6b8daf	ffxiv_visland/Workshop/WorkshopItemNames.cs	31	parser	-	Butter			Overseas Casuals bot item name matcher
+b7ddd79f64	ffxiv_visland/Workshop/WorkshopItemNames.cs	32	parser	-	Brick Counter			Overseas Casuals bot item name matcher
+6fb920c7e0	ffxiv_visland/Workshop/WorkshopItemNames.cs	33	parser	-	Bronze Sheep	bronze sheep=綿羊銅像#Item:37636:0		Overseas Casuals bot item name matcher
+ad6259ebb6	ffxiv_visland/Workshop/WorkshopItemNames.cs	34	parser	-	Growth Formula	Growth=成長度#Addon:14315:0		Overseas Casuals bot item name matcher
+873a63741a	ffxiv_visland/Workshop/WorkshopItemNames.cs	35	parser	-	Garnet Rapier			Overseas Casuals bot item name matcher
+ada63ae375	ffxiv_visland/Workshop/WorkshopItemNames.cs	36	parser	-	Spruce Round Shield	spruce round shield=雲杉圓盾#Item:2304:0		Overseas Casuals bot item name matcher
+ffb9ab6c11	ffxiv_visland/Workshop/WorkshopItemNames.cs	37	parser	-	Shark Oil	Shark Oil=鯊油#Item:5486:9		Overseas Casuals bot item name matcher
+ffd882fa78	ffxiv_visland/Workshop/WorkshopItemNames.cs	38	parser	-	Silver Ear Cuffs	Silver Ear Cuffs=白銀耳夾#Item:4226:9		Overseas Casuals bot item name matcher
+cc39eb9e4e	ffxiv_visland/Workshop/WorkshopItemNames.cs	39	parser	-	Sweet Popoto			Overseas Casuals bot item name matcher
+719b36bba9	ffxiv_visland/Workshop/WorkshopItemNames.cs	40	parser	-	Parsnip Salad	parsnip salad=高山蘿蔔沙拉#Item:4682:0		Overseas Casuals bot item name matcher
+7be3c92e32	ffxiv_visland/Workshop/WorkshopItemNames.cs	41	parser	-	Caramels			Overseas Casuals bot item name matcher
+b29f224429	ffxiv_visland/Workshop/WorkshopItemNames.cs	42	parser	-	Ribbon			Overseas Casuals bot item name matcher
+3480fc2882	ffxiv_visland/Workshop/WorkshopItemNames.cs	43	parser	-	Rope			Overseas Casuals bot item name matcher
+79eabe3906	ffxiv_visland/Workshop/WorkshopItemNames.cs	44	parser	-	Cavalier's Hat			Overseas Casuals bot item name matcher
+05b554c497	ffxiv_visland/Workshop/WorkshopItemNames.cs	45	parser	-	Horn			Overseas Casuals bot item name matcher
+5ea71b63e5	ffxiv_visland/Workshop/WorkshopItemNames.cs	46	parser	-	Salt Cod	salt cod=鹽漬鱈魚#Item:4666:0		Overseas Casuals bot item name matcher
+1461912ee1	ffxiv_visland/Workshop/WorkshopItemNames.cs	47	parser	-	Squid Ink	Squid Ink=烏賊墨汁#Item:27840:9		Overseas Casuals bot item name matcher
+eafec24d90	ffxiv_visland/Workshop/WorkshopItemNames.cs	48	parser	-	Essential Draught			Overseas Casuals bot item name matcher
+e9d496f88b	ffxiv_visland/Workshop/WorkshopItemNames.cs	49	parser	-	Isleberry Jam	Isleberry Jam=海島莓果醬#Item:37652:9		Overseas Casuals bot item name matcher
+f2ba770593	ffxiv_visland/Workshop/WorkshopItemNames.cs	50	parser	-	Tomato Relish			Overseas Casuals bot item name matcher
+0f65a1e6ba	ffxiv_visland/Workshop/WorkshopItemNames.cs	51	parser	-	Onion Soup			Overseas Casuals bot item name matcher
+5e5ed07ba4	ffxiv_visland/Workshop/WorkshopItemNames.cs	52	parser	-	Pie			Overseas Casuals bot item name matcher
+5edc08bc14	ffxiv_visland/Workshop/WorkshopItemNames.cs	53	parser	-	Corn Flakes			Overseas Casuals bot item name matcher
+5f86900113	ffxiv_visland/Workshop/WorkshopItemNames.cs	54	parser	-	Pickled Radish			Overseas Casuals bot item name matcher
+07f2e0cfc3	ffxiv_visland/Workshop/WorkshopItemNames.cs	55	parser	-	Iron Axe			Overseas Casuals bot item name matcher
+eebb6d573a	ffxiv_visland/Workshop/WorkshopItemNames.cs	56	parser	-	Quartz Ring	Ring=戒指#Addon:14640:0		Overseas Casuals bot item name matcher
+15b44f1a03	ffxiv_visland/Workshop/WorkshopItemNames.cs	57	parser	-	Porcelain Vase	porcelain vase=瓷壺#Item:20751:0		Overseas Casuals bot item name matcher
+37f9280e84	ffxiv_visland/Workshop/WorkshopItemNames.cs	58	parser	-	Vegetable Juice			Overseas Casuals bot item name matcher
+e40fbe9a0b	ffxiv_visland/Workshop/WorkshopItemNames.cs	59	parser	-	Pumpkin Pudding			Overseas Casuals bot item name matcher
+0bd3509765	ffxiv_visland/Workshop/WorkshopItemNames.cs	60	parser	-	Sheepfluff Rug			Overseas Casuals bot item name matcher
+dd781e2314	ffxiv_visland/Workshop/WorkshopItemNames.cs	61	parser	-	Garden Scythe			Overseas Casuals bot item name matcher
+39a565ad31	ffxiv_visland/Workshop/WorkshopItemNames.cs	62	parser	-	Bed			Overseas Casuals bot item name matcher
+683e81392a	ffxiv_visland/Workshop/WorkshopItemNames.cs	63	parser	-	Scale Fingers	Fingers=戒指#Addon:11970:0		Overseas Casuals bot item name matcher
+294c3df0d8	ffxiv_visland/Workshop/WorkshopItemNames.cs	64	parser	-	Crook			Overseas Casuals bot item name matcher
+9364709f1b	ffxiv_visland/Workshop/WorkshopItemNames.cs	65	parser	-	Coral Sword			Overseas Casuals bot item name matcher
+36cf91c54a	ffxiv_visland/Workshop/WorkshopItemNames.cs	66	parser	-	Coconut Juice			Overseas Casuals bot item name matcher
+7da2be8124	ffxiv_visland/Workshop/WorkshopItemNames.cs	67	parser	-	Honey			Overseas Casuals bot item name matcher
+209f30ff44	ffxiv_visland/Workshop/WorkshopItemNames.cs	68	parser	-	Seashine Opal			Overseas Casuals bot item name matcher
+524df0f209	ffxiv_visland/Workshop/WorkshopItemNames.cs	69	parser	-	Dried Flowers			Overseas Casuals bot item name matcher
+6d74147e8b	ffxiv_visland/Workshop/WorkshopItemNames.cs	70	parser	-	Powdered Paprika			Overseas Casuals bot item name matcher
+1bbff46dab	ffxiv_visland/Workshop/WorkshopItemNames.cs	71	parser	-	Cawl Cennin	Cawl Cennin=韭蔥洋蔥湯#Item:4719:9		Overseas Casuals bot item name matcher
+e624d073c5	ffxiv_visland/Workshop/WorkshopItemNames.cs	72	parser	-	Isloaf			Overseas Casuals bot item name matcher
+90000a40cd	ffxiv_visland/Workshop/WorkshopItemNames.cs	73	parser	-	Popoto Salad	Popoto Salad=新薯沙拉#Item:27885:9		Overseas Casuals bot item name matcher
+919fe53393	ffxiv_visland/Workshop/WorkshopItemNames.cs	74	parser	-	Dressing			Overseas Casuals bot item name matcher
+d2b82f9db9	ffxiv_visland/Workshop/WorkshopItemNames.cs	75	parser	-	Stove			Overseas Casuals bot item name matcher
+5c6828c67e	ffxiv_visland/Workshop/WorkshopItemNames.cs	76	parser	-	Lantern			Overseas Casuals bot item name matcher
+085dbfd0d4	ffxiv_visland/Workshop/WorkshopItemNames.cs	77	parser	-	Natron			Overseas Casuals bot item name matcher
+5661f95a59	ffxiv_visland/Workshop/WorkshopItemNames.cs	78	parser	-	Bouillabaisse			Overseas Casuals bot item name matcher
+993aef457b	ffxiv_visland/Workshop/WorkshopItemNames.cs	79	parser	-	Fossil Display			Overseas Casuals bot item name matcher
+59a36e4ff7	ffxiv_visland/Workshop/WorkshopItemNames.cs	80	parser	-	Bathtub			Overseas Casuals bot item name matcher
+2815f04ca5	ffxiv_visland/Workshop/WorkshopItemNames.cs	81	parser	-	Spectacles			Overseas Casuals bot item name matcher
+28902254d5	ffxiv_visland/Workshop/WorkshopItemNames.cs	82	parser	-	Cooling Glass			Overseas Casuals bot item name matcher
+7875ad7579	ffxiv_visland/Workshop/WorkshopItemNames.cs	83	parser	-	Runner Bean Saute			Overseas Casuals bot item name matcher
+bebf193172	ffxiv_visland/Workshop/WorkshopItemNames.cs	84	parser	-	Beet Soup	Beet Soup=洛夫坦山羊湯#Item:12862:9		Overseas Casuals bot item name matcher
+6f3d16b34c	ffxiv_visland/Workshop/WorkshopItemNames.cs	85	parser	-	Imam Bayildi	Imam Bayildi=僧厥鑲茄子#Item:24277:9		Overseas Casuals bot item name matcher
+d7d465ce5f	ffxiv_visland/Workshop/WorkshopItemNames.cs	86	parser	-	Pickled Zucchini			Overseas Casuals bot item name matcher
+da74ff79f6	ffxiv_visland/Workshop/WorkshopItemNames.cs	87	parser	-	Brass Serving Dish			Overseas Casuals bot item name matcher
+5e110c2bcb	ffxiv_visland/Workshop/WorkshopItemNames.cs	88	parser	-	Grinding Wheel			Overseas Casuals bot item name matcher
+2a0d7e9247	ffxiv_visland/Workshop/WorkshopItemNames.cs	89	parser	-	Durium Tathlums			Overseas Casuals bot item name matcher
+268523aa0f	ffxiv_visland/Workshop/WorkshopItemNames.cs	90	parser	-	Gold Hairpin			Overseas Casuals bot item name matcher
+13312e550e	ffxiv_visland/Workshop/WorkshopItemNames.cs	91	parser	-	Mammet Award			Overseas Casuals bot item name matcher
+42e26550ee	ffxiv_visland/Workshop/WorkshopItemNames.cs	92	parser	-	Fruit Punch			Overseas Casuals bot item name matcher
+f920feff4a	ffxiv_visland/Workshop/WorkshopItemNames.cs	93	parser	-	Sweet Popoto Pie			Overseas Casuals bot item name matcher
+e6bb7015be	ffxiv_visland/Workshop/WorkshopItemNames.cs	94	parser	-	Peperoncino			Overseas Casuals bot item name matcher
+f489130c19	ffxiv_visland/Workshop/WorkshopItemNames.cs	95	parser	-	Buffalo Bean Salad			Overseas Casuals bot item name matcher
+a9a71f2e88	ffxiv_visland/Workshop/WorkshopItemNames.cs	98	preserve	-				
+724f2edd2b	ffxiv_visland/Workshop/WorkshopItemNames.cs	103	preserve	-				
+12736eaf53	ffxiv_visland/Workshop/WorkshopManual.cs	12	preserve	-				
+e6eadcadde	ffxiv_visland/Workshop/WorkshopManual.cs	16	translate	P1	Filter	Filter Settings=篩選#Addon:15166:0	篩選	
+c2a8c52cfd	ffxiv_visland/Workshop/WorkshopManual.cs	20	preserve	-				
+cb89ffd6fe	ffxiv_visland/Workshop/WorkshopManual.cs	27	translate	P1	Recent items:		最近的道具：	
+2b2539d5dc	ffxiv_visland/Workshop/WorkshopManual.cs	36	preserve	-	???			
+4593cd585e	ffxiv_visland/Workshop/WorkshopManual.cs	38	preserve	-	+1			
+652208bbfa	ffxiv_visland/Workshop/WorkshopManual.cs	41	preserve	-	+2			
+a9e9fc3492	ffxiv_visland/Workshop/WorkshopManual.cs	44	preserve	-	+3			
+448340b9b0	ffxiv_visland/Workshop/WorkshopManual.cs	47	preserve	-	+4			
+567480d8ac	ffxiv_visland/Workshop/WorkshopManual.cs	50	preserve	-	+123			
+b135fcffa9	ffxiv_visland/Workshop/WorkshopManual.cs	53	preserve	-	+1234			
+9f1af2fba6	ffxiv_visland/Workshop/WorkshopManual.cs	81	translate	P0	No free spots in workshop {0}	Workshop=開拓工坊#Addon:15542:0	開拓工坊 {0} 沒有空位	
+dc84336f27	ffxiv_visland/Workshop/WorkshopOCImport.cs	49	translate	P1	Import Recommendations From Clipboard	!Recommendations=推薦任務#Addon:3530:0	從剪貼簿匯入推薦	!Recommendations: duty recommendations
+8dda42eebe	ffxiv_visland/Workshop/WorkshopOCImport.cs	51	translate	P1	This is for importing schedules from the Overseas Casuals' Discord from your clipboard.\n	Isleworks Agenda=工坊生產計畫#Addon:15104:0	用於從剪貼簿匯入 Overseas Casuals Discord 的工坊生產計畫。\n	schedule = agenda 生產計畫 (Addon:15104 Isleworks Agenda, Addon:15131 Schedule)
+d73bc57b5a	ffxiv_visland/Workshop/WorkshopOCImport.cs	52	translate	P1	"This importer detects the presence of an item's name (not including ""Isleworks"" et al) on each line.\n"		此匯入工具會偵測每一行中是否有道具名稱 (不含「Isleworks」等字樣)。\n	
+6fb47c2651	ffxiv_visland/Workshop/WorkshopOCImport.cs	53	translate	P1	You can copy an entire workshop's schedule from the discord, junk included.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;Workshop=開拓工坊#Addon:15542:0	你可以從 Discord 複製整個開拓工坊的生產計畫，連同無關內容一起。	!You: pronoun
+2e3d5645e2	ffxiv_visland/Workshop/WorkshopOCImport.cs	62	translate	P1	Favours	Felicitous Favors=貓耳小員的請求#Addon:15569:0	貓耳小員的請求	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
+955b8d9d66	ffxiv_visland/Workshop/WorkshopOCImport.cs	63	translate	P1	"Click the ""This Week's Favors"" or ""Next Week's Favors"" button to generate a bot command for the OC discord for your favors.\n"	!This Week=本周#Addon:3502:0;Current Season=本週期#Addon:15579:0;Next Season=下週期#Addon:15580:0;Felicitous Favors=貓耳小員的請求#Addon:15569:0	點擊「本週期貓耳小員的請求」或「下週期貓耳小員的請求」按鈕，為你的貓耳小員的請求產生 OC Discord 的機器人指令。\n	!This Week: island week = season: Current Season 本週期 Addon:15579:0, Next Season 下週期 Addon:15580:0
+a0d67d6eb6	ffxiv_visland/Workshop/WorkshopOCImport.cs	64	translate	P1	Then click the #bot-spam button to open discord to the channel, paste in the command and copy its output.\n		接著點擊 #bot-spam 按鈕在 Discord 開啟該頻道，貼上指令並複製其輸出。\n	
+2bc98b85c7	ffxiv_visland/Workshop/WorkshopOCImport.cs	65	translate	P1	"Finally, click the ""Override 4th workshop"" button to replace the regular recommendations with favor recommendations."	Felicitous Favors=貓耳小員的請求#Addon:15569:0;Workshop=開拓工坊#Addon:15542:0	最後點擊「以剪貼簿中的貓耳小員的請求生產計畫覆寫第 4 座開拓工坊」按鈕，以貓耳小員的請求推薦取代一般推薦。	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
+95d458551d	ffxiv_visland/Workshop/WorkshopOCImport.cs	67	translate	P1	This Week's Favors	!This Week=本周#Addon:3502:0;Current Season=本週期#Addon:15579:0;Felicitous Favors=貓耳小員的請求#Addon:15569:0	本週期貓耳小員的請求	!This Week: island week = season: Current Season 本週期 Addon:15579:0, Next Season 下週期 Addon:15580:0
+00aa49c481	ffxiv_visland/Workshop/WorkshopOCImport.cs	70	translate	P1	Next Week's Favors	Next Season=下週期#Addon:15580:0;Felicitous Favors=貓耳小員的請求#Addon:15569:0	下週期貓耳小員的請求	island week = season: Current Season 本週期 Addon:15579:0, Next Season 下週期 Addon:15580:0
+353f6f8a04	ffxiv_visland/Workshop/WorkshopOCImport.cs	73	preserve	-	Overseas Casuals > #bot-spam			Discord server and channel name
+174899fd00	ffxiv_visland/Workshop/WorkshopOCImport.cs	74	preserve	-	discord://discord.com/channels/1034534280757522442/1034985297391407126			
+c5b9d0ba29	ffxiv_visland/Workshop/WorkshopOCImport.cs	76	preserve	-	https://discord.com/channels/1034534280757522442/1034985297391407126			
+d5cb75cb7a	ffxiv_visland/Workshop/WorkshopOCImport.cs	77	translate	P1	: Discord app\n: Discord in browser		：Discord 應用程式\n：瀏覽器中的 Discord	
+f47bf1fa31	ffxiv_visland/Workshop/WorkshopOCImport.cs	79	translate	P1	Override 4th workshop with favor schedules from clipboard	Felicitous Favors=貓耳小員的請求#Addon:15569:0;Workshop=開拓工坊#Addon:15542:0	以剪貼簿中的貓耳小員的請求生產計畫覆寫第 4 座開拓工坊	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
+8c7f4b14a0	ffxiv_visland/Workshop/WorkshopOCImport.cs	81	translate	P1	Override closest workshops with favor schedules from clipboard	Felicitous Favors=貓耳小員的請求#Addon:15569:0;Workshops=開拓工坊#Addon:14267:0	以剪貼簿中的貓耳小員的請求生產計畫覆寫最近的開拓工坊	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
+f772ecb299	ffxiv_visland/Workshop/WorkshopOCImport.cs	86	translate	P1	Override 4th workshop with favors:	Felicitous Favors=貓耳小員的請求#Addon:15569:0;Workshop=開拓工坊#Addon:15542:0	以貓耳小員的請求覆寫第 4 座開拓工坊：	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
+06d40b074e	ffxiv_visland/Workshop/WorkshopOCImport.cs	88	translate	P1	This Week	!This Week=本周#Addon:3502:0;Current Season=本週期#Addon:15579:0	本週期	!This Week: island week = season: Current Season 本週期 Addon:15579:0, Next Season 下週期 Addon:15580:0
+0fe5f9f74f	ffxiv_visland/Workshop/WorkshopOCImport.cs	91	translate	P1	Next Week	Next Season=下週期#Addon:15580:0	下週期	island week = season: Current Season 本週期 Addon:15579:0, Next Season 下週期 Addon:15580:0
+808eb4385f	ffxiv_visland/Workshop/WorkshopOCImport.cs	94	translate	P1	Override closest workshops with favors:	Felicitous Favors=貓耳小員的請求#Addon:15569:0;Workshops=開拓工坊#Addon:14267:0	以貓耳小員的請求覆寫最近的開拓工坊：	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
+9dfc36153b	ffxiv_visland/Workshop/WorkshopOCImport.cs	97	translate	P1	This Week	!This Week=本周#Addon:3502:0;Current Season=本週期#Addon:15579:0	本週期	!This Week: island week = season: Current Season 本週期 Addon:15579:0, Next Season 下週期 Addon:15580:0
+81259fee79	ffxiv_visland/Workshop/WorkshopOCImport.cs	100	translate	P1	Next Week	Next Season=下週期#Addon:15580:0	下週期	island week = season: Current Season 本週期 Addon:15579:0, Next Season 下週期 Addon:15580:0
+cb66122953	ffxiv_visland/Workshop/WorkshopOCImport.cs	106	translate	P1	Set Schedule:	Schedule=制定生產計畫#Addon:15131:0	制定生產計畫：	
+f0a2845e53	ffxiv_visland/Workshop/WorkshopOCImport.cs	108	translate	P1	This Week	!This Week=本周#Addon:3502:0;Current Season=本週期#Addon:15579:0	本週期	!This Week: island week = season: Current Season 本週期 Addon:15579:0, Next Season 下週期 Addon:15580:0
+081e1cc682	ffxiv_visland/Workshop/WorkshopOCImport.cs	111	translate	P1	Next Week	Next Season=下週期#Addon:15580:0	下週期	island week = season: Current Season 本週期 Addon:15579:0, Next Season 下週期 Addon:15580:0
+41e1fbeb66	ffxiv_visland/Workshop/WorkshopOCImport.cs	114	translate	P1	Ignore 4th Workshop	Workshop=開拓工坊#Addon:15542:0	忽略第 4 座開拓工坊	
+eda2104575	ffxiv_visland/Workshop/WorkshopOCImport.cs	128	translate	P0	Error: {0}		錯誤：{0}	chat error; hole is exception text
+2822f04c4c	ffxiv_visland/Workshop/WorkshopOCImport.cs	137	internal-id	-	ScrollableSection			
+59f2a195d4	ffxiv_visland/Workshop/WorkshopOCImport.cs	140	translate	P1	Cycle {0}:	Cycle=生產日#Addon:15156:0	第 {0} 生產日：	cycle = 生產日 (Addon:15156 Current Cycle, Addon:15201 Cycle n Total)
+75149e18c2	ffxiv_visland/Workshop/WorkshopOCImport.cs	142	translate	P1	Set on Active Cycle	Current Cycle=目前生產日#Addon:15156:0	設定於目前生產日	
+31b1b0ce9c	ffxiv_visland/Workshop/WorkshopOCImport.cs	145	internal-id	-	table_{0}			
+991070c102	ffxiv_visland/Workshop/WorkshopOCImport.cs	151	translate	P1	Workshops 1-{0}	Workshops=開拓工坊#Addon:14267:0	開拓工坊 1-{0}	
+bb6c9d9de9	ffxiv_visland/Workshop/WorkshopOCImport.cs	151	translate	P1	All Workshops	Workshops=開拓工坊#Addon:14267:0	所有開拓工坊	
+1f06ece4ef	ffxiv_visland/Workshop/WorkshopOCImport.cs	156	translate	P1	Workshops 1-{0}	Workshops=開拓工坊#Addon:14267:0	開拓工坊 1-{0}	
+3ea4f61a86	ffxiv_visland/Workshop/WorkshopOCImport.cs	158	translate	P1	Workshop {0}	Workshop=開拓工坊#Addon:15542:0	開拓工坊 {0}	
+89184cf2c7	ffxiv_visland/Workshop/WorkshopOCImport.cs	164	translate	P1	Workshop {0}	Workshop=開拓工坊#Addon:15542:0	開拓工坊 {0}	
+915f565e54	ffxiv_visland/Workshop/WorkshopOCImport.cs	172	internal-id	-	table_{0}_{1}			
+3e59f58c18	ffxiv_visland/Workshop/WorkshopOCImport.cs	175	preserve	-				
+2b612c3a5f	ffxiv_visland/Workshop/WorkshopOCImport.cs	202	translate	P0	Favor data not available: {0}	Felicitous Favors=貓耳小員的請求#Addon:15569:0;!Favor=恩惠#Addon:6572:0;!Not Available=現在無法領取任務。#Addon:3681:0	貓耳小員的請求資料無法取得：{0}	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0); !Favor: Addon:6572 is a different sense; !Not Available: quest message
+c52f23751f	ffxiv_visland/Workshop/WorkshopOCImport.cs	203	preserve	-				
+8f419397a1	ffxiv_visland/Workshop/WorkshopOCImport.cs	206	preserve	-	/favors			
+71767ddc84	ffxiv_visland/Workshop/WorkshopOCImport.cs	214	preserve	-	 favor{0}:{1}			bot command argument
+1ce873fa7f	ffxiv_visland/Workshop/WorkshopOCImport.cs	214	preserve	-	'			
+e76e7ff341	ffxiv_visland/Workshop/WorkshopOCImport.cs	214	preserve	-				
+bccdda7f1a	ffxiv_visland/Workshop/WorkshopOCImport.cs	225	log	-	Override list is longer than base schedule: {0} > {1}			
+e9609ce987	ffxiv_visland/Workshop/WorkshopOCImport.cs	230	translate	P0	Error: {0}		錯誤：{0}	chat error; hole is exception text
+b3a45ee997	ffxiv_visland/Workshop/WorkshopOCImport.cs	255	translate	P0	Warning: couldn't fit all overrides into base schedule	Isleworks Agenda=工坊生產計畫#Addon:15104:0	警告：無法將所有覆寫內容放入基礎工坊生產計畫	schedule = agenda 生產計畫 (Addon:15104 Isleworks Agenda, Addon:15131 Schedule)
+9bdd308f45	ffxiv_visland/Workshop/WorkshopOCImport.cs	255	preserve	-	visland			
+579c69dc22	ffxiv_visland/Workshop/WorkshopOCImport.cs	264	log	-	Override list is longer than base schedule: {0} > 4 * {1}			
+d7f3308ac9	ffxiv_visland/Workshop/WorkshopOCImport.cs	269	translate	P0	Error: {0}		錯誤：{0}	chat error; hole is exception text
+d93dbf93ab	ffxiv_visland/Workshop/WorkshopOCImport.cs	302	translate	P0	Warning: couldn't fit all overrides into base schedule	Isleworks Agenda=工坊生產計畫#Addon:15104:0	警告：無法將所有覆寫內容放入基礎工坊生產計畫	schedule = agenda 生產計畫 (Addon:15104 Isleworks Agenda, Addon:15131 Schedule)
+b652a38c22	ffxiv_visland/Workshop/WorkshopOCImport.cs	302	preserve	-	visland			
+2f4d4a1406	ffxiv_visland/Workshop/WorkshopOCImport.cs	322	parser	-	First 3 Workshops			
+303d07ba6f	ffxiv_visland/Workshop/WorkshopOCImport.cs	322	parser	-	All Workshops			
+815b8372bd	ffxiv_visland/Workshop/WorkshopOCImport.cs	326	log	-	Unexpected start of 1st workshop recs			
+22043c4a9b	ffxiv_visland/Workshop/WorkshopOCImport.cs	328	parser	-	4th Workshop			
+6723fcf5ca	ffxiv_visland/Workshop/WorkshopOCImport.cs	346	log	-	Failed to parse {0}			
+ce098c02d8	ffxiv_visland/Workshop/WorkshopOCImport.cs	360	parser	-	Cycle 			
+9619628567	ffxiv_visland/Workshop/WorkshopOCImport.cs	362	parser	-	Season 			
+e5107665c7	ffxiv_visland/Workshop/WorkshopOCImport.cs	362	parser	-	, Cycle 			
+5658af35fc	ffxiv_visland/Workshop/WorkshopOCImport.cs	377	log	-	Row '{0}' matches {1} items: {2}\n			
+c8e81fc047	ffxiv_visland/Workshop/WorkshopOCImport.cs	377	preserve	-	, 			
+6a1a39afbf	ffxiv_visland/Workshop/WorkshopOCImport.cs	378	log	-	First one is most likely the correct match. Please report if this is wrong.			
+bd1f1e2b42	ffxiv_visland/Workshop/WorkshopOCImport.cs	384	parser	-	\\b{0}\\b			
+89448bd701	ffxiv_visland/Workshop/WorkshopOCImport.cs	403	parser	-	Schedule #			
+080f21fc41	ffxiv_visland/Workshop/WorkshopOCImport.cs	420	log	-	Failed to parse {0}			
+274ea960cc	ffxiv_visland/Workshop/WorkshopOCImport.cs	449	log	-	Current favors: {0} #{1}, {2} #{3}, {4} #{5}			
+0c9f6e8050	ffxiv_visland/Workshop/WorkshopOCImport.cs	457	parser	-	Isleworks 			
+6e871a7a15	ffxiv_visland/Workshop/WorkshopOCImport.cs	461	parser	-	Islefish 			
+c53014ec9a	ffxiv_visland/Workshop/WorkshopOCImport.cs	463	parser	-	Island 			
+5803acf6a7	ffxiv_visland/Workshop/WorkshopOCImport.cs	465	parser	-	Mammet of the Cycle Award			
+6480be91cd	ffxiv_visland/Workshop/WorkshopOCImport.cs	466	parser	-	Mammet Award			Overseas Casuals bot item name matcher
+d8febc0f09	ffxiv_visland/Workshop/WorkshopOCImport.cs	503	log	-	Too many days in recs: {0}			
+d6c35e8e90	ffxiv_visland/Workshop/WorkshopOCImport.cs	507	log	-	Some of the cycles in schedule are already in progress or are done			
+e9ccb31c75	ffxiv_visland/Workshop/WorkshopOCImport.cs	515	log	-	Sorry, we assume C1 is always rest - set rest days manually to match your schedule			
+29f0f79f3b	ffxiv_visland/Workshop/WorkshopOCImport.cs	518	log	-	Something went wrong, failed to determine rest days			
+3c76145165	ffxiv_visland/Workshop/WorkshopOCImport.cs	522	log	-	Can't apply this schedule: it would require changing rest days for cycles that are in progress or already done			
+888e69e128	ffxiv_visland/Workshop/WorkshopOCImport.cs	535	translate	P0	Error: {0}		錯誤：{0}	chat error; hole is exception text
+4d92caa69a	ffxiv_visland/Workshop/WorkshopSolver.cs	58	log	-	Cycle index out of bounds: {0}			
+17fb20e23c	ffxiv_visland/Workshop/WorkshopSolver.cs	61	log	-	Duplicate cycle {0} in the recs			
+aba55bb3a8	ffxiv_visland/Workshop/WorkshopSolver.cs	63	log	-	Bad cycle order: {0} found after future days			
+2017b922b7	ffxiv_visland/Workshop/WorkshopSolverFavorSheet.cs	29	log	-	Invalid state			
+218382bd8b	ffxiv_visland/Workshop/WorkshopSolverFavorSheet.cs	146	log	-	Invalid obj id {0}			
+2005a0b152	ffxiv_visland/Workshop/WorkshopSolverFavorSheet.cs	161	log	-	Bad schedule: {0}h			
+f70c2b8f0f	ffxiv_visland/Workshop/WorkshopSolverFavorSheet.cs	169	log	-	I fucked up: expected plan {0}, have {1} - for {2}			
+26b4b991d7	ffxiv_visland/Workshop/WorkshopSolverFavorSheet.cs	169	preserve	-	, 			
+2b1e74459e	ffxiv_visland/Workshop/WorkshopUtils.cs	16	log	-	CycleTime row 2 is unavailable			
+a6dfc744db	ffxiv_visland/Workshop/WorkshopUtils.cs	36	log	-	Clearing current cycle schedule			
+37ac416174	ffxiv_visland/Workshop/WorkshopUtils.cs	42	log	-	Adding schedule: {0} @ {1}/{2}/{3}			
+84ff46445b	ffxiv_visland/Workshop/WorkshopUtils.cs	49	log	-	Resetting current cycle			
+a5f30f4fb0	ffxiv_visland/Workshop/WorkshopUtils.cs	57	log	-	Setting cycle: {0}			
+7d7b8b6b9f	ffxiv_visland/Workshop/WorkshopUtils.cs	63	log	-	Setting rest: {0:X}			
+b09294bc45	ffxiv_visland/Workshop/WorkshopUtils.cs	71	log	-	Fetching demand & favors			
+cb0e040540	ffxiv_visland/Workshop/WorkshopWindow.cs	15	translate	P0	Workshop automation	Workshop=開拓工坊#Addon:15542:0	開拓工坊自動化	
+7e61bd80b8	ffxiv_visland/Workshop/WorkshopWindow.cs	15	preserve	-	MJICraftSchedule			
+229c6a2eec	ffxiv_visland/Workshop/WorkshopWindow.cs	31	internal-id	-	Tabs			
+a274cbce57	ffxiv_visland/Workshop/WorkshopWindow.cs	34	translate	P1	OC import		OC 匯入	OC = Overseas Casuals
+4897daa614	ffxiv_visland/Workshop/WorkshopWindow.cs	37	translate	P1	Manual schedule	Schedule=制定生產計畫#Addon:15131:0	手動制定生產計畫	schedule = agenda 生產計畫 (Addon:15104 Isleworks Agenda, Addon:15131 Schedule)
+39c825b417	ffxiv_visland/Workshop/WorkshopWindow.cs	40	translate	P1	Settings		設定	
+da3fe640aa	ffxiv_visland/Workshop/WorkshopWindow.cs	43	translate	P1	Debug		偵錯	
+1337ecbc90	ffxiv_visland/Workshop/WorkshopWindow.cs	63	translate	P1	Automatically select next cycle on open	Cycle=生產日#Addon:15156:0	開啟時自動選擇下一個生產日	
+83b6444c5a	ffxiv_visland/Workshop/WorkshopWindow.cs	65	translate	P1	Automatically import base recs on open		開啟時自動匯入基礎推薦	
+3e9dea5a9a	ffxiv_visland/Workshop/WorkshopWindow.cs	67	translate	P1	Use experimental favor solver	Felicitous Favors=貓耳小員的請求#Addon:15569:0	使用實驗性的貓耳小員的請求求解器	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
+8ac134ea4b	ffxiv_visland/visland.json	4	hardcoded	P0	Automate island sanctuary activities	Island Sanctuary=開拓無人島#Addon:15101:0	自動化開拓無人島活動	
+5856b7d306	ffxiv_visland/visland.json	5	hardcoded	P0	Automate gathering, workshop assignments, etc.	Gathering=採集#AchievementCategory:56:0;Workshop=開拓工坊#Addon:15542:0	自動化採集、開拓工坊指派等。	

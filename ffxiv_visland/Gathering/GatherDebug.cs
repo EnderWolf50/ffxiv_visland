@@ -23,48 +23,48 @@ public unsafe class GatherDebug(GatherRouteExec exec)
 
         if (exec.RouteDB.AutoRetainerIntegration)
         {
-            Utils.DrawSection("AutoRetainer Integration", ImGuiColors.ParsedGold);
-            Utils.DrawSection($"Conditions to Begin", ImGuiColors.ParsedGold, drawSeparator: false);
-            ImGuiEx.Text($"One of:");
+            Utils.DrawSection(Loc.T("AutoRetainer Integration"), ImGuiColors.ParsedGold);
+            Utils.DrawSection(Loc.T($"Conditions to Begin"), ImGuiColors.ParsedGold, drawSeparator: false);
+            ImGuiEx.Text(Loc.T($"One of:"));
             ImGui.Bullet();
             ImGui.SameLine();
-            ImGuiEx.Text($"Subs Ready: {Service.Retainers.HasSubsReady}");
+            ImGuiEx.Text(Loc.F("Subs Ready: {0}", Service.Retainers.HasSubsReady));
             ImGui.Bullet();
             ImGui.SameLine();
-            ImGuiEx.Text($"Retainers Ready: {Service.Retainers.HasRetainersReady}");
-            ImGuiEx.Text($"Preferred Character == Current Character: {Service.Retainers.GetPreferredCharacter() == PlayerEx.CID}");
-            Utils.DrawSection($"Conditions to End", ImGuiColors.ParsedGold, drawSeparator: false);
-            ImGuiEx.Text($"Route paused: {exec.Paused}");
-            ImGuiEx.Text($"Retainers finished: {Service.Retainers.Finished}");
-            ImGuiEx.Text($"All of the below:");
+            ImGuiEx.Text(Loc.F("Retainers Ready: {0}", Service.Retainers.HasRetainersReady));
+            ImGuiEx.Text(Loc.F("Preferred Character == Current Character: {0}", Service.Retainers.GetPreferredCharacter() == PlayerEx.CID));
+            Utils.DrawSection(Loc.T($"Conditions to End"), ImGuiColors.ParsedGold, drawSeparator: false);
+            ImGuiEx.Text(Loc.F("Route paused: {0}", exec.Paused));
+            ImGuiEx.Text(Loc.F("Retainers finished: {0}", Service.Retainers.Finished));
+            ImGuiEx.Text(Loc.T($"All of the below:"));
             ImGui.Bullet();
             ImGui.SameLine();
-            ImGuiEx.Text($"MultiMode Enabled: {Service.Retainers.IPC.GetMultiEnabled()}");
+            ImGuiEx.Text(Loc.F("MultiMode Enabled: {0}", Service.Retainers.IPC.GetMultiEnabled()));
             ImGui.Bullet();
             ImGui.SameLine();
-            ImGuiEx.Text($"Not Busy: {!Service.Retainers.IPC.IsBusy()}");
+            ImGuiEx.Text(Loc.F("Not Busy: {0}", !Service.Retainers.IPC.IsBusy()));
             ImGui.Bullet();
             ImGui.SameLine();
-            ImGuiEx.Text($"Current Character == Starting Character: {PlayerEx.CID == Service.Retainers.StartingCharacter}");
+            ImGuiEx.Text(Loc.F("Current Character == Starting Character: {0}", PlayerEx.CID == Service.Retainers.StartingCharacter));
             ImGui.Bullet();
             ImGui.SameLine();
-            ImGuiEx.Text($"No Retainers Ready: {!Service.Retainers.HasRetainersReady}");
+            ImGuiEx.Text(Loc.F("No Retainers Ready: {0}", !Service.Retainers.HasRetainersReady));
             ImGui.Bullet();
             ImGui.SameLine();
-            ImGuiEx.Text($"No Subs Ready: {!Service.Retainers.HasSubsReady}");
-            ImGuiEx.Text($"Preferred Character == Current Character: {Service.Retainers.GetPreferredCharacter() == PlayerEx.CID}");
+            ImGuiEx.Text(Loc.F("No Subs Ready: {0}", !Service.Retainers.HasSubsReady));
+            ImGuiEx.Text(Loc.F("Preferred Character == Current Character: {0}", Service.Retainers.GetPreferredCharacter() == PlayerEx.CID));
         }
 
         if (Svc.Targets.Target != null)
         {
-            Utils.DrawSection("Target", ImGuiColors.ParsedGold);
+            Utils.DrawSection(Loc.T("Target"), ImGuiColors.ParsedGold);
             var t = Svc.Targets.Target;
             ImGuiEx.Text($"IsNode: {GenericHelpers.GetRow<GatheringPoint>(t.DataId)}");
             ImGuiEx.Text($"GatheringType: {GenericHelpers.GetRow<GatheringPoint>(t.DataId)!.Value.GatheringPointBase.Value.GatheringType.RowId}");
         }
         if (exec.CurrentRoute != null && exec.CurrentRoute.TargetGatherItem != default)
         {
-            Utils.DrawSection("Target Item", ImGuiColors.ParsedGold);
+            Utils.DrawSection(Loc.T("Target Item"), ImGuiColors.ParsedGold);
             var item = GenericHelpers.GetRow<Item>((uint)exec.CurrentRoute.TargetGatherItem)!.Value;
             var wp = exec.CurrentRoute.Waypoints[exec.CurrentWaypoint];
             ImGuiEx.Text($"[{exec.CurrentRoute.TargetGatherItem}] {item.Name}");
@@ -72,8 +72,8 @@ public unsafe class GatherDebug(GatherRouteExec exec)
         }
         if (exec.GatheringAM != null)
         {
-            Utils.DrawSection("Gathering Addon", ImGuiColors.ParsedGold);
-            ImGuiEx.Text($"Integrity: {exec.GatheringAM.CurrentIntegrity}/{exec.GatheringAM.TotalIntegrity}");
+            Utils.DrawSection(Loc.T("Gathering Addon"), ImGuiColors.ParsedGold);
+            ImGuiEx.Text(Loc.F("Integrity: {0}/{1}", exec.GatheringAM.CurrentIntegrity, exec.GatheringAM.TotalIntegrity));
             foreach (var item in exec.GatheringAM.GatheredItems.Where(x => x.IsEnabled))
             {
                 ImGuiEx.TextV($@"[{item.ItemID}] Lv{item.ItemLevel} {item.GatherChance}% {item.ItemName} {(item.IsCollectable ? SeIconChar.Collectible : string.Empty)}");
@@ -84,16 +84,16 @@ public unsafe class GatherDebug(GatherRouteExec exec)
         }
         if (exec.GatheredItem != null)
         {
-            Utils.DrawSection("Gathered Item", ImGuiColors.ParsedGold);
+            Utils.DrawSection(Loc.T("Gathered Item"), ImGuiColors.ParsedGold);
             ImGuiEx.Text($"[{exec.GatheredItem.ItemID}] {exec.GatheredItem.ItemName} {(exec.GatheredItem.IsCollectable ? SeIconChar.Collectible : string.Empty)}");
         }
         if (exec.GatheringCollectableAM != null)
         {
-            Utils.DrawSection("Gathering Collectable Addon", ImGuiColors.ParsedGold);
-            ImGuiEx.Text($"Item: [{exec.GatheringCollectableAM.ItemID}] {exec.GatheringCollectableAM.ItemName}");
-            ImGuiEx.Text($"Integrity: {exec.GatheringCollectableAM.CurrentIntegrity}/{exec.GatheringCollectableAM.TotalIntegrity}");
-            ImGuiEx.Text($"Collectability: {exec.GatheringCollectableAM.CurrentCollectability}/{exec.GatheringCollectableAM.MaxCollectability}");
-            ImGuiEx.Text($"Scour: {exec.GatheringCollectableAM.ScourPower} Brazen: {exec.GatheringCollectableAM.BrazenPowerMin}/{exec.GatheringCollectableAM.BrazenPowerMax} Meticulous: {exec.GatheringCollectableAM.MeticulousPower}");
+            Utils.DrawSection(Loc.T("Gathering Collectable Addon"), ImGuiColors.ParsedGold);
+            ImGuiEx.Text(Loc.F("Item: [{0}] {1}", exec.GatheringCollectableAM.ItemID, exec.GatheringCollectableAM.ItemName));
+            ImGuiEx.Text(Loc.F("Integrity: {0}/{1}", exec.GatheringCollectableAM.CurrentIntegrity, exec.GatheringCollectableAM.TotalIntegrity));
+            ImGuiEx.Text(Loc.F("Collectability: {0}/{1}", exec.GatheringCollectableAM.CurrentCollectability, exec.GatheringCollectableAM.MaxCollectability));
+            ImGuiEx.Text(Loc.F("Scour: {0} Brazen: {1}/{2} Meticulous: {3}", exec.GatheringCollectableAM.ScourPower, exec.GatheringCollectableAM.BrazenPowerMin, exec.GatheringCollectableAM.BrazenPowerMax, exec.GatheringCollectableAM.MeticulousPower));
         }
     }
 }

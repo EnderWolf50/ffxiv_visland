@@ -12,7 +12,7 @@ unsafe class PastureWindow : UIAttachedWindow
     private PastureConfig _config;
     private PastureDebug _debug = new();
 
-    public PastureWindow() : base("Pasture Automation", "MJIAnimalManagement", new(400, 600))
+    public PastureWindow() : base(Loc.T("Pasture Automation"), "MJIAnimalManagement", new(400, 600))
     {
         _config = Service.Config.Get<PastureConfig>();
     }
@@ -41,10 +41,10 @@ unsafe class PastureWindow : UIAttachedWindow
         using var tabs = ImRaii.TabBar("Tabs");
         if (tabs)
         {
-            using (var tab = ImRaii.TabItem("Main"))
+            using (var tab = ImRaii.TabItem(Loc.T("Main")))
                 if (tab)
                     DrawMain();
-            using (var tab = ImRaii.TabItem("Debug"))
+            using (var tab = ImRaii.TabItem(Loc.T("Debug")))
                 if (tab)
                     _debug.Draw();
         }
@@ -52,7 +52,7 @@ unsafe class PastureWindow : UIAttachedWindow
 
     private void DrawMain()
     {
-        if (UICombo.Enum("Auto Collect", ref _config.Collect))
+        if (UICombo.Enum(Loc.T("Auto Collect"), ref _config.Collect))
             _config.NotifyModified();
         ImGui.Separator();
 
@@ -60,7 +60,7 @@ unsafe class PastureWindow : UIAttachedWindow
         var agent = AgentMJIAnimalManagement.Instance();
         if (mji == null || mji->PastureHandler == null || mji->IslandState.Pasture.EligibleForCare == 0 || agent == null)
         {
-            ImGui.TextUnformatted("Mammets not available!");
+            ImGui.TextUnformatted(Loc.T("Mammets not available!"));
             return;
         }
 
@@ -75,20 +75,20 @@ unsafe class PastureWindow : UIAttachedWindow
             // if there's uncollected stuff - propose to collect everything
             using (ImRaii.Disabled(res == CollectResult.EverythingCapped))
             {
-                if (ImGui.Button("Collect all"))
+                if (ImGui.Button(Loc.T("Collect all")))
                     CollectAll();
                 if (res != CollectResult.CanCollectSafely)
                 {
                     ImGui.SameLine();
                     using (ImRaii.PushColor(ImGuiCol.Text, 0xff0000ff))
-                        ImGuiEx.TextV(res == CollectResult.EverythingCapped ? "Inventory is full!" : "Warning: some resources will overcap!");
+                        ImGuiEx.TextV(res == CollectResult.EverythingCapped ? Loc.T("Inventory is full!") : Loc.T("Warning: some resources will overcap!"));
                 }
             }
         }
         else
         {
             // TODO: think about any other global operations?
-            ImGuiEx.TextV("Nothing to collect!");
+            ImGuiEx.TextV(Loc.T("Nothing to collect!"));
         }
     }
 
