@@ -279,7 +279,7 @@ ad33a98fe5	ffxiv_visland/Gathering/GatherWindow.cs	189	preserve	-	{0}###{1}
 0cac2a5c49	ffxiv_visland/Gathering/GatherWindow.cs	228	preserve	-				
 9cf215fe90	ffxiv_visland/Gathering/GatherWindow.cs	240	internal-id	-	Advanced Options	Advanced=高級#Addon:12387:0		popup ID opened by OpenPopup at line 160
 439a066dd4	ffxiv_visland/Gathering/GatherWindow.cs	243	translate	P1	Global Route Editing Options		全域路線編輯選項	
-4f425f7399	ffxiv_visland/Gathering/GatherWindow.cs	244	translate	P1	Default Waypoint Radius	Radius=範圍#Addon:710:0	預設路徑點範圍	glossary: waypoint=路徑點
+4f425f7399	ffxiv_visland/Gathering/GatherWindow.cs	244	translate	P1	Default Waypoint Radius	Radius=範圍#Addon:710:0;waypoint=路徑點#glossary	預設路徑點範圍	glossary: waypoint=路徑點
 724aa7593f	ffxiv_visland/Gathering/GatherWindow.cs	246	translate	P1	Default Interaction Radius	Radius=範圍#Addon:710:0	預設互動範圍	
 945b60e60e	ffxiv_visland/Gathering/GatherWindow.cs	249	translate	P1	Global Route Operation Options		全域路線運作選項	
 4e736fc334	ffxiv_visland/Gathering/GatherWindow.cs	251	translate	P1	Auto Enable Island Sanctuary Gather Mode	Island Sanctuary=開拓無人島#Addon:15101:0;Gather=收穫模式#MJIHudMode:1:1	自動啟用開拓無人島收穫模式	Gather Mode = MJIHudMode:1 Gather
@@ -310,8 +310,8 @@ bfda32c004	ffxiv_visland/Gathering/GatherWindow.cs	354	translate	P1	Delete Route
 853d69ef32	ffxiv_visland/Gathering/GatherWindow.cs	370	internal-id	-				
 088059a8f5	ffxiv_visland/Gathering/GatherWindow.cs	376	translate	P1	Name: 		名稱：	
 5520ebb934	ffxiv_visland/Gathering/GatherWindow.cs	378	internal-id	-				
-bc4dd5982c	ffxiv_visland/Gathering/GatherWindow.cs	394	translate	P1	Add Waypoint: Current Position	Current Position=目前位置#Addon:15326:0	新增路徑點：目前位置	glossary: waypoint=路徑點
-cffad67d37	ffxiv_visland/Gathering/GatherWindow.cs	406	translate	P1	Add Waypoint: Interact with Target		新增路徑點：與目標互動	glossary: waypoint=路徑點
+bc4dd5982c	ffxiv_visland/Gathering/GatherWindow.cs	394	translate	P1	Add Waypoint: Current Position	Current Position=目前位置#Addon:15326:0;waypoint=路徑點#glossary	新增路徑點：目前位置	glossary: waypoint=路徑點
+cffad67d37	ffxiv_visland/Gathering/GatherWindow.cs	406	translate	P1	Add Waypoint: Interact with Target	waypoint=路徑點#glossary	新增路徑點：與目標互動	glossary: waypoint=路徑點
 b3b941e177	ffxiv_visland/Gathering/GatherWindow.cs	408	translate	P1	Group: 		群組：	
 7677375fdb	ffxiv_visland/Gathering/GatherWindow.cs	410	internal-id	-				
 cb5c5309cb	ffxiv_visland/Gathering/GatherWindow.cs	418	translate	P1	Item Target: 	Item=道具#Addon:355:0	目標道具：	
@@ -333,7 +333,7 @@ b197261352	ffxiv_visland/Gathering/GatherWindow.cs	473	translate	P1	Food set her
 79454a8ef5	ffxiv_visland/Gathering/GatherWindow.cs	475	translate	P1	Mass Editing		批次編輯	
 ec65e30ba3	ffxiv_visland/Gathering/GatherWindow.cs	476	translate	P1	Pathfind		尋路	
 a0747ca532	ffxiv_visland/Gathering/GatherWindow.cs	478	translate	P1	Apply All	Apply All=全部應用#Addon:8273:0	全部應用	
-9f751fae16	ffxiv_visland/Gathering/GatherWindow.cs	484	translate	P1	Zone		區域	
+9f751fae16	ffxiv_visland/Gathering/GatherWindow.cs	484	translate	P1	Zone	zone=區域#glossary	區域	
 09e958fecb	ffxiv_visland/Gathering/GatherWindow.cs	486	translate	P1	Apply All	Apply All=全部應用#Addon:8273:0	全部應用	
 ee703fd2c6	ffxiv_visland/Gathering/GatherWindow.cs	492	translate	P1	Radius	Radius=範圍#Addon:710:0	範圍	
 c2b942b199	ffxiv_visland/Gathering/GatherWindow.cs	494	translate	P1	Apply All	Apply All=全部應用#Addon:8273:0	全部應用	
@@ -341,17 +341,17 @@ c2b942b199	ffxiv_visland/Gathering/GatherWindow.cs	494	translate	P1	Apply All	Ap
 7ff35d139c	ffxiv_visland/Gathering/GatherWindow.cs	502	translate	P1	Apply All	Apply All=全部應用#Addon:8273:0	全部應用	
 75ed5a7bcb	ffxiv_visland/Gathering/GatherWindow.cs	517	translate	P1	Set Position to Current		將位置設為目前位置	
 80bc4acc43	ffxiv_visland/Gathering/GatherWindow.cs	519	translate	P1	Position		位置	
-62da131f65	ffxiv_visland/Gathering/GatherWindow.cs	522	translate	P1	Zone ID	ID=編號#Addon:1897:0	區域編號	
+62da131f65	ffxiv_visland/Gathering/GatherWindow.cs	522	translate	P1	Zone ID	ID=編號#Addon:1897:0;zone=區域#glossary	區域編號	
 788ad0aeae	ffxiv_visland/Gathering/GatherWindow.cs	525	translate	P1	Radius (yalms)	Radius=範圍#Addon:710:0;yalm=星碼#glossary	範圍 (星碼)	
 9417e7ffa2	ffxiv_visland/Gathering/GatherWindow.cs	528	translate	P1	Movement mode	Movement=移動方式#Addon:8313:0	移動方式	
 f23cbbb1aa	ffxiv_visland/Gathering/GatherWindow.cs	534	translate	P1	Pathfind?		尋路？	
 092cc4cbb6	ffxiv_visland/Gathering/GatherWindow.cs	538	translate	P1	This features requires {0} to be installed.		此功能需要安裝 {0}。	
-d0217ddcb8	ffxiv_visland/Gathering/GatherWindow.cs	557	translate	P1	Add/Remove target from waypoint		為路徑點新增/移除目標	glossary: waypoint=路徑點
+d0217ddcb8	ffxiv_visland/Gathering/GatherWindow.cs	557	translate	P1	Add/Remove target from waypoint	waypoint=路徑點#glossary	為路徑點新增/移除目標	glossary: waypoint=路徑點
 b951556a9c	ffxiv_visland/Gathering/GatherWindow.cs	564	translate	P1	Toggle Interactions		切換互動	
 03b30de114	ffxiv_visland/Gathering/GatherWindow.cs	571	translate	P1	Toggle Waits		切換等待	
 e85b7cb1a5	ffxiv_visland/Gathering/GatherWindow.cs	575	translate	P1	Interaction Type		互動類型	
 3ba1da9727	ffxiv_visland/Gathering/GatherWindow.cs	582	translate	P1	Route Name		路線名稱	
-e447fc7c36	ffxiv_visland/Gathering/GatherWindow.cs	588	translate	P1	Node scanning will check the object table for nearby targetable gathering points, failing that will use your gatherer's reveal node ability and navigate to that. It will create a new phantom waypoint with the aforementioned information and navigate to it. Every phantom waypoint will also node scan. These special waypoints do not get saved to the route.		採集點掃描會檢查物件表中附近可選取的採集點，若找不到，則使用採集職業的採集點探查技能並前往該處。它會以上述資訊建立新的幻影路徑點並前往。每個幻影路徑點也會進行採集點掃描。這些特殊路徑點不會儲存到路線中。	glossary: waypoint=路徑點
+e447fc7c36	ffxiv_visland/Gathering/GatherWindow.cs	588	translate	P1	Node scanning will check the object table for nearby targetable gathering points, failing that will use your gatherer's reveal node ability and navigate to that. It will create a new phantom waypoint with the aforementioned information and navigate to it. Every phantom waypoint will also node scan. These special waypoints do not get saved to the route.	waypoint=路徑點#glossary	採集點掃描會檢查物件表中附近可選取的採集點，若找不到，則使用採集職業的採集點探查技能並前往該處。它會以上述資訊建立新的幻影路徑點並前往。每個幻影路徑點也會進行採集點掃描。這些特殊路徑點不會儲存到路線中。	glossary: waypoint=路徑點
 e1799249d6	ffxiv_visland/Gathering/GatherWindow.cs	589	translate	P1	This feature will have trouble with land nodes at the moment.		此功能目前在陸地採集點上會有問題。	
 8fc8058980	ffxiv_visland/Gathering/GatherWindow.cs	596	translate	P1	Eorzean Time Wait	Eorzea Time=艾奧傑亞時間#Addon:1129:0	艾奧傑亞時間等待	
 5df467c492	ffxiv_visland/Gathering/GatherWindow.cs	598	translate	P1	Wait (ms)		等待 (毫秒)	
@@ -365,8 +365,8 @@ b441796958	ffxiv_visland/Gathering/GatherWindow.cs	627	translate	P1	Add Route to
 381d46a88c	ffxiv_visland/Gathering/GatherWindow.cs	645	translate	P1	Execute route once starting from this step	Execute=執行#Addon:103:0	從此步驟開始執行路線一次	
 09946704b8	ffxiv_visland/Gathering/GatherWindow.cs	648	translate	P1	Execute route starting from this step and then loop	Execute=執行#Addon:103:0	從此步驟開始執行路線，然後循環	
 ec22bac4fd	ffxiv_visland/Gathering/GatherWindow.cs	654	translate	P1	Swap to {0}		切換為{0}	
-c1c6e11dd4	ffxiv_visland/Gathering/GatherWindow.cs	654	translate	P1	normal waypoint		一般路徑點	glossary: waypoint=路徑點
-170f590f1b	ffxiv_visland/Gathering/GatherWindow.cs	654	translate	P1	interact waypoint		互動路徑點	glossary: waypoint=路徑點
+c1c6e11dd4	ffxiv_visland/Gathering/GatherWindow.cs	654	translate	P1	normal waypoint	waypoint=路徑點#glossary	一般路徑點	glossary: waypoint=路徑點
+170f590f1b	ffxiv_visland/Gathering/GatherWindow.cs	654	translate	P1	interact waypoint	waypoint=路徑點#glossary	互動路徑點	glossary: waypoint=路徑點
 6920920eb3	ffxiv_visland/Gathering/GatherWindow.cs	663	translate	P1	Insert step above		在上方插入步驟	
 af0a0e228e	ffxiv_visland/Gathering/GatherWindow.cs	696	translate	P1	Insert step below		在下方插入步驟	
 47bd82571e	ffxiv_visland/Gathering/GatherWindow.cs	729	translate	P1	Move up	Move Up=上移#Addon:1778:0	上移	
