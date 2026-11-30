@@ -1,7 +1,7 @@
 id	file	line	state	priority	en	terms	zh	note
-978f1883e1	ffxiv_visland/CollectStrategy.cs	7	translate	P1	Manual		手動	Description attribute; translated at UICombo.EnumString
-69bb0317ed	ffxiv_visland/CollectStrategy.cs	10	translate	P1	Automatic, if not overcapping		自動，不超出上限時	Description attribute; translated at UICombo.EnumString
-7a7678bfe2	ffxiv_visland/CollectStrategy.cs	13	translate	P1	Automatic, allow overcap		自動，允許超出上限	Description attribute; translated at UICombo.EnumString
+978f1883e1	ffxiv_visland/CollectStrategy.cs	7	translate	P1	Manual		手動	wrapped at use: ffxiv_visland/Helpers/UICombo.cs:19 Description attribute; translated at UICombo.EnumString
+69bb0317ed	ffxiv_visland/CollectStrategy.cs	10	translate	P1	Automatic, if not overcapping		自動，不超出上限時	wrapped at use: ffxiv_visland/Helpers/UICombo.cs:19 Description attribute; translated at UICombo.EnumString
+7a7678bfe2	ffxiv_visland/CollectStrategy.cs	13	translate	P1	Automatic, allow overcap		自動，允許超出上限	wrapped at use: ffxiv_visland/Helpers/UICombo.cs:19 Description attribute; translated at UICombo.EnumString
 7d7064cc8d	ffxiv_visland/Export/ExportDebug.cs	15	preserve	-	Agent: {0:X}			debug tree of game struct fields
 b480d8de99	ffxiv_visland/Export/ExportDebug.cs	18	preserve	-	OpHandler: {0:X}, vtable=+{1:X}, obj={2:X}			debug tree of game struct fields
 eb0062f360	ffxiv_visland/Export/ExportDebug.cs	19	preserve	-	Unk2C: {0}			debug tree of game struct fields
@@ -15,7 +15,7 @@ d7c28eafd8	ffxiv_visland/Export/ExportDebug.cs	27	preserve	-	All items ({0})			d
 792e260a77	ffxiv_visland/Export/ExportDebug.cs	31	preserve	-	{0}: {1} '{2}', shop-row={3}, count={4}			debug tree of game struct fields
 f06960ea25	ffxiv_visland/Export/ExportDebug.cs	37	preserve	-	Category {0}: {1} items	Category=種類#Addon:612:0;Category=索引#Addon:5490:0;Category=全部條目#Addon:5495:0;Category=範圍#Addon:6624:0;Category=分類#Addon:9075:0;Category=主分類#Addon:13502:0;Category=類別#Addon:14644:0;Category=海島產品分類#Addon:15167:0		debug tree of game struct fields
 3bbc9c20f1	ffxiv_visland/Export/ExportDebug.cs	41	preserve	-	{0}: {1} '{2}' count={3}			debug tree of game struct fields
-74cd9488c9	ffxiv_visland/Export/ExportWindow.cs	19	translate	P0	Exports Automation	Exports=出口#Addon:15263:0	出口自動化	
+74cd9488c9	ffxiv_visland/Export/ExportWindow.cs	19	translate	P0	Exports Automation	Exports=出口#Addon:15263:0;automation=自動化#glossary	出口自動化	
 a587ca59dd	ffxiv_visland/Export/ExportWindow.cs	19	preserve	-	MJIDisposeShop			
 c51114c87d	ffxiv_visland/Export/ExportWindow.cs	41	internal-id	-	Tabs			
 bdb47626b5	ffxiv_visland/Export/ExportWindow.cs	44	translate	P1	Main		主要	
@@ -52,7 +52,7 @@ af3d7a6c2f	ffxiv_visland/Farm/FarmDebug.cs	55	preserve	-	Yield: {0} '{1}' avail=
 209bd3d9a0	ffxiv_visland/Farm/FarmDebug.cs	56	preserve	-	State: water={0}, growth={1}, care={2}, halt={3}, was-cared={4}, flag8={5}			debug tree of game struct fields
 116473a9cd	ffxiv_visland/Farm/FarmDebug.cs	60	preserve	-	Seeds			debug tree of game struct fields
 69cca353f7	ffxiv_visland/Farm/FarmDebug.cs	64	preserve	-	{0} '{1}', count={2}, u={3}			debug tree of game struct fields
-9e4dc72fd5	ffxiv_visland/Farm/FarmWindow.cs	16	translate	P0	Farm Automation	Cropland=耕地#MJIText:62:0	耕地自動化	farm = cropland
+9e4dc72fd5	ffxiv_visland/Farm/FarmWindow.cs	16	translate	P0	Farm Automation	Cropland=耕地#MJIText:62:0;automation=自動化#glossary	耕地自動化	farm = cropland
 e2cadb680d	ffxiv_visland/Farm/FarmWindow.cs	16	preserve	-	MJIFarmManagement			
 123480c3bf	ffxiv_visland/Farm/FarmWindow.cs	35	internal-id	-	Tabs			
 29e7c23c37	ffxiv_visland/Farm/FarmWindow.cs	38	translate	P1	Main		主要	
@@ -63,7 +63,7 @@ e2cadb680d	ffxiv_visland/Farm/FarmWindow.cs	16	preserve	-	MJIFarmManagement
 0b1de29ef5	ffxiv_visland/Farm/FarmWindow.cs	80	translate	P1	Inventory is full!	Inventory=背包#Addon:12209:0	背包已滿！	
 f54df78269	ffxiv_visland/Farm/FarmWindow.cs	80	translate	P1	Warning: some resources will overcap!		警告：部分素材將超出持有上限！	
 250dc55e2c	ffxiv_visland/Farm/FarmWindow.cs	96	translate	P1	Dismiss all	!Dismiss=收回#Addon:644:0;!Dismiss=かえす#Addon:8350:0;!Dismiss=不採用#Addon:10661:0;Dismiss Gardener=結束託管種植#Addon:15338:0	全部結束託管種植	!Dismiss: generic sense; farm dismiss = Dismiss Gardener
-521609491b	ffxiv_visland/Farm/FarmWindow.cs	100	translate	P1	Entrust all	Entrust to Gardener=開始託管種植#Addon:15337:0	全部開始託管種植	
+521609491b	ffxiv_visland/Farm/FarmWindow.cs	100	translate	P1	Entrust all	Entrust to Gardener=開始託管種植#Addon:15337:0;entrust=保管#glossary	全部開始託管種植	
 294d1bb4cb	ffxiv_visland/Farm/FarmWindow.cs	107	internal-id	-	table			
 86d4375673	ffxiv_visland/Farm/FarmWindow.cs	110	translate	P1	Slot	Plot=地壟#Addon:14312:0	地壟	farm slot = plot
 04c7127446	ffxiv_visland/Farm/FarmWindow.cs	111	translate	P1	Operations		操作	
@@ -71,7 +71,7 @@ f54df78269	ffxiv_visland/Farm/FarmWindow.cs	80	translate	P1	Warning: some resour
 278effdfb5	ffxiv_visland/Farm/FarmWindow.cs	133	translate	P1	Collect	Collect=領取#Addon:14337:0	領取	
 d68102071c	ffxiv_visland/Farm/FarmWindow.cs	136	translate	P1	Collect & dismiss	Collect=領取#Addon:14337:0;Dismiss Gardener=結束託管種植#Addon:15338:0	領取並結束託管種植	
 3bca67d426	ffxiv_visland/Farm/FarmWindow.cs	142	translate	P1	Dismiss	!Dismiss=收回#Addon:644:0;!Dismiss=かえす#Addon:8350:0;!Dismiss=不採用#Addon:10661:0;Dismiss Gardener=結束託管種植#Addon:15338:0	結束託管種植	!Dismiss: generic sense; farm dismiss = Dismiss Gardener
-e97b4ee4af	ffxiv_visland/Farm/FarmWindow.cs	149	translate	P1	Entrust	Entrust to Gardener=開始託管種植#Addon:15337:0	開始託管種植	
+e97b4ee4af	ffxiv_visland/Farm/FarmWindow.cs	149	translate	P1	Entrust	Entrust to Gardener=開始託管種植#Addon:15337:0;entrust=保管#glossary	開始託管種植	
 828269b2ba	ffxiv_visland/Farm/FarmWindow.cs	196	log	-	Collecting slot {0}, dismiss={1}			
 4200c9c8b6	ffxiv_visland/Farm/FarmWindow.cs	209	log	-	Collecting everything from farm			
 07269c850c	ffxiv_visland/Farm/FarmWindow.cs	220	log	-	Dismissing slot {0}			
@@ -247,7 +247,7 @@ f66d39beaf	ffxiv_visland/Gathering/GatherRouteExec.cs	512	log	-	Chat error thres
 3f2f287138	ffxiv_visland/Gathering/GatherWindow.cs	50	translate	P1	Start Route		開始路線	
 2844ac7b42	ffxiv_visland/Gathering/GatherWindow.cs	50	translate	P1	Resume Route	Resume=繼續#Addon:13355:0	繼續路線	
 a96d9b7c9d	ffxiv_visland/Gathering/GatherWindow.cs	50	translate	P1	Pause Route		暫停路線	
-10ad158b73	ffxiv_visland/Gathering/GatherWindow.cs	52	translate	P0	Gathering Automation	Gathering=採集#AchievementCategory:56:0	採集自動化	
+10ad158b73	ffxiv_visland/Gathering/GatherWindow.cs	52	translate	P0	Gathering Automation	Gathering=採集#AchievementCategory:56:0;automation=自動化#glossary	採集自動化	
 2acec7183d	ffxiv_visland/Gathering/GatherWindow.cs	78	internal-id	-	Tabs			
 7b9dda4f0a	ffxiv_visland/Gathering/GatherWindow.cs	81	translate	P1	Routes		路線	
 b9f8fc2180	ffxiv_visland/Gathering/GatherWindow.cs	100	translate	P1	Log		記錄	
@@ -285,7 +285,7 @@ ad33a98fe5	ffxiv_visland/Gathering/GatherWindow.cs	189	preserve	-	{0}###{1}
 4e736fc334	ffxiv_visland/Gathering/GatherWindow.cs	251	translate	P1	Auto Enable Island Sanctuary Gather Mode	Island Sanctuary=開拓無人島#Addon:15101:0;Gather=收穫模式#MJIHudMode:1:1	自動啟用開拓無人島收穫模式	Gather Mode = MJIHudMode:1 Gather
 9471ffd82d	ffxiv_visland/Gathering/GatherWindow.cs	253	translate	P1	"Enables ""Gather Mode"" when on your Island Sanctuary automatically when commencing a route."	Island Sanctuary=開拓無人島#Addon:15101:0;Gather=收穫模式#MJIHudMode:1:1	在開拓無人島開始執行路線時，自動啟用「收穫模式」。	Gather Mode = MJIHudMode:1 Gather
 b319a383ff	ffxiv_visland/Gathering/GatherWindow.cs	257	translate	P1	Stop Route on Error		發生錯誤時停止路線	
-c9045113b4	ffxiv_visland/Gathering/GatherWindow.cs	260	translate	P1	Stops executing a route when you encounter a node you can't gather from due to full inventory.	!encounter=戰鬥#glossary;Inventory=背包#Addon:12209:0	遇到因背包已滿而無法採集的採集點時，停止執行路線。	!encounter: means come across, not a fight
+c9045113b4	ffxiv_visland/Gathering/GatherWindow.cs	260	translate	P1	Stops executing a route when you encounter a node you can't gather from due to full inventory.	!encounter=戰鬥#glossary;Inventory=背包#Addon:12209:0;node=採集點#glossary	遇到因背包已滿而無法採集的採集點時，停止執行路線。	!encounter: means come across, not a fight
 c0ad1db09e	ffxiv_visland/Gathering/GatherWindow.cs	262	translate	P1	Teleport between zones	Teleport=傳送#Addon:186:0	在區域之間傳送	
 3de96525fd	ffxiv_visland/Gathering/GatherWindow.cs	267	translate	P1	Auto Gather		自動採集	
 09fcf2a597	ffxiv_visland/Gathering/GatherWindow.cs	269	translate	P1	"Applies to non-island routes only. Will auto gather the item in the ""Item Target"" field and use the best actions available."	Item=道具#Addon:355:0	僅適用於非無人島路線。會自動採集「目標道具」欄位中的道具，並使用可用的最佳技能。	
@@ -351,7 +351,7 @@ b951556a9c	ffxiv_visland/Gathering/GatherWindow.cs	564	translate	P1	Toggle Inter
 03b30de114	ffxiv_visland/Gathering/GatherWindow.cs	571	translate	P1	Toggle Waits		切換等待	
 e85b7cb1a5	ffxiv_visland/Gathering/GatherWindow.cs	575	translate	P1	Interaction Type		互動類型	
 3ba1da9727	ffxiv_visland/Gathering/GatherWindow.cs	582	translate	P1	Route Name		路線名稱	
-e447fc7c36	ffxiv_visland/Gathering/GatherWindow.cs	588	translate	P1	Node scanning will check the object table for nearby targetable gathering points, failing that will use your gatherer's reveal node ability and navigate to that. It will create a new phantom waypoint with the aforementioned information and navigate to it. Every phantom waypoint will also node scan. These special waypoints do not get saved to the route.	waypoint=路徑點#glossary	採集點掃描會檢查物件表中附近可選取的採集點，若找不到，則使用採集職業的採集點探查技能並前往該處。它會以上述資訊建立新的幻影路徑點並前往。每個幻影路徑點也會進行採集點掃描。這些特殊路徑點不會儲存到路線中。	glossary: waypoint=路徑點
+e447fc7c36	ffxiv_visland/Gathering/GatherWindow.cs	588	translate	P1	Node scanning will check the object table for nearby targetable gathering points, failing that will use your gatherer's reveal node ability and navigate to that. It will create a new phantom waypoint with the aforementioned information and navigate to it. Every phantom waypoint will also node scan. These special waypoints do not get saved to the route.	waypoint=路徑點#glossary;node=採集點#glossary	採集點掃描會檢查物件表中附近可選取的採集點，若找不到，則使用採集職業的採集點探查技能並前往該處。它會以上述資訊建立新的幻影路徑點並前往。每個幻影路徑點也會進行採集點掃描。這些特殊路徑點不會儲存到路線中。	glossary: waypoint=路徑點
 e1799249d6	ffxiv_visland/Gathering/GatherWindow.cs	589	translate	P1	This feature will have trouble with land nodes at the moment.		此功能目前在陸地採集點上會有問題。	
 8fc8058980	ffxiv_visland/Gathering/GatherWindow.cs	596	translate	P1	Eorzean Time Wait	Eorzea Time=艾奧傑亞時間#Addon:1129:0	艾奧傑亞時間等待	
 5df467c492	ffxiv_visland/Gathering/GatherWindow.cs	598	translate	P1	Wait (ms)		等待 (毫秒)	
@@ -389,10 +389,10 @@ ff4fa9527d	ffxiv_visland/Gathering/OverrideMovement.cs	67	preserve	-	E8 ?? ?? ??
 b3d8ede4ab	ffxiv_visland/Gathering/OverrideMovement.cs	131	log	-	Legacy mode is now {0}			
 2e32ed07f3	ffxiv_visland/Gathering/OverrideMovement.cs	131	log	-	enabled			
 db61e49291	ffxiv_visland/Gathering/OverrideMovement.cs	131	log	-	disabled			
-978367295b	ffxiv_visland/Granary/GranaryConfig.cs	10	translate	P1	Manual		手動	Description attribute; translated at UICombo.EnumString
-c4ea3ea61f	ffxiv_visland/Granary/GranaryConfig.cs	13	translate	P1	Max out, keep same destination	Max=最大#Addon:14347:0	延長至最大，保持相同目的地	Description attribute; translated at UICombo.EnumString
-aed3bddb60	ffxiv_visland/Granary/GranaryConfig.cs	16	translate	P1	Max out and select expedition bringing rare resources with two lowest counts	Rare Resources=稀少開拓素材#Addon:14335:0;Max=最大#Addon:14347:0;Expedition Area=探索目的地#Addon:14333:0	延長至最大，並選擇帶回持有數量最少的兩種稀少開拓素材的探索目的地	Description attribute; translated at UICombo.EnumString
-062d842984	ffxiv_visland/Granary/GranaryConfig.cs	19	translate	P1	Max out and select expedition bringing rare resource with lowest count in both granaries	Granaries=囤貨倉庫#Addon:14268:0;Max=最大#Addon:14347:0;Expedition Area=探索目的地#Addon:14333:0	延長至最大，並選擇帶回兩座囤貨倉庫中持有數量最少的稀少開拓素材的探索目的地	Description attribute; translated at UICombo.EnumString
+978367295b	ffxiv_visland/Granary/GranaryConfig.cs	10	translate	P1	Manual		手動	wrapped at use: ffxiv_visland/Helpers/UICombo.cs:19 Description attribute; translated at UICombo.EnumString
+c4ea3ea61f	ffxiv_visland/Granary/GranaryConfig.cs	13	translate	P1	Max out, keep same destination	Max=最大#Addon:14347:0	延長至最大，保持相同目的地	wrapped at use: ffxiv_visland/Helpers/UICombo.cs:19 Description attribute; translated at UICombo.EnumString
+aed3bddb60	ffxiv_visland/Granary/GranaryConfig.cs	16	translate	P1	Max out and select expedition bringing rare resources with two lowest counts	Rare Resources=稀少開拓素材#Addon:14335:0;Max=最大#Addon:14347:0;Expedition Area=探索目的地#Addon:14333:0	延長至最大，並選擇帶回持有數量最少的兩種稀少開拓素材的探索目的地	wrapped at use: ffxiv_visland/Helpers/UICombo.cs:19 Description attribute; translated at UICombo.EnumString
+062d842984	ffxiv_visland/Granary/GranaryConfig.cs	19	translate	P1	Max out and select expedition bringing rare resource with lowest count in both granaries	Granaries=囤貨倉庫#Addon:14268:0;Max=最大#Addon:14347:0;Expedition Area=探索目的地#Addon:14333:0	延長至最大，並選擇帶回兩座囤貨倉庫中持有數量最少的稀少開拓素材的探索目的地	wrapped at use: ffxiv_visland/Helpers/UICombo.cs:19 Description attribute; translated at UICombo.EnumString
 53383216a6	ffxiv_visland/Granary/GranaryDebug.cs	16	preserve	-	Granaries state: {0:X}	Granaries=囤貨倉庫#Addon:14268:0		debug tree of game struct fields
 cf90d95061	ffxiv_visland/Granary/GranaryDebug.cs	26	preserve	-	Agent: {0:X}			debug tree of game struct fields
 49ed701863	ffxiv_visland/Granary/GranaryDebug.cs	30	preserve	-	Granaries state: {0:X}	Granaries=囤貨倉庫#Addon:14268:0		debug tree of game struct fields
@@ -424,7 +424,7 @@ ca97237dba	ffxiv_visland/Granary/GranaryDebug.cs	94	preserve	-	G{0}: {1}, finish
 aec5d8d548	ffxiv_visland/Granary/GranaryUtils.cs	39	log	-	Selecting expedition {0} for {1} days at granary {2}			
 1d1bdd5d54	ffxiv_visland/Granary/GranaryUtils.cs	44	log	-	=> nothing to do, this is already active			
 b8cd0b1906	ffxiv_visland/Granary/GranaryUtils.cs	48	log	-	=> not enough cowries			
-644b2b9a60	ffxiv_visland/Granary/GranaryWindow.cs	15	translate	P0	Granary Automation	Granaries=囤貨倉庫#Addon:14268:0	囤貨倉庫自動化	
+644b2b9a60	ffxiv_visland/Granary/GranaryWindow.cs	15	translate	P0	Granary Automation	Granaries=囤貨倉庫#Addon:14268:0;automation=自動化#glossary	囤貨倉庫自動化	
 ccb5454507	ffxiv_visland/Granary/GranaryWindow.cs	15	preserve	-	MJIGatheringHouse			
 29b9eb1bbd	ffxiv_visland/Granary/GranaryWindow.cs	30	internal-id	-	Tabs			
 5abf4c16f4	ffxiv_visland/Granary/GranaryWindow.cs	33	translate	P1	Main		主要	
@@ -598,7 +598,7 @@ aacfa6e67a	ffxiv_visland/Pasture/PastureDebug.cs	102	preserve	-	{0} '{1}' cat={2
 53d68e8708	ffxiv_visland/Pasture/PastureDebug.cs	104	preserve	-	u={0}			
 7cd9065c45	ffxiv_visland/Pasture/PastureDebug.cs	108	preserve	-	Available food: {0} items			debug tree of game struct fields
 eb21286006	ffxiv_visland/Pasture/PastureDebug.cs	112	preserve	-	{0} '{1}' cat={2} #{3}			debug tree of game struct fields
-8300d1dcdf	ffxiv_visland/Pasture/PastureWindow.cs	15	translate	P0	Pasture Automation	Pasture=牧場#MJIText:63:0	牧場自動化	
+8300d1dcdf	ffxiv_visland/Pasture/PastureWindow.cs	15	translate	P0	Pasture Automation	Pasture=牧場#MJIText:63:0;automation=自動化#glossary	牧場自動化	
 7442bac31c	ffxiv_visland/Pasture/PastureWindow.cs	15	preserve	-	MJIAnimalManagement			
 bec6691c91	ffxiv_visland/Pasture/PastureWindow.cs	41	internal-id	-	Tabs			
 0dc64f1718	ffxiv_visland/Pasture/PastureWindow.cs	44	translate	P1	Main		主要	
@@ -960,7 +960,7 @@ a6dfc744db	ffxiv_visland/Workshop/WorkshopUtils.cs	36	log	-	Clearing current cyc
 a5f30f4fb0	ffxiv_visland/Workshop/WorkshopUtils.cs	57	log	-	Setting cycle: {0}			
 7d7b8b6b9f	ffxiv_visland/Workshop/WorkshopUtils.cs	63	log	-	Setting rest: {0:X}			
 b09294bc45	ffxiv_visland/Workshop/WorkshopUtils.cs	71	log	-	Fetching demand & favors			
-cb0e040540	ffxiv_visland/Workshop/WorkshopWindow.cs	15	translate	P0	Workshop automation	Workshop=開拓工坊#Addon:15542:0	開拓工坊自動化	
+cb0e040540	ffxiv_visland/Workshop/WorkshopWindow.cs	15	translate	P0	Workshop automation	Workshop=開拓工坊#Addon:15542:0;automation=自動化#glossary	開拓工坊自動化	
 7e61bd80b8	ffxiv_visland/Workshop/WorkshopWindow.cs	15	preserve	-	MJICraftSchedule			
 229c6a2eec	ffxiv_visland/Workshop/WorkshopWindow.cs	31	internal-id	-	Tabs			
 a274cbce57	ffxiv_visland/Workshop/WorkshopWindow.cs	34	translate	P1	OC import		OC 匯入	OC = Overseas Casuals
@@ -969,6 +969,6 @@ a274cbce57	ffxiv_visland/Workshop/WorkshopWindow.cs	34	translate	P1	OC import		O
 da3fe640aa	ffxiv_visland/Workshop/WorkshopWindow.cs	43	translate	P1	Debug		偵錯	
 1337ecbc90	ffxiv_visland/Workshop/WorkshopWindow.cs	63	translate	P1	Automatically select next cycle on open	Cycle=生產日#Addon:15156:0	開啟時自動選擇下一個生產日	
 83b6444c5a	ffxiv_visland/Workshop/WorkshopWindow.cs	65	translate	P1	Automatically import base recs on open		開啟時自動匯入基礎推薦	
-3e9dea5a9a	ffxiv_visland/Workshop/WorkshopWindow.cs	67	translate	P1	Use experimental favor solver	Felicitous Favors=貓耳小員的請求#Addon:15569:0	使用實驗性的貓耳小員的請求求解器	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
+3e9dea5a9a	ffxiv_visland/Workshop/WorkshopWindow.cs	67	translate	P1	Use experimental favor solver	Felicitous Favors=貓耳小員的請求#Addon:15569:0;solver=求解器#glossary	使用實驗性的貓耳小員的請求求解器	favors = Felicitous Favors 貓耳小員的請求 (Addon:15569:0)
 8ac134ea4b	ffxiv_visland/visland.json	4	hardcoded	P0	Automate island sanctuary activities	Island Sanctuary=開拓無人島#Addon:15101:0	自動化開拓無人島活動	
 5856b7d306	ffxiv_visland/visland.json	5	hardcoded	P0	Automate gathering, workshop assignments, etc.	Gathering=採集#AchievementCategory:56:0;Workshop=開拓工坊#Addon:15542:0	自動化採集、開拓工坊指派等。	
