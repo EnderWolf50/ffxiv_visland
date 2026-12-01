@@ -186,7 +186,7 @@ public class GatherWindow : Window, IDisposable
                 var groups = GetGroups(RouteDB, true);
                 foreach (var group in groups)
                 {
-                    foreach (var _ in _tree.Node($"{group}###{groups.IndexOf(group)}", contextMenu: () => ContextMenuGroup(group)))
+                    foreach (var _ in _tree.Node($"{(group == "Ungrouped" ? Loc.T("Ungrouped") : group)}###{groups.IndexOf(group)}", contextMenu: () => ContextMenuGroup(group)))
                     {
                         var routeSource = FilteredRoutes.Count > 0 ? FilteredRoutes : RouteDB.Routes;
                         for (var i = 0; i < routeSource.Count; i++)

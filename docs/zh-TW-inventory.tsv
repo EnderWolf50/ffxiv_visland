@@ -215,8 +215,8 @@ b989df5caa	ffxiv_visland/Gathering/GatherRouteDB.cs	306	preserve	-	QuestID
 ff70fe6ffb	ffxiv_visland/Gathering/GatherRouteDB.cs	308	preserve	-	ChatCommand			
 72f26db5b4	ffxiv_visland/Gathering/GatherRouteDB.cs	308	preserve	-				
 46611ed4e3	ffxiv_visland/Gathering/GatherRouteDB.cs	314	log	-	Failed to load waypoints from JSON.			
-cc7d2cd77b	ffxiv_visland/Gathering/GatherRouteDB.cs	322	preserve	-	Ungrouped			JSON key of the route or config file
-ec5d0bf255	ffxiv_visland/Gathering/GatherRouteDB.cs	327	preserve	-	Ungrouped			JSON key of the route or config file
+cc7d2cd77b	ffxiv_visland/Gathering/GatherRouteDB.cs	322	preserve	-	Ungrouped			stored group name; the sidebar draws Loc.T("Ungrouped") for it: ffxiv_visland/Gathering/GatherWindow.cs:189
+ec5d0bf255	ffxiv_visland/Gathering/GatherRouteDB.cs	327	preserve	-	Ungrouped			stored group name; the sidebar draws Loc.T("Ungrouped") for it: ffxiv_visland/Gathering/GatherWindow.cs:189
 91157cad2a	ffxiv_visland/Gathering/GatherRouteDB.cs	332	parser	-	Ungrouped			
 1d8cb74a14	ffxiv_visland/Gathering/GatherRouteDB.cs	351	translate	P0	[{0}] Imported route uses pathfinding, but vnavmesh is not installed. It's located on the same repo as {1} ({2}).		[{0}] 匯入的路線使用尋路，但未安裝 vnavmesh。它與 {1} 位於同一個儲存庫 ({2})。	
 b97478c506	ffxiv_visland/Gathering/GatherRouteDB.cs	359	translate	P0	Failed to import route: {0}		匯入路線失敗：{0}	
@@ -270,6 +270,8 @@ ba3774ec68	ffxiv_visland/Gathering/GatherWindow.cs	166	translate	P1	Search: 		�
 ea6bdb2a03	ffxiv_visland/Gathering/GatherWindow.cs	169	internal-id	-				
 d7851b6186	ffxiv_visland/Gathering/GatherWindow.cs	184	internal-id	-	routes			
 ad33a98fe5	ffxiv_visland/Gathering/GatherWindow.cs	189	preserve	-	{0}###{1}			
+d2f745d076	ffxiv_visland/Gathering/GatherWindow.cs	189	parser	-	Ungrouped			
+10fde5c067	ffxiv_visland/Gathering/GatherWindow.cs	189	translate	P1	Ungrouped		未分組	
 8069422de0	ffxiv_visland/Gathering/GatherWindow.cs	195	preserve	-	None			group comparison key
 5d9160377e	ffxiv_visland/Gathering/GatherWindow.cs	198	translate	P1	{0} ({1} steps)		{0} ({1} 個步驟)	
 61956fa33a	ffxiv_visland/Gathering/GatherWindow.cs	216	translate	P1	Enable Rapid Import		啟用快速匯入	
