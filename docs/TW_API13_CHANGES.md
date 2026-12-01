@@ -19,6 +19,7 @@ Committed in `5fec1cc`.
 - `ffxiv_visland/visland.json`: `DalamudApiLevel` 11 to 13, matching `Dalamud.NET.Sdk/13.0.0`. Why it was needed for the packaged manifest: Not recorded.
 - `ffxiv_visland/packages.lock.json`: `DalamudPackager` 12.0.0 to 13.0.0 (requested and resolved, with its content hash). Why: Not recorded.
 - Traditional Chinese (Taiwan) interface localization: added `ffxiv_visland/Loc.cs` and embedded `ffxiv_visland/Localization/zh-TW.json` (209 catalog entries) in `ffxiv_visland/visland.csproj`; `Loc.Init` and `Loc.Dispose` in `ffxiv_visland/Plugin.cs`. Window titles, tabs, labels, tooltips, help markers, chat messages and the `/visland` help text in `Plugin.cs`, `Export/`, `Farm/`, `Gathering/`, `Granary/`, `Pasture/`, `Workshop/` and `Helpers/Utils.cs` go through `Loc.T`/`Loc.F`, which translate only while Dalamud's `UiLanguage` is `tw`; `Helpers/UICombo.EnumString` passes `[Description]` texts through `Loc.T`. Hard-coded: `Punchline` and `Description` in `ffxiv_visland/visland.json`. The string audit is `docs/zh-TW-inventory.tsv`.
+- `ffxiv_visland/Plugin.cs`: the constructor registers `CheckIPC` with ECommons' `DalamudReflector` after `Service.Init`, not before. ECommons calls it from its first `Framework.Update` after registration, and when that ran before `Service.Init` had injected `Service.Interface`, `NavmeshIPC.Init` threw `NullReferenceException` at its first `GetIpcSubscriber`. Upstream has since rewritten this constructor and no longer has the code.
 
 ## Build and package
 

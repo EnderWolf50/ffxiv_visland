@@ -64,8 +64,8 @@ public sealed class Plugin : IDalamudPlugin
             dir.Create();
 
         ECommonsMain.Init(dalamud, this, ECommons.Module.DalamudReflector);
-        DalamudReflector.RegisterOnInstalledPluginsChangedEvents(CheckIPC);
         Service.Init(dalamud);
+        DalamudReflector.RegisterOnInstalledPluginsChangedEvents(CheckIPC);
         Loc.Init(dalamud);
 
         dalamud.Create<Service>();
