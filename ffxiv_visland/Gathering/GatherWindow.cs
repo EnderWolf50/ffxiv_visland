@@ -124,7 +124,7 @@ public class GatherWindow : Window, IDisposable
         if (Exec.CurrentRoute != null) // Finish() call could've reset it
         {
             ImGui.SameLine();
-            ImGuiEx.Text(Loc.F("{0}: Step #{1} {2}", Exec.CurrentRoute.Name, Exec.CurrentWaypoint + 1, Exec.CurrentRoute.Waypoints[Exec.CurrentWaypoint].Position));
+            ImGuiEx.Text(Loc.F("{0}: Step #{1} {2}", DisplayRouteName(Exec.CurrentRoute.Name), Exec.CurrentWaypoint + 1, Exec.CurrentRoute.Waypoints[Exec.CurrentWaypoint].Position));
 
             if (Exec.Waiting)
             {
@@ -136,6 +136,8 @@ public class GatherWindow : Window, IDisposable
         ImGui.SameLine();
         ImGuiEx.Text(Loc.F("State: {0}", Exec.CurrentState));
     }
+
+    private static string DisplayRouteName(string name) => name == "Unnamed Route" ? Loc.T("Unnamed Route") : name;
 
     private unsafe void DrawSidebar(Vector2 size)
     {
@@ -195,7 +197,7 @@ public class GatherWindow : Window, IDisposable
                             var routeGroup = string.IsNullOrEmpty(route.Group) ? "None" : route.Group;
                             if (routeGroup == group)
                             {
-                                if (ImGui.Selectable(Loc.F("{0} ({1} steps)###{2}", route.Name, route.Waypoints.Count, i), i == selectedRouteIndex))
+                                if (ImGui.Selectable(Loc.F("{0} ({1} steps)###{2}", DisplayRouteName(route.Name), route.Waypoints.Count, i), i == selectedRouteIndex))
                                     selectedRouteIndex = i;
                                 //if (ImRaii.ContextPopup($"{route.Name}{i}"))
                                 //{
