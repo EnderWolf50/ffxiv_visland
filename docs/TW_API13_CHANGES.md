@@ -11,6 +11,8 @@
 
 ## Changes
 
+- Gathering displays the stored `Unnamed Route` name in the sidebar and the active route status so it can be used with `/visland exec`. Route execution states are translated where the status is drawn.
+
 Committed in `5fec1cc`.
 
 - `ffxiv_visland/Workshop/WorkshopItemNames.cs` (new): a table of Overseas Casuals bot item names keyed by `MJICraftworksObject` row ID (1 to 81), with `BotName` and `BuildBotNameIndex`. Why, per the comment in `WorkshopOCImport.cs`: OC recommendations use English names, the Taiwan client ships no English `Item` sheet, and row IDs are language-independent.
@@ -46,6 +48,8 @@ Earlier deployed copy (manifest file dated 2026-08-02; not redeployed on 2026-11
 - Whether it was built with the changes above: Not recorded.
 
 ## Runtime verification
+
+- Pending in-game check: Under `tw` and English, add a default route, give it a waypoint and run `/visland exec Unnamed Route`. Check the sidebar and active route status for `Unnamed Route`. While running a route, check that states such as `Pathfinding` and `Moving` display in Chinese under `tw` and use the upstream names in English.
 
 Confirmed in game: Not recorded.
 

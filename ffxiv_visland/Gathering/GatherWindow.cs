@@ -124,7 +124,7 @@ public class GatherWindow : Window, IDisposable
         if (Exec.CurrentRoute != null) // Finish() call could've reset it
         {
             ImGui.SameLine();
-            ImGuiEx.Text(Loc.F("{0}: Step #{1} {2}", DisplayRouteName(Exec.CurrentRoute.Name), Exec.CurrentWaypoint + 1, Exec.CurrentRoute.Waypoints[Exec.CurrentWaypoint].Position));
+            ImGuiEx.Text(Loc.F("{0}: Step #{1} {2}", Exec.CurrentRoute.Name, Exec.CurrentWaypoint + 1, Exec.CurrentRoute.Waypoints[Exec.CurrentWaypoint].Position));
 
             if (Exec.Waiting)
             {
@@ -134,10 +134,33 @@ public class GatherWindow : Window, IDisposable
         }
 
         ImGui.SameLine();
-        ImGuiEx.Text(Loc.F("State: {0}", Exec.CurrentState));
+        ImGuiEx.Text(Loc.F("State: {0}", StateName(Exec.CurrentState)));
     }
 
-    private static string DisplayRouteName(string name) => name == "Unnamed Route" ? Loc.T("Unnamed Route") : name;
+    private static string StateName(GatherRouteExec.State value) => value switch
+    {
+        GatherRouteExec.State.None => Loc.T("None"),
+        GatherRouteExec.State.WaitingForNavmesh => Loc.T("WaitingForNavmesh"),
+        GatherRouteExec.State.Gathering => Loc.T("Gathering"),
+        GatherRouteExec.State.Paused => Loc.T("Paused"),
+        GatherRouteExec.State.Pathfinding => Loc.T("Pathfinding"),
+        GatherRouteExec.State.Moving => Loc.T("Moving"),
+        GatherRouteExec.State.WaitingForDestination => Loc.T("WaitingForDestination"),
+        GatherRouteExec.State.Eating => Loc.T("Eating"),
+        GatherRouteExec.State.Mounting => Loc.T("Mounting"),
+        GatherRouteExec.State.Dismounting => Loc.T("Dismounting"),
+        GatherRouteExec.State.Jumping => Loc.T("Jumping"),
+        GatherRouteExec.State.JobSwapping => Loc.T("JobSwapping"),
+        GatherRouteExec.State.Teleporting => Loc.T("Teleporting"),
+        GatherRouteExec.State.Interacting => Loc.T("Interacting"),
+        GatherRouteExec.State.ExtractingMateria => Loc.T("ExtractingMateria"),
+        GatherRouteExec.State.PurifyingCollectables => Loc.T("PurifyingCollectables"),
+        GatherRouteExec.State.RepairingGear => Loc.T("RepairingGear"),
+        GatherRouteExec.State.Waiting => Loc.T("Waiting"),
+        GatherRouteExec.State.WaitingForAutoRetainer => Loc.T("WaitingForAutoRetainer"),
+        GatherRouteExec.State.AdjustingPosition => Loc.T("AdjustingPosition"),
+        _ => value.ToString(),
+    };
 
     private unsafe void DrawSidebar(Vector2 size)
     {
@@ -197,7 +220,7 @@ public class GatherWindow : Window, IDisposable
                             var routeGroup = string.IsNullOrEmpty(route.Group) ? "None" : route.Group;
                             if (routeGroup == group)
                             {
-                                if (ImGui.Selectable(Loc.F("{0} ({1} steps)###{2}", DisplayRouteName(route.Name), route.Waypoints.Count, i), i == selectedRouteIndex))
+                                if (ImGui.Selectable(Loc.F("{0} ({1} steps)###{2}", route.Name, route.Waypoints.Count, i), i == selectedRouteIndex))
                                     selectedRouteIndex = i;
                                 //if (ImRaii.ContextPopup($"{route.Name}{i}"))
                                 //{
